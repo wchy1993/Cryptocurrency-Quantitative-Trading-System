@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-11-14T22:02:26.151525+00:00",
+  "strategy": "H04PriorityFourLiveFreqtrade",
+  "version": "h04_priority_four_v1_20261114",
+  "test_suite": "tests/",
+  "tests_passed": 166,
+  "test_seconds": 10.41,
+  "gui_dependency_files": 340,
+  "unchanged_deployed_python_files": 132,
+  "source_only_check": true,
+  "installed_runtime_check": true,
+  "macos_launcher_build": true,
+  "runtime": "Python 3.12.11 / Freqtrade 2026.6 / CCXT 4.5.69",
+  "checks_run_with_existing_validated_runtime": true,
+  "clean_dependency_install_performed": false,
+  "new_trade_orders_submitted": false,
+  "production_gui_or_live_restarted": false,
+  "distribution_config_authentication_fields_empty": true,
+  "private_ledgers_state_logs_and_runtime_excluded": true,
+  "packaged_release_sha256": "e1eca205f4ab6a578b5be52941209e5a6408fa4fbde49971a7a271b6468b3ea1",
+  "prior_current_directory_strategy_sources_changed": false
+}

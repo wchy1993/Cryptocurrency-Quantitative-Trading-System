@@ -1,0 +1,314 @@
+{
+  "markets": {
+    "BCH/USDT:USDT": {
+      "active": true,
+      "contractSize": 1.0,
+      "inverse": false,
+      "limits": {
+        "amount": {
+          "max": 20000.0,
+          "min": 0.001
+        },
+        "cost": {
+          "max": null,
+          "min": 20.0
+        },
+        "leverage": {
+          "max": null,
+          "min": null
+        },
+        "market": {
+          "max": 2000.0,
+          "min": 0.001
+        },
+        "price": {
+          "max": 100000.0,
+          "min": 4.0
+        }
+      },
+      "linear": true,
+      "precision": {
+        "amount": 0.001,
+        "base": 1e-08,
+        "price": 0.01,
+        "quote": 1e-08
+      },
+      "settle": "USDT",
+      "symbol": "BCH/USDT:USDT",
+      "type": "swap"
+    },
+    "DASH/USDT:USDT": {
+      "active": true,
+      "contractSize": 1.0,
+      "inverse": false,
+      "limits": {
+        "amount": {
+          "max": 30000.0,
+          "min": 0.001
+        },
+        "cost": {
+          "max": null,
+          "min": 5.0
+        },
+        "leverage": {
+          "max": null,
+          "min": null
+        },
+        "market": {
+          "max": 3000.0,
+          "min": 0.001
+        },
+        "price": {
+          "max": 100000.0,
+          "min": 0.01
+        }
+      },
+      "linear": true,
+      "precision": {
+        "amount": 0.001,
+        "base": 1e-08,
+        "price": 0.01,
+        "quote": 1e-08
+      },
+      "settle": "USDT",
+      "symbol": "DASH/USDT:USDT",
+      "type": "swap"
+    },
+    "SIREN/USDT:USDT": {
+      "active": true,
+      "contractSize": 1.0,
+      "inverse": false,
+      "limits": {
+        "amount": {
+          "max": 15000000.0,
+          "min": 1.0
+        },
+        "cost": {
+          "max": null,
+          "min": 5.0
+        },
+        "leverage": {
+          "max": null,
+          "min": null
+        },
+        "market": {
+          "max": 3000000.0,
+          "min": 1.0
+        },
+        "price": {
+          "max": 200.0,
+          "min": 1e-05
+        }
+      },
+      "linear": true,
+      "precision": {
+        "amount": 1.0,
+        "base": 1e-08,
+        "price": 1e-05,
+        "quote": 1e-08
+      },
+      "settle": "USDT",
+      "symbol": "SIREN/USDT:USDT",
+      "type": "swap"
+    }
+  },
+  "precision_mode": 4,
+  "precision_mode_price": 4,
+  "tiers": {
+    "BCH/USDT:USDT": [
+      {
+        "maintAmt": 0.0,
+        "maintenanceMarginRate": 0.005,
+        "maxLeverage": 75.0,
+        "maxNotional": 10000.0,
+        "minNotional": 0.0
+      },
+      {
+        "maintAmt": 50.0,
+        "maintenanceMarginRate": 0.01,
+        "maxLeverage": 50.0,
+        "maxNotional": 100000.0,
+        "minNotional": 10000.0
+      },
+      {
+        "maintAmt": 550.0,
+        "maintenanceMarginRate": 0.015,
+        "maxLeverage": 40.0,
+        "maxNotional": 160000.0,
+        "minNotional": 100000.0
+      },
+      {
+        "maintAmt": 1350.0,
+        "maintenanceMarginRate": 0.02,
+        "maxLeverage": 25.0,
+        "maxNotional": 800000.0,
+        "minNotional": 160000.0
+      },
+      {
+        "maintAmt": 5350.0,
+        "maintenanceMarginRate": 0.025,
+        "maxLeverage": 20.0,
+        "maxNotional": 1600000.0,
+        "minNotional": 800000.0
+      },
+      {
+        "maintAmt": 45350.0,
+        "maintenanceMarginRate": 0.05,
+        "maxLeverage": 10.0,
+        "maxNotional": 8000000.0,
+        "minNotional": 1600000.0
+      },
+      {
+        "maintAmt": 445350.0,
+        "maintenanceMarginRate": 0.1,
+        "maxLeverage": 5.0,
+        "maxNotional": 16000000.0,
+        "minNotional": 8000000.0
+      },
+      {
+        "maintAmt": 845350.0,
+        "maintenanceMarginRate": 0.125,
+        "maxLeverage": 4.0,
+        "maxNotional": 20000000.0,
+        "minNotional": 16000000.0
+      },
+      {
+        "maintAmt": 3345350.0,
+        "maintenanceMarginRate": 0.25,
+        "maxLeverage": 2.0,
+        "maxNotional": 40000000.0,
+        "minNotional": 20000000.0
+      },
+      {
+        "maintAmt": 13345350.0,
+        "maintenanceMarginRate": 0.5,
+        "maxLeverage": 1.0,
+        "maxNotional": 80000000.0,
+        "minNotional": 40000000.0
+      }
+    ],
+    "DASH/USDT:USDT": [
+      {
+        "maintAmt": 0.0,
+        "maintenanceMarginRate": 0.01,
+        "maxLeverage": 75.0,
+        "maxNotional": 5000.0,
+        "minNotional": 0.0
+      },
+      {
+        "maintAmt": 25.0,
+        "maintenanceMarginRate": 0.015,
+        "maxLeverage": 50.0,
+        "maxNotional": 10000.0,
+        "minNotional": 5000.0
+      },
+      {
+        "maintAmt": 75.0,
+        "maintenanceMarginRate": 0.02,
+        "maxLeverage": 25.0,
+        "maxNotional": 50000.0,
+        "minNotional": 10000.0
+      },
+      {
+        "maintAmt": 325.0,
+        "maintenanceMarginRate": 0.025,
+        "maxLeverage": 20.0,
+        "maxNotional": 100000.0,
+        "minNotional": 50000.0
+      },
+      {
+        "maintAmt": 1155.0,
+        "maintenanceMarginRate": 0.0333,
+        "maxLeverage": 15.0,
+        "maxNotional": 175000.0,
+        "minNotional": 100000.0
+      },
+      {
+        "maintAmt": 4077.5,
+        "maintenanceMarginRate": 0.05,
+        "maxLeverage": 10.0,
+        "maxNotional": 250000.0,
+        "minNotional": 175000.0
+      },
+      {
+        "maintAmt": 16577.5,
+        "maintenanceMarginRate": 0.1,
+        "maxLeverage": 5.0,
+        "maxNotional": 750000.0,
+        "minNotional": 250000.0
+      },
+      {
+        "maintAmt": 35327.5,
+        "maintenanceMarginRate": 0.125,
+        "maxLeverage": 4.0,
+        "maxNotional": 1500000.0,
+        "minNotional": 750000.0
+      },
+      {
+        "maintAmt": 97877.5,
+        "maintenanceMarginRate": 0.1667,
+        "maxLeverage": 3.0,
+        "maxNotional": 4500000.0,
+        "minNotional": 1500000.0
+      },
+      {
+        "maintAmt": 472727.5,
+        "maintenanceMarginRate": 0.25,
+        "maxLeverage": 2.0,
+        "maxNotional": 7500000.0,
+        "minNotional": 4500000.0
+      },
+      {
+        "maintAmt": 2347727.5,
+        "maintenanceMarginRate": 0.5,
+        "maxLeverage": 1.0,
+        "maxNotional": 12500000.0,
+        "minNotional": 7500000.0
+      }
+    ],
+    "SIREN/USDT:USDT": [
+      {
+        "maintAmt": 0.0,
+        "maintenanceMarginRate": 0.05,
+        "maxLeverage": 10.0,
+        "maxNotional": 10000.0,
+        "minNotional": 0.0
+      },
+      {
+        "maintAmt": 500.0,
+        "maintenanceMarginRate": 0.1,
+        "maxLeverage": 5.0,
+        "maxNotional": 60000.0,
+        "minNotional": 10000.0
+      },
+      {
+        "maintAmt": 2000.0,
+        "maintenanceMarginRate": 0.125,
+        "maxLeverage": 4.0,
+        "maxNotional": 70000.0,
+        "minNotional": 60000.0
+      },
+      {
+        "maintAmt": 4919.0,
+        "maintenanceMarginRate": 0.1667,
+        "maxLeverage": 3.0,
+        "maxNotional": 250000.0,
+        "minNotional": 70000.0
+      },
+      {
+        "maintAmt": 25744.0,
+        "maintenanceMarginRate": 0.25,
+        "maxLeverage": 2.0,
+        "maxNotional": 2500000.0,
+        "minNotional": 250000.0
+      },
+      {
+        "maintAmt": 650744.0,
+        "maintenanceMarginRate": 0.5,
+        "maxLeverage": 1.0,
+        "maxNotional": 5000000.0,
+        "minNotional": 2500000.0
+      }
+    ]
+  }
+}

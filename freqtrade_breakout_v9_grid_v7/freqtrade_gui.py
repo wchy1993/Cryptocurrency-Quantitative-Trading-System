@@ -1,0 +1,1 @@
+gui_app/freqtrade_gui.py

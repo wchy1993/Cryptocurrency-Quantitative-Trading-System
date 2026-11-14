@@ -1,3 +1,11 @@
+# H04 GUI 发布分支
+
+当前 GUI 使用的 H04 四策略代码、初始化数据及测试位于 [freqtrade_breakout_v9_grid_v7](freqtrade_breakout_v9_grid_v7/README.md)。该目录包含 H04＋原回踩 V2＋空头质量轮动＋Recovery，默认打开 DRY-RUN，不自动启动交易。
+
+以下保留原有 MVP 项目说明。
+
+---
+
 # 加密合约超短线量化 MVP
 
 这是一个研究优先的模拟交易系统：先做 CSV 行情回测、样例策略、交易成本、风控、参数优化和模拟成交，不接真实交易所密钥，也不承诺盈利。

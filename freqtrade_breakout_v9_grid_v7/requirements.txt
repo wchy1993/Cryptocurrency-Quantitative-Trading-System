@@ -1,0 +1,10 @@
+# Versions used by the deployed H04 adapter (Python 3.12.11).
+freqtrade==2026.6
+ccxt==4.5.69
+numpy==2.5.1
+pandas==3.0.5
+pyarrow==25.0.0
+scipy==1.18.0
+websockets==16.1.1
+requests==2.34.2
+TA-Lib==0.6.8

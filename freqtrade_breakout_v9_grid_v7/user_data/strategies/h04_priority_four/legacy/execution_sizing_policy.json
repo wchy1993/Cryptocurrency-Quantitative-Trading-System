@@ -1,0 +1,5 @@
+{
+  "mode": "hard_headroom",
+  "soft_start": 0.5,
+  "soft_ceiling": 0.9
+}
