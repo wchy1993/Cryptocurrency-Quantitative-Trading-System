@@ -1,0 +1,22 @@
+{
+  "name": "H04 continuation priority, round 2",
+  "begin": "2023-12-01",
+  "boundaries": ["2024-09-01", "2025-01-01", "2025-05-01", "2025-09-01", "2026-01-01"],
+  "development_end": "2026-01-01",
+  "reused_end": "2026-12-01",
+  "fresh_start": "2026-12-01",
+  "fresh_end_exclusive": "2026-12-04",
+  "label_hours": 48,
+  "embargo_days": 7,
+  "max_native_score_gap": 0.10,
+  "min_predicted_utility_gain": 0.15,
+  "hidden": [8, 4],
+  "epochs": 120,
+  "learning_rate": 0.006,
+  "weight_decay": 0.02,
+  "pairwise_weight": 0.35,
+  "seed": 407,
+  "rule": "Only the two highest native same-side structural continuation priorities may exchange rank, with valid forecasts and both margins met. Preserve eligibility, singletons, risk, exits and native ranking of other sleeves.",
+  "target": "For training only, enter at next-hour minute open, apply frozen structural initial stop or exit at 48-hour close, include two 0.08% fees and intervening funding. Utility is 0.75 times clipped net initial R [-2,8] plus 0.25 times its sign.",
+  "validation": "One specification, expanding chronological models. Purge any label whose full 48h horizon falls within 7 days of the next fold. Tokens, dates and trade outcomes are excluded from features. Primary endpoint is the isolated one-slot H04 account. Report all four development folds, reused 2026 replay, and untouched 72h flat-start check. Show paired monthly block uncertainty and contribution of the best month. No re-selection on replay outcomes."
+}
