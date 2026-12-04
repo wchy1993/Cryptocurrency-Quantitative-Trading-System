@@ -1,0 +1,126 @@
+{
+  "artifact_sha256": "8c041b25f946b4cc55b258a537d563f758f52542f20b087f0b811060984bbd26",
+  "baseline_sha256": "62d4fa54424dd1716c7b7cc6ec54c4e1586b8a168a4f653a99f862230f5aeb47",
+  "train_code_sha256": "714dba3e322159dd871797602c3ecb66b38e14c1beb199654fa9ca6b36c05dc0",
+  "inference_code_sha256": "11a7dfaee99e98bd22ab444436373cc078b3ab2557c5a7348c2ee175853a2c06",
+  "seed": 404,
+  "market_pretrain_windows": 15096,
+  "trained_parameters": 1032,
+  "train_trades": 242,
+  "validation_trades": 70,
+  "purged_at_training_cut": 1,
+  "missing_feature_trades": 1,
+  "latest_training_exit": "2025-06-26 00:12:00+00:00",
+  "latest_validation_exit": "2025-12-31 16:31:00+00:00",
+  "max_portable_output_error": 9.5367431640625e-07,
+  "selected": {
+    "scope": "all",
+    "quantile": 0.2,
+    "threshold": -0.5870968699455261,
+    "vetoes": 14,
+    "win_delta_pp": 2.857142857142858,
+    "proxy_gain_pct": 4.917776292940901,
+    "half_proxy_gain_pct": [
+      5.796759554335386,
+      -0.8789832613944855
+    ]
+  },
+  "candidates": [
+    {
+      "scope": "all",
+      "quantile": 0.05,
+      "threshold": -0.7375229597091675,
+      "vetoes": 4,
+      "win_delta_pp": 0.4761904761904745,
+      "proxy_gain_pct": -7.542184346036864,
+      "half_proxy_gain_pct": [
+        0.8339500516485475,
+        -8.376134397685412
+      ]
+    },
+    {
+      "scope": "all",
+      "quantile": 0.1,
+      "threshold": -0.6876085996627808,
+      "vetoes": 7,
+      "win_delta_pp": 0.4761904761904745,
+      "proxy_gain_pct": -4.889231687756003,
+      "half_proxy_gain_pct": [
+        1.7880359526576814,
+        -6.677267640413685
+      ]
+    },
+    {
+      "scope": "all",
+      "quantile": 0.15,
+      "threshold": -0.6611026525497437,
+      "vetoes": 11,
+      "win_delta_pp": 1.0411622276029042,
+      "proxy_gain_pct": -1.7918040650988116,
+      "half_proxy_gain_pct": [
+        5.149139602702109,
+        -6.940943667800919
+      ]
+    },
+    {
+      "scope": "all",
+      "quantile": 0.2,
+      "threshold": -0.5870968699455261,
+      "vetoes": 14,
+      "win_delta_pp": 2.857142857142858,
+      "proxy_gain_pct": 4.917776292940901,
+      "half_proxy_gain_pct": [
+        5.796759554335386,
+        -0.8789832613944855
+      ]
+    },
+    {
+      "scope": "continuation",
+      "quantile": 0.05,
+      "threshold": -0.7237047553062439,
+      "vetoes": 2,
+      "win_delta_pp": -0.5042016806722671,
+      "proxy_gain_pct": -8.69092210213925,
+      "half_proxy_gain_pct": [
+        -0.0,
+        -8.69092210213925
+      ]
+    },
+    {
+      "scope": "continuation",
+      "quantile": 0.1,
+      "threshold": -0.6808654069900513,
+      "vetoes": 4,
+      "win_delta_pp": -1.0389610389610393,
+      "proxy_gain_pct": -7.009634343713343,
+      "half_proxy_gain_pct": [
+        3.026329437869433,
+        -10.035963781582776
+      ]
+    },
+    {
+      "scope": "continuation",
+      "quantile": 0.15,
+      "threshold": -0.6171357035636902,
+      "vetoes": 6,
+      "win_delta_pp": -0.044642857142856984,
+      "proxy_gain_pct": -1.6698288942054285,
+      "half_proxy_gain_pct": [
+        3.026329437869433,
+        -4.696158332074862
+      ]
+    },
+    {
+      "scope": "continuation",
+      "quantile": 0.2,
+      "threshold": -0.5536584258079529,
+      "vetoes": 8,
+      "win_delta_pp": -0.5990783410138256,
+      "proxy_gain_pct": -2.60397529643052,
+      "half_proxy_gain_pct": [
+        -0.988957806687656,
+        -1.6150174897428644
+      ]
+    }
+  ]
+}
