@@ -18,7 +18,9 @@ def backtest(name, timerange, model):
         if (previous['timerange'] != timerange or previous['model_sha256'] != (digest(model) if model else None)
                 or previous['trades_sha256'] != digest(out/'trades.parquet')
                 or previous['inputs_sha256'] != digest(STORE/'inputs.json')
-                or previous['market_sha256'] != digest(STORE/'binance_contracts.json')):
+                or previous['market_sha256'] != digest(STORE/'binance_contracts.json')
+                or previous['runner_sha256'] != digest(Path(__file__).with_name('run.py'))
+                or previous['strategy_sha256'] != digest(Path(__file__).with_name('replay.py'))):
             raise ValueError(f'Run name {name!r} belongs to different inputs')
         print(f'Verified existing result in {out}')
         return
