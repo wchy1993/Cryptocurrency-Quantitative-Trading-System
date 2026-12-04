@@ -31,7 +31,7 @@ _PACKAGE_DIR = PROJECT_DIR / "user_data/strategies/h04_priority_four/legacy"
 _BOOTSTRAP_DIR = PROJECT_DIR / "user_data/strategy_bootstrap/priority_four_v1"
 _STRUCTURAL_BOOTSTRAP_DIR = PROJECT_DIR / "user_data/strategy_bootstrap/h04_priority_four_v1"
 STRATEGY_DEPENDENCIES = {
-    str(path.relative_to(PROJECT_DIR)): path
+    path.relative_to(PROJECT_DIR).as_posix(): path
     for root in (_PACKAGE_DIR.parent, _BOOTSTRAP_DIR, _STRUCTURAL_BOOTSTRAP_DIR)
     for path in root.rglob("*")
     if path.is_file() and path.suffix in {".py", ".json", ".feather"}
