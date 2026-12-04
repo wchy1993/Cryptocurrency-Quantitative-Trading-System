@@ -1,0 +1,62 @@
+{
+  "weights_sha256": "44a367b19bcb491c07f0d81774f48e6147803ddc811525b7b03c58a1d797cce8",
+  "protocol_sha256": "f2b3cf0330983509b2f6cc6914e46db501a6b0923bd4a9f9c6134acc136b8164",
+  "folds": [
+    {
+      "start": "2024-09-01",
+      "train_rows": 459,
+      "train_peer_pairs": 289,
+      "latest_label_maturity": "2024-08-24 12:00:00+00:00",
+      "development_proxy": {
+        "comparisons_changed": 20,
+        "proxy_net_r_delta": 0.7947865761818445,
+        "better_proxy_choices": 10
+      }
+    },
+    {
+      "start": "2025-01-01",
+      "train_rows": 767,
+      "train_peer_pairs": 637,
+      "latest_label_maturity": "2024-12-20 12:00:00+00:00",
+      "development_proxy": {
+        "comparisons_changed": 6,
+        "proxy_net_r_delta": -5.757853167434856,
+        "better_proxy_choices": 3
+      }
+    },
+    {
+      "start": "2025-05-01",
+      "train_rows": 866,
+      "train_peer_pairs": 717,
+      "latest_label_maturity": "2025-04-23 08:00:00+00:00",
+      "development_proxy": {
+        "comparisons_changed": 11,
+        "proxy_net_r_delta": -2.0723108412693403,
+        "better_proxy_choices": 4
+      }
+    },
+    {
+      "start": "2025-09-01",
+      "train_rows": 1134,
+      "train_peer_pairs": 1107,
+      "latest_label_maturity": "2025-08-19 16:00:00+00:00",
+      "development_proxy": {
+        "comparisons_changed": 5,
+        "proxy_net_r_delta": -2.26323543571231,
+        "better_proxy_choices": 2
+      }
+    },
+    {
+      "start": "2026-01-01",
+      "train_rows": 1273,
+      "train_peer_pairs": 1348,
+      "latest_label_maturity": "2025-12-23 20:00:00+00:00"
+    }
+  ],
+  "parameters_per_model": 137,
+  "finite_matured_rows": 1275,
+  "excluded_rows": 0,
+  "training_source": "3345c0d06ba37973a2534e9b4b35f874bf6e4ef314b53b52579293314db1fe01",
+  "inference_source": "193329bc83dac23a3b24f3b16d23100548f7168e58facc6d227d31131d931a6b",
+  "shared_inputs": "e44e8d086657a15c390bd91c9c8dee804321a8bd9f422193e7732c1368e2547d"
+}
