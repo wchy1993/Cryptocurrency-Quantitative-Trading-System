@@ -1,0 +1,6 @@
+{
+  "reason": "Before observing either neighbor's economic result, source inspection found a second 65% breadth condition inside entry_targets, required by strong_entries_only. A nominal 60% setting alone is economically identical to 65%.",
+  "effective_60": "Move the short entry and strong-runner breadth thresholds together to 0.60. Assert that the modified helper exactly reproduces the original unmodified target array at 0.65.",
+  "effective_70": "The unmodified 0.65 runner threshold already passes for every 0.70 short admitted by the native entry condition. Independently compare the candidate masks, scores and targets for all admitted signals with changing both thresholds together.",
+  "interpretation": "A local sensitivity test of one economic condition. Report both neighbors and the release baseline without choosing a winner."
+}

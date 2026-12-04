@@ -1,0 +1,28 @@
+{
+  "candidates_before_portfolio": {
+    "native_65": 953,
+    "nominal_60": 953,
+    "effective_60": 1137,
+    "effective_70": 809
+  },
+  "verified_original_entries": 194,
+  "nominal60_equals65": true,
+  "nominal70_equals_effective70_at_entry": true,
+  "prefix_checks": [
+    {
+      "cutoff": "2024-09-01 00:00:00+00:00",
+      "hour_rows": 8016,
+      "contracts": 50
+    },
+    {
+      "cutoff": "2025-09-01 00:00:00+00:00",
+      "hour_rows": 16776,
+      "contracts": 50
+    },
+    {
+      "cutoff": "2026-11-15 00:00:00+00:00",
+      "hour_rows": 27336,
+      "contracts": 50
+    }
+  ]
+}

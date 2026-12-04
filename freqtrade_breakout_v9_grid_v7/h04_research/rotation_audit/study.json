@@ -1,0 +1,10 @@
+{
+  "strategy": "quality_rotation, short only, consensus_capacity, released four-sleeve portfolio",
+  "baseline": "20231201-20261201",
+  "release_test": "20261115-20261204",
+  "market_breadth_levels": [0.60, 0.65, 0.70],
+  "settings": "Change only the entry directional market-breadth threshold. Retain original H04, shared admission, costs, available universe, capacity and minute execution. Report all levels and do not select a replacement.",
+  "primary": "Per-trade net PnL divided by actual filled initial stop risk, inclusive of a round-trip fee allowance. Report closed-trade counts, hit rate, equal-risk expectancy, and raw sleeve PnL separately.",
+  "sensitivity": "Compare both neighboring breadth thresholds with the original 0.65. Inspect fixed calendar splits, removal of five best normalized trades and best symbol, paired monthly evidence, and extra slippage. No counterfactual result derived from deleted trades is a re-run.",
+  "release_evidence": "Release commit was 2026-11-14 22:05:47 UTC. Start at the following UTC day and run the released rule from a flat 3000 USDT shared account. Report separate from the continuing three-year portfolio."
+}
