@@ -1,0 +1,56 @@
+{
+  "checks": [
+    {
+      "cutoff": "2024-09-01 00:00:00+00:00",
+      "listed_contracts": 44,
+      "hourly_rows": 328565,
+      "continuation_rows": 462
+    },
+    {
+      "cutoff": "2025-01-01 00:00:00+00:00",
+      "listed_contracts": 46,
+      "hourly_rows": 458255,
+      "continuation_rows": 768
+    },
+    {
+      "cutoff": "2025-05-01 00:00:00+00:00",
+      "listed_contracts": 48,
+      "hourly_rows": 594145,
+      "continuation_rows": 902
+    },
+    {
+      "cutoff": "2025-09-01 00:00:00+00:00",
+      "listed_contracts": 50,
+      "hourly_rows": 740517,
+      "continuation_rows": 1138
+    },
+    {
+      "cutoff": "2026-01-01 00:00:00+00:00",
+      "listed_contracts": 50,
+      "hourly_rows": 886917,
+      "continuation_rows": 1277
+    }
+  ],
+  "flags": [
+    "date",
+    "family",
+    "age",
+    "member"
+  ],
+  "raw_inputs": [
+    "entry_score",
+    "entry_stop_distance",
+    "strength_rank",
+    "eff12",
+    "path_efficiency",
+    "close_position",
+    "roc24",
+    "close",
+    "atr",
+    "slope4",
+    "volume_ratio",
+    "quote24"
+  ],
+  "source": "e44e8d086657a15c390bd91c9c8dee804321a8bd9f422193e7732c1368e2547d",
+  "note": "Each prefix includes earlier prefixes. Counts should not be treated as independent samples."
+}

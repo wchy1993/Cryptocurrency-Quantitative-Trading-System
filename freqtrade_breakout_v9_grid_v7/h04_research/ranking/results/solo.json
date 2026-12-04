@@ -1,0 +1,581 @@
+{
+  "same_published_signals": 2217,
+  "equal_pre_activation_fills": 287,
+  "switch_opportunities": 68,
+  "direct_filled_pair_switches": 16,
+  "direct_by_side": {
+    "long": 16
+  },
+  "single_row_decisions_checked": 68,
+  "full": {
+    "baseline": {
+      "start": "2023-12-01 00:00:00+00:00",
+      "end_exclusive": "2026-12-01 00:00:00+00:00",
+      "initial_equity": 3000.0,
+      "end_equity": 1749239.3231297815,
+      "return_pct": 58207.977437659385,
+      "trades": 482,
+      "wins": 183,
+      "win_rate_pct": 37.96680497925311,
+      "profit_factor": 3.6362239882370675,
+      "hourly_drawdown_pct": 29.15517322893244,
+      "h04_trades": 482,
+      "h04_wins": 183,
+      "h04_net_usdt": 1746239.3231297098
+    },
+    "candidate": {
+      "start": "2023-12-01 00:00:00+00:00",
+      "end_exclusive": "2026-12-01 00:00:00+00:00",
+      "initial_equity": 3000.0,
+      "end_equity": 1789901.8217910451,
+      "return_pct": 59563.3940597015,
+      "trades": 483,
+      "wins": 184,
+      "win_rate_pct": 38.095238095238095,
+      "profit_factor": 3.9258992607646253,
+      "hourly_drawdown_pct": 31.018765876684906,
+      "h04_trades": 483,
+      "h04_wins": 184,
+      "h04_net_usdt": 1786901.8217911096
+    },
+    "win_delta_pp": 0.12843311598498275,
+    "return_delta_pp": 1355.4166220421175,
+    "relative_growth_pct": 2.324581783841295
+  },
+  "rolling": {
+    "baseline": {
+      "start": "2024-09-01 00:00:00+00:00",
+      "end_exclusive": "2026-01-01 00:00:00+00:00",
+      "initial_equity": 5520.697866534696,
+      "end_equity": 103610.25482788247,
+      "return_pct": 1776.760100492837,
+      "trades": 180,
+      "wins": 56,
+      "win_rate_pct": 31.11111111111111,
+      "profit_factor": 1.8067927163736186,
+      "hourly_drawdown_pct": 28.318435887455063,
+      "h04_trades": 180,
+      "h04_wins": 56,
+      "h04_net_usdt": 98089.5569613
+    },
+    "candidate": {
+      "start": "2024-09-01 00:00:00+00:00",
+      "end_exclusive": "2026-01-01 00:00:00+00:00",
+      "initial_equity": 5520.697866534696,
+      "end_equity": 88193.61188632419,
+      "return_pct": 1497.5083951059019,
+      "trades": 182,
+      "wins": 57,
+      "win_rate_pct": 31.318681318681318,
+      "profit_factor": 1.7636594503897027,
+      "hourly_drawdown_pct": 31.018765876684906,
+      "h04_trades": 182,
+      "h04_wins": 57,
+      "h04_net_usdt": 82672.9140198
+    },
+    "win_delta_pp": 0.20757020757020683,
+    "return_delta_pp": -279.2517053869351,
+    "relative_growth_pct": -14.879456639855238
+  },
+  "development_folds": [
+    {
+      "baseline": {
+        "start": "2024-09-01 00:00:00+00:00",
+        "end_exclusive": "2025-01-01 00:00:00+00:00",
+        "initial_equity": 5520.697866534696,
+        "end_equity": 57437.4927880949,
+        "return_pct": 940.4027566201158,
+        "trades": 50,
+        "wins": 20,
+        "win_rate_pct": 40.0,
+        "profit_factor": 4.630556510111104,
+        "hourly_drawdown_pct": 17.24637988776574,
+        "h04_trades": 50,
+        "h04_wins": 20,
+        "h04_net_usdt": 51916.79492155
+      },
+      "candidate": {
+        "start": "2024-09-01 00:00:00+00:00",
+        "end_exclusive": "2025-01-01 00:00:00+00:00",
+        "initial_equity": 5520.697866534696,
+        "end_equity": 57275.78529621033,
+        "return_pct": 937.4736433849067,
+        "trades": 50,
+        "wins": 21,
+        "win_rate_pct": 42.0,
+        "profit_factor": 4.5907338317329485,
+        "hourly_drawdown_pct": 17.246376248017757,
+        "h04_trades": 50,
+        "h04_wins": 21,
+        "h04_net_usdt": 51755.087429659994
+      },
+      "win_delta_pp": 2.0,
+      "return_delta_pp": -2.9291132352091154,
+      "relative_growth_pct": -0.2815364738867787
+    },
+    {
+      "baseline": {
+        "start": "2025-01-01 00:00:00+00:00",
+        "end_exclusive": "2025-05-01 00:00:00+00:00",
+        "initial_equity": 57437.4927880949,
+        "end_equity": 62672.9845105665,
+        "return_pct": 9.115111869153104,
+        "trades": 36,
+        "wins": 7,
+        "win_rate_pct": 19.444444444444446,
+        "profit_factor": 1.291538354059795,
+        "hourly_drawdown_pct": 17.427466686991533,
+        "h04_trades": 36,
+        "h04_wins": 7,
+        "h04_net_usdt": 5458.9374997999985
+      },
+      "candidate": {
+        "start": "2025-01-01 00:00:00+00:00",
+        "end_exclusive": "2025-05-01 00:00:00+00:00",
+        "initial_equity": 57275.78529621033,
+        "end_equity": 53220.650012703634,
+        "return_pct": -7.080016908602738,
+        "trades": 38,
+        "wins": 7,
+        "win_rate_pct": 18.421052631578945,
+        "profit_factor": 0.7938790834382015,
+        "hourly_drawdown_pct": 19.636385879828154,
+        "h04_trades": 38,
+        "h04_wins": 7,
+        "h04_net_usdt": -3865.389737050001
+      },
+      "win_delta_pp": -1.0233918128655013,
+      "return_delta_pp": -16.19512877775584,
+      "relative_growth_pct": -14.842241830972458
+    },
+    {
+      "baseline": {
+        "start": "2025-05-01 00:00:00+00:00",
+        "end_exclusive": "2025-09-01 00:00:00+00:00",
+        "initial_equity": 62672.9845105665,
+        "end_equity": 66172.27996960195,
+        "return_pct": 5.583419213816887,
+        "trades": 49,
+        "wins": 14,
+        "win_rate_pct": 28.57142857142857,
+        "profit_factor": 1.0855685756140887,
+        "hourly_drawdown_pct": 18.586316421544748,
+        "h04_trades": 49,
+        "h04_wins": 14,
+        "h04_net_usdt": 3275.8496816899997
+      },
+      "candidate": {
+        "start": "2025-05-01 00:00:00+00:00",
+        "end_exclusive": "2025-09-01 00:00:00+00:00",
+        "initial_equity": 53220.650012703634,
+        "end_equity": 56142.306788452435,
+        "return_pct": 5.489705170927839,
+        "trades": 49,
+        "wins": 14,
+        "win_rate_pct": 28.57142857142857,
+        "profit_factor": 1.0839185358892212,
+        "hourly_drawdown_pct": 18.587940596569585,
+        "h04_trades": 49,
+        "h04_wins": 14,
+        "h04_net_usdt": 2731.91122929
+      },
+      "win_delta_pp": 0.0,
+      "return_delta_pp": -0.09371404288904817,
+      "relative_growth_pct": -0.08875829518200096
+    },
+    {
+      "baseline": {
+        "start": "2025-09-01 00:00:00+00:00",
+        "end_exclusive": "2026-01-01 00:00:00+00:00",
+        "initial_equity": 66172.27996960195,
+        "end_equity": 103610.25482788247,
+        "return_pct": 56.57652248868965,
+        "trades": 45,
+        "wins": 15,
+        "win_rate_pct": 33.33333333333333,
+        "profit_factor": 1.7447119794598798,
+        "hourly_drawdown_pct": 28.318435887455063,
+        "h04_trades": 45,
+        "h04_wins": 15,
+        "h04_net_usdt": 37437.97485826
+      },
+      "candidate": {
+        "start": "2025-09-01 00:00:00+00:00",
+        "end_exclusive": "2026-01-01 00:00:00+00:00",
+        "initial_equity": 56142.306788452435,
+        "end_equity": 88193.61188632419,
+        "return_pct": 57.08939822982868,
+        "trades": 45,
+        "wins": 15,
+        "win_rate_pct": 33.33333333333333,
+        "profit_factor": 1.753474321196407,
+        "hourly_drawdown_pct": 28.282807539617004,
+        "h04_trades": 45,
+        "h04_wins": 15,
+        "h04_net_usdt": 32051.305097900004
+      },
+      "win_delta_pp": 0.0,
+      "return_delta_pp": 0.5128757411390339,
+      "relative_growth_pct": 0.32755596623756933
+    }
+  ],
+  "reused_2026": {
+    "baseline": {
+      "start": "2026-01-01 00:00:00+00:00",
+      "end_exclusive": "2026-12-01 00:00:00+00:00",
+      "initial_equity": 103610.25482788247,
+      "end_equity": 1749239.3231297815,
+      "return_pct": 1588.2878302303386,
+      "trades": 169,
+      "wins": 80,
+      "win_rate_pct": 47.337278106508876,
+      "profit_factor": 4.067424659938483,
+      "hourly_drawdown_pct": 19.794804524690868,
+      "h04_trades": 169,
+      "h04_wins": 80,
+      "h04_net_usdt": 1645629.06830183
+    },
+    "candidate": {
+      "start": "2026-01-01 00:00:00+00:00",
+      "end_exclusive": "2026-12-01 00:00:00+00:00",
+      "initial_equity": 88193.61188632419,
+      "end_equity": 1789901.8217910451,
+      "return_pct": 1929.5141377111438,
+      "trades": 168,
+      "wins": 80,
+      "win_rate_pct": 47.61904761904761,
+      "profit_factor": 4.416237972826857,
+      "hourly_drawdown_pct": 22.609732259541005,
+      "h04_trades": 168,
+      "h04_wins": 80,
+      "h04_net_usdt": 1701708.2099047299
+    },
+    "win_delta_pp": 0.2817695125387374,
+    "return_delta_pp": 341.2263074808052,
+    "relative_growth_pct": 20.211382287477054
+  },
+  "uncertainty_development": {
+    "months": 16,
+    "better_months": 6,
+    "block_months": 2,
+    "draws": 10000,
+    "relative_geometric_month_pct": -1.0018339784236163,
+    "monthly_relative_ci95": [
+      -2.168308806499015,
+      -0.004371486554887972
+    ],
+    "win_delta_ci95_pp": [
+      -0.8723908483989147,
+      1.6216216216216217
+    ],
+    "best_month": "2025-10",
+    "relative_growth_ex_best_month_pct": -15.11539988735614
+  },
+  "uncertainty_reused": {
+    "months": 11,
+    "better_months": 6,
+    "block_months": 2,
+    "draws": 10000,
+    "relative_geometric_month_pct": 1.6875493396957475,
+    "monthly_relative_ci95": [
+      -0.08052454730660864,
+      4.32668633019947
+    ],
+    "win_delta_ci95_pp": [
+      -2.3893247688780166,
+      2.7435367716964887
+    ],
+    "best_month": "2026-05",
+    "relative_growth_ex_best_month_pct": 8.614435422321733
+  },
+  "volume": {
+    "baseline": {
+      "filled_market_minutes": 1024,
+      "zero_volume": 0,
+      "above_10pct": 445,
+      "above_100pct": 213,
+      "max_pct": 24984.127362235984,
+      "median_pct": 5.620725919001641
+    },
+    "candidate": {
+      "filled_market_minutes": 1027,
+      "zero_volume": 0,
+      "above_10pct": 434,
+      "above_100pct": 209,
+      "max_pct": 25011.910433539782,
+      "median_pct": 5.4547924367803295
+    }
+  },
+  "monthly": [
+    {
+      "month": "2024-09",
+      "log_relative": 0.0,
+      "baseline_return_pct": 39.80521213787518,
+      "candidate_return_pct": 39.80521213787518,
+      "wins_a": 4,
+      "trades_a": 13,
+      "wins_b": 4,
+      "trades_b": 13
+    },
+    {
+      "month": "2024-10",
+      "log_relative": 0.00013155777307504671,
+      "baseline_return_pct": 136.30328181795863,
+      "candidate_return_pct": 136.33437139647793,
+      "wins_a": 6,
+      "trades_a": 13,
+      "wins_b": 7,
+      "trades_b": 13
+    },
+    {
+      "month": "2024-11",
+      "log_relative": -0.0029552269870270487,
+      "baseline_return_pct": 48.1848916770649,
+      "candidate_return_pct": 47.74761812565023,
+      "wins_a": 4,
+      "trades_a": 10,
+      "wins_b": 4,
+      "trades_b": 10
+    },
+    {
+      "month": "2024-12",
+      "log_relative": 4.333881580596521e-06,
+      "baseline_return_pct": 112.52227248664757,
+      "candidate_return_pct": 112.52319353500565,
+      "wins_a": 6,
+      "trades_a": 14,
+      "wins_b": 6,
+      "trades_b": 14
+    },
+    {
+      "month": "2025-01",
+      "log_relative": -0.015104432826742412,
+      "baseline_return_pct": -2.2688225299788423,
+      "candidate_return_pct": -3.7339040683015856,
+      "wins_a": 2,
+      "trades_a": 11,
+      "wins_b": 2,
+      "trades_b": 13
+    },
+    {
+      "month": "2025-02",
+      "log_relative": -0.06483176417165659,
+      "baseline_return_pct": 4.611959452292358,
+      "candidate_return_pct": -1.9550432300033282,
+      "wins_a": 1,
+      "trades_a": 8,
+      "wins_b": 1,
+      "trades_b": 8
+    },
+    {
+      "month": "2025-03",
+      "log_relative": -0.0011409840603146813,
+      "baseline_return_pct": -1.1866251407457673,
+      "candidate_return_pct": -1.2993053310312197,
+      "wins_a": 1,
+      "trades_a": 9,
+      "wins_b": 1,
+      "trades_b": 9
+    },
+    {
+      "month": "2025-04",
+      "log_relative": -0.07958749017982701,
+      "baseline_return_pct": 8.00769599507345,
+      "candidate_return_pct": -0.2551930643555189,
+      "wins_a": 3,
+      "trades_a": 8,
+      "wins_b": 3,
+      "trades_b": 8
+    },
+    {
+      "month": "2025-05",
+      "log_relative": -3.138541014127631e-05,
+      "baseline_return_pct": -5.855603693818168,
+      "candidate_return_pct": -5.8585584079410395,
+      "wins_a": 3,
+      "trades_a": 13,
+      "wins_b": 3,
+      "trades_b": 13
+    },
+    {
+      "month": "2025-06",
+      "log_relative": 2.439280216389087e-06,
+      "baseline_return_pct": -8.963795459877154,
+      "candidate_return_pct": -8.963573396793612,
+      "wins_a": 3,
+      "trades_a": 10,
+      "wins_b": 3,
+      "trades_b": 10
+    },
+    {
+      "month": "2025-07",
+      "log_relative": -0.0008584471312155538,
+      "baseline_return_pct": 32.522499215320245,
+      "candidate_return_pct": 32.408784472078224,
+      "wins_a": 6,
+      "trades_a": 15,
+      "wins_b": 6,
+      "trades_b": 15
+    },
+    {
+      "month": "2025-08",
+      "log_relative": -5.838256631543432e-07,
+      "baseline_return_pct": -7.039706399708157,
+      "candidate_return_pct": -7.039760672297368,
+      "wins_a": 2,
+      "trades_a": 11,
+      "wins_b": 2,
+      "trades_b": 11
+    },
+    {
+      "month": "2025-09",
+      "log_relative": 8.160506193986331e-07,
+      "baseline_return_pct": 24.441882921105183,
+      "candidate_return_pct": 24.44198447202226,
+      "wins_a": 4,
+      "trades_a": 9,
+      "wins_b": 4,
+      "trades_b": 9
+    },
+    {
+      "month": "2025-10",
+      "log_relative": 0.0027757207125502863,
+      "baseline_return_pct": 11.632491310653158,
+      "candidate_return_pct": 11.942782370415461,
+      "wins_a": 5,
+      "trades_a": 12,
+      "wins_b": 5,
+      "trades_b": 12
+    },
+    {
+      "month": "2025-11",
+      "log_relative": -0.0001676704403288562,
+      "baseline_return_pct": 30.910096495696493,
+      "candidate_return_pct": 30.888148582233143,
+      "wins_a": 4,
+      "trades_a": 13,
+      "wins_b": 4,
+      "trades_b": 13
+    },
+    {
+      "month": "2025-12",
+      "log_relative": 0.0006613403800909,
+      "baseline_return_pct": -13.901356420013567,
+      "candidate_return_pct": -13.84439707766254,
+      "wins_a": 2,
+      "trades_a": 11,
+      "wins_b": 2,
+      "trades_b": 11
+    },
+    {
+      "month": "2026-01",
+      "log_relative": 0.01918547203016693,
+      "baseline_return_pct": 9.842382942068184,
+      "candidate_return_pct": 11.970106332141416,
+      "wins_a": 4,
+      "trades_a": 15,
+      "wins_b": 4,
+      "trades_b": 15
+    },
+    {
+      "month": "2026-02",
+      "log_relative": -0.005142234106116423,
+      "baseline_return_pct": 5.3388564646226655,
+      "candidate_return_pct": 4.7985697351816015,
+      "wins_a": 6,
+      "trades_a": 13,
+      "wins_b": 6,
+      "trades_b": 13
+    },
+    {
+      "month": "2026-03",
+      "log_relative": -0.015526570331375262,
+      "baseline_return_pct": 0.6540999030601791,
+      "candidate_return_pct": -0.8966430449268592,
+      "wins_a": 6,
+      "trades_a": 11,
+      "wins_b": 5,
+      "trades_b": 12
+    },
+    {
+      "month": "2026-04",
+      "log_relative": 0.07344765472484839,
+      "baseline_return_pct": 43.21526871034189,
+      "candidate_return_pct": 54.130019494507934,
+      "wins_a": 8,
+      "trades_a": 19,
+      "wins_b": 8,
+      "trades_b": 19
+    },
+    {
+      "month": "2026-05",
+      "log_relative": 0.10144739066536575,
+      "baseline_return_pct": 193.65081064894989,
+      "candidate_return_pct": 225.00440407107956,
+      "wins_a": 12,
+      "trades_a": 21,
+      "wins_b": 12,
+      "trades_b": 20
+    },
+    {
+      "month": "2026-06",
+      "log_relative": -0.017111499441989635,
+      "baseline_return_pct": 68.8199692916102,
+      "candidate_return_pct": 65.95578164062816,
+      "wins_a": 9,
+      "trades_a": 17,
+      "wins_b": 9,
+      "trades_b": 17
+    },
+    {
+      "month": "2026-07",
+      "log_relative": -0.0015449554120879803,
+      "baseline_return_pct": 10.156820699430957,
+      "candidate_return_pct": 9.986764721390152,
+      "wins_a": 8,
+      "trades_a": 17,
+      "wins_b": 8,
+      "trades_b": 17
+    },
+    {
+      "month": "2026-08",
+      "log_relative": 0.001190396693168292,
+      "baseline_return_pct": 68.51027153963254,
+      "candidate_return_pct": 68.71098505028624,
+      "wins_a": 14,
+      "trades_a": 20,
+      "wins_b": 14,
+      "trades_b": 20
+    },
+    {
+      "month": "2026-09",
+      "log_relative": 0.014527329899447678,
+      "baseline_return_pct": 4.940681784664225,
+      "candidate_return_pct": 6.476317021635225,
+      "wins_a": 6,
+      "trades_a": 14,
+      "wins_b": 6,
+      "trades_b": 14
+    },
+    {
+      "month": "2026-10",
+      "log_relative": 0.013805216006624137,
+      "baseline_return_pct": 4.674832669695306,
+      "candidate_return_pct": 6.129912078433475,
+      "wins_a": 5,
+      "trades_a": 17,
+      "wins_b": 6,
+      "trades_b": 16
+    },
+    {
+      "month": "2026-11",
+      "log_relative": -0.00019667452692815094,
+      "baseline_return_pct": 0.13553064324174358,
+      "candidate_return_pct": 0.11583847166152239,
+      "wins_a": 2,
+      "trades_a": 5,
+      "wins_b": 2,
+      "trades_b": 5
+    }
+  ]
+}

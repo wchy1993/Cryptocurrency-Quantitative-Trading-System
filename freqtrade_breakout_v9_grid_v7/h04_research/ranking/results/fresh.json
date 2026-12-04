@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "initial_equity": 3000.0,
+    "end_equity": 2899.80004396,
+    "trades": 2,
+    "wins": 0,
+    "win_rate_pct": 0.0,
+    "return_pct": -3.339998534666666
+  },
+  "candidate": {
+    "initial_equity": 3000.0,
+    "end_equity": 2899.80004396,
+    "trades": 2,
+    "wins": 0,
+    "win_rate_pct": 0.0,
+    "return_pct": -3.339998534666666
+  },
+  "switch_opportunities": 0,
+  "same_published_signals": 2,
+  "identical_order_fills": true,
+  "orders_per_account": [
+    4,
+    4
+  ],
+  "start": "2026-12-01 00:00:00+00:00",
+  "end_exclusive": "2026-12-04 00:00:00+00:00",
+  "scope": "solo, each from 3000 USDT cash",
+  "snapshot_sha256": "9e7058aa8cc4d190edac06565ebe11665f7eeddfd3064b92245e889f5d5d9e1e",
+  "archive_count": 274,
+  "rest_candle_responses": 26,
+  "funding_responses": 50,
+  "fresh_minutes": 216000,
+  "verified_hourly_bars": 3600,
+  "verified_quarter_bars": 14400,
+  "verified_historical_prefix_rows": 4800
+}
