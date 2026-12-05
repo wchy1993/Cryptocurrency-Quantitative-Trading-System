@@ -1,0 +1,20 @@
+{
+  "fit": 215,
+  "validation": 146,
+  "year": {
+    "False": {
+      "n": 62,
+      "mean_R": -0.10220761721390471,
+      "win_pct": 54.83870967741935
+    },
+    "True": {
+      "n": 84,
+      "mean_R": 0.1631551803939424,
+      "win_pct": 61.904761904761905
+    }
+  },
+  "passed": true,
+  "weight_sha": "1aafe98a8c5460af9896a029e0cacd112699c5e75fb7ff309d074414fcc66dd0",
+  "last_validation_exit": "2023-11-30T06:00:00+00:00",
+  "samples_sha": "38ee322aa5df2d0ea129808f746462298c882d0554de1c4f089d2e744be1af14"
+}

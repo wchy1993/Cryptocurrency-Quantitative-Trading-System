@@ -1,0 +1,1450 @@
+{
+  "checks": {
+    "XVG/USDT:USDT": {
+      "pair": "XVG/USDT:USDT",
+      "files": {
+        "data/futures/XVG_USDT_USDT-1m-futures.feather": "23decbb820688ca7608dd224646127d0b07a028b3a7dd18e3f9b75b6068e0da5",
+        "minutes/XVG_USDT_USDT/ohlcv.npy": "08de798a4f92176710367bd62e30188e4d6a12ac9b0e750634f357c8b4f7e6e0",
+        "minutes/XVG_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/XVG_USDT_USDT-1h-futures.feather": "2c9ce6a4610145732b407b9c15d8aade43bf156821f3deacd3157c6d150dbfa2",
+        "data/futures/XVG_USDT_USDT-1h-mark.feather": "996c2d052922bb9f9f15ebcc8a807cd5027de4276a22957f32940bf66a56d524",
+        "data/futures/XVG_USDT_USDT-1h-funding_rate.feather": "922bc5c27aabfc8e6446764598e7794a9286ebc19ff322aef0b7255fae8ab000"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T16:00:00+00:00",
+          "rows": 3471
+        }
+      }
+    },
+    "BIGTIME/USDT:USDT": {
+      "pair": "BIGTIME/USDT:USDT",
+      "files": {
+        "data/futures/BIGTIME_USDT_USDT-1m-futures.feather": "3028def9e9c74ba730236e9fbf2d37b603450dc719865b8dd8e17f3bec56dad0",
+        "minutes/BIGTIME_USDT_USDT/ohlcv.npy": "4056bacc388906a93e95fe4bebde4c0c550ff7a3c907ed9ff833280a3ee6fe7d",
+        "minutes/BIGTIME_USDT_USDT/time.npy": "861dfdde70d9e16ce375f45bd329ae060dc93b4ff8efe3f34d6cb3b6970f1f45",
+        "data/futures/BIGTIME_USDT_USDT-1h-futures.feather": "e292ab8abadef8c7d74b6d4e2954aed6c2b23171b58c4d0f7da3c17e9f7ce929",
+        "data/futures/BIGTIME_USDT_USDT-1h-mark.feather": "d2c4abf8ff1e751f6b753270fc7cbf4015bfcc6d84ef9befdb1916567734f385",
+        "data/futures/BIGTIME_USDT_USDT-1h-funding_rate.feather": "6c92ca816d5520d62bb76c5ecaa185fc9bb32c1e53c28bcc565219c13dbe67fc"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-12T14:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1649370,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-12T14:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27490,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-12T13:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27467,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-12T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6951
+        }
+      }
+    },
+    "BNT/USDT:USDT": {
+      "pair": "BNT/USDT:USDT",
+      "files": {
+        "data/futures/BNT_USDT_USDT-1m-futures.feather": "959b7390fe057b3ead14d2839ac1109db5eb364925ac2bf1caeb6d656632a4f5",
+        "minutes/BNT_USDT_USDT/ohlcv.npy": "c00f59ca5b7213855b5c0870b18bdf73043eb48e0929bd868c1df7c90e2e351e",
+        "minutes/BNT_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/BNT_USDT_USDT-1h-futures.feather": "6abede529c5fa1b826cb21d033c819ae7e6fc16ff693655fd765962b4fce5052",
+        "data/futures/BNT_USDT_USDT-1h-mark.feather": "858a4717ee4530db2e9b7d2e48e5c776e81f754c2979e93434d8ccdb06edde03",
+        "data/futures/BNT_USDT_USDT-1h-funding_rate.feather": "3df4c7ce151cad0d32a57ccc179c4cc0844dd681bd0cf26eea87e35cf70761b0"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T16:00:00+00:00",
+          "rows": 3471
+        }
+      }
+    },
+    "POLYX/USDT:USDT": {
+      "pair": "POLYX/USDT:USDT",
+      "files": {
+        "data/futures/POLYX_USDT_USDT-1m-futures.feather": "fb4fcee29fbc6197c5f2a70ef475685521fbd4339ca267a4448f7b5cebb462dd",
+        "minutes/POLYX_USDT_USDT/ohlcv.npy": "7caafd114a8f5836517db1cdab289a40e1e34802ab58448120f22b18873b8b5f",
+        "minutes/POLYX_USDT_USDT/time.npy": "b130bba2602119dc33a85c162c7c46ceb7c3667ba2dcf9b46d968139758a3b07",
+        "data/futures/POLYX_USDT_USDT-1h-futures.feather": "5d2ebe944ef13d386fb6051335574fac9695934e20eb7df6379d77e67f157565",
+        "data/futures/POLYX_USDT_USDT-1h-mark.feather": "d5ea53669be55c6b33d59d55e5f9a8fa5807d7ef54927686eaa459ebce9284ce",
+        "data/futures/POLYX_USDT_USDT-1h-funding_rate.feather": "fd7ad011b8fa0e306fc73e8eea6a3fa8f03e8d8fc4194ce6475eed3de71717a2"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-25T02:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1631370,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-25T02:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27190,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-24T13:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27179,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-24T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6897
+        }
+      }
+    },
+    "ARK/USDT:USDT": {
+      "pair": "ARK/USDT:USDT",
+      "files": {
+        "data/futures/ARK_USDT_USDT-1m-futures.feather": "b33f3cfdbf99b80b76193edcbe4c3c8bfb6212fd45bc5529d5a242d2f87b15db",
+        "minutes/ARK_USDT_USDT/ohlcv.npy": "c29def7c9d90e2b6fc1ce823f44fa9d546176bbcb77ae76fad883bee4c352d59",
+        "minutes/ARK_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/ARK_USDT_USDT-1h-futures.feather": "a88fc1863fd07a91a5033119e59b053da9458776b0bdb23c2ea5d02686806a24",
+        "data/futures/ARK_USDT_USDT-1h-mark.feather": "905677acf23e6878699298ec5be80e6c59bad7eefcb5b6197f344a1450249a9c",
+        "data/futures/ARK_USDT_USDT-1h-funding_rate.feather": "267ba6177ed1cfa4c9041df24b910af90e49c19fd8adbf615e5c77b8cf90fff2"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 5692
+        }
+      }
+    },
+    "UMA/USDT:USDT": {
+      "pair": "UMA/USDT:USDT",
+      "files": {
+        "data/futures/UMA_USDT_USDT-1m-futures.feather": "763653dba031598d3b7d449fe480cebf9f9d8a23747ee7f8a815f597f9db0303",
+        "minutes/UMA_USDT_USDT/ohlcv.npy": "872cf1a1842c519a0d830e18a2810e71f89b4bb69daa57680d4b0d1fb7e7bd00",
+        "minutes/UMA_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/UMA_USDT_USDT-1h-futures.feather": "363481a63e6fe8a8ad0f40e5d04fc6f1f1eed7e0732846cdaf31fbbe7190a498",
+        "data/futures/UMA_USDT_USDT-1h-mark.feather": "6e79f66842135712b4de373e56102801a358af5f7c21009017514ef71feb0798",
+        "data/futures/UMA_USDT_USDT-1h-funding_rate.feather": "b7ed78b8af262be8a04cab8afa99da6b18a1eb0eff9739ad3aca3a435f68e40c"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6608
+        }
+      }
+    },
+    "WAXP/USDT:USDT": {
+      "pair": "WAXP/USDT:USDT",
+      "files": {
+        "data/futures/WAXP_USDT_USDT-1m-futures.feather": "c6042fe2287eb68e5dd9be04b4f90f3bce6be97b701870772e2306e5bf1188d5",
+        "minutes/WAXP_USDT_USDT/ohlcv.npy": "2b95cc503b1a47b25c280ab8238da75b0132ff7d971f6bb3edb7df2b2db09c54",
+        "minutes/WAXP_USDT_USDT/time.npy": "ed9343462b88452d4e74fede414211b33708770e8f4618d2dedb9ae5a38aed47",
+        "data/futures/WAXP_USDT_USDT-1h-futures.feather": "d1e9c4961593f02d024a30910470c920f627c5f99184feb4776569105180978b",
+        "data/futures/WAXP_USDT_USDT-1h-mark.feather": "67b5769e32d730484c05a44b9b1a6fee15778017548ea1f81e479f2768242954",
+        "data/futures/WAXP_USDT_USDT-1h-funding_rate.feather": "2030fb1ffb65aeefbadb982d9f28d83e62235968b57c11952b0aee4e28c75677"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-18T14:45:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1640715,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-18T14:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27346,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-18T06:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27330,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-18T08:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6878
+        }
+      }
+    },
+    "YGG/USDT:USDT": {
+      "pair": "YGG/USDT:USDT",
+      "files": {
+        "data/futures/YGG_USDT_USDT-1m-futures.feather": "bf44b06bf2c3c38e93c62ceaec54303611c22de9880513fc7402f073700e4898",
+        "minutes/YGG_USDT_USDT/ohlcv.npy": "56b8fb3f943d1272b3145dc054a74dc440d57faf1855c67133fdb9c0a35845bd",
+        "minutes/YGG_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/YGG_USDT_USDT-1h-futures.feather": "f5f93e0aa0c50ba318dbc3e3af39f02a860bd531d7715f0b5fd29436b1f16c58",
+        "data/futures/YGG_USDT_USDT-1h-mark.feather": "0cdbb5d81a76029e52a0f6214ba2de614724f79f9bf737e4523a0116748960d6",
+        "data/futures/YGG_USDT_USDT-1h-funding_rate.feather": "f2c85d1efec6ab8ec8f0e46efa5398ccd21ff5c46ce7c0288d5cba6ba76bcb03"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6907
+        }
+      }
+    },
+    "SPELL/USDT:USDT": {
+      "pair": "SPELL/USDT:USDT",
+      "files": {
+        "data/futures/SPELL_USDT_USDT-1m-futures.feather": "ca09221ab3231c448a86f349a32a47dbea079cf1b47564ae9b9d714d69454839",
+        "minutes/SPELL_USDT_USDT/ohlcv.npy": "9bac64324d74d514cef2d44267f155987970fe9c5caea91ede2b3eade6d66008",
+        "minutes/SPELL_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/SPELL_USDT_USDT-1h-futures.feather": "2bb9a0fec4f3ce749ba29ac68d319eb701b8d0c469f4ca9820509fab1e023dd4",
+        "data/futures/SPELL_USDT_USDT-1h-mark.feather": "ce82bf10d06016ce186c22a4756fba649a7b017d4248e98248306aa2100e9462",
+        "data/futures/SPELL_USDT_USDT-1h-funding_rate.feather": "60bf10ecdf131621b0080cac78bae8a39e7b271365caa3913e114d7b0f816aca"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T16:00:00+00:00",
+          "rows": 3471
+        }
+      }
+    },
+    "POWR/USDT:USDT": {
+      "pair": "POWR/USDT:USDT",
+      "files": {
+        "data/futures/POWR_USDT_USDT-1m-futures.feather": "fcc362736f8e149aef045642f55a6e11a8247390dc1aad425667a697eb6ea82f",
+        "minutes/POWR_USDT_USDT/ohlcv.npy": "d42f96380b76cb2893eabb516499291c25123fb8830e07a30d49d639ec68ef01",
+        "minutes/POWR_USDT_USDT/time.npy": "c3f2adc45ee0ec8bb15b413523e0d1b935943523ed0c37d0faf16047539d3b8b",
+        "data/futures/POWR_USDT_USDT-1h-futures.feather": "3cd9d5617ace1ef03e5e9fd2e77c61ac2b65c4fa6338c671f49e064a672f4213",
+        "data/futures/POWR_USDT_USDT-1h-mark.feather": "f106b722ae35753f5c3c43ab9799902a846d48941e3ad0c580f9b4886459276b",
+        "data/futures/POWR_USDT_USDT-1h-funding_rate.feather": "d83ab6d28dce75149966119394a51c056dd272ecc64fd74973760625fc2877f3"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-27T02:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1628490,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-27T02:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27142,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-26T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27132,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-26T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6786
+        }
+      }
+    },
+    "ARKM/USDT:USDT": {
+      "pair": "ARKM/USDT:USDT",
+      "files": {
+        "data/futures/ARKM_USDT_USDT-1m-futures.feather": "531438476ba311b04a5a2ce30727d8059a7f35833b182550eebf535e9d5c713d",
+        "minutes/ARKM_USDT_USDT/ohlcv.npy": "310b1ffd8a5ed64f1c55d3e38d1fc5e94f79f4e020f7904dcedffb81e7ae5541",
+        "minutes/ARKM_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/ARKM_USDT_USDT-1h-futures.feather": "40e758bd3f1ec645acb1ac42642b86d37ca00036e0a774047c500a82a5538e34",
+        "data/futures/ARKM_USDT_USDT-1h-mark.feather": "aaf0365b132a8c7cc9073020c6dca1fcb8ef4bd4cf5aa2a8d1c6daea0886d116",
+        "data/futures/ARKM_USDT_USDT-1h-funding_rate.feather": "471df2f9694ac12007b4718bbe22a2fbe261e1afc16f9c5256714c8ec518b51e"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T16:00:00+00:00",
+          "rows": 3471
+        }
+      }
+    },
+    "MAV/USDT:USDT": {
+      "pair": "MAV/USDT:USDT",
+      "files": {
+        "data/futures/MAV_USDT_USDT-1m-futures.feather": "e6a84c971c79b27c04140abc3a5342cafdc788542b4a8aa5474ba92eee04c481",
+        "minutes/MAV_USDT_USDT/ohlcv.npy": "04e180237cc8de85226d5aa27ae0d9b0fdb4dbe8c6709c78a20774fab3f82353",
+        "minutes/MAV_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/MAV_USDT_USDT-1h-futures.feather": "68f224df3b082f5deb95f5f578edcb9b6593320a57eb55e20e47eb454ae4c16d",
+        "data/futures/MAV_USDT_USDT-1h-mark.feather": "f867e0aad8321452cb96e316edc98cf462200898d09109f7aee5c92b97b12935",
+        "data/futures/MAV_USDT_USDT-1h-funding_rate.feather": "2da717704a9c6ca3edf910e00ddd9c58baeb0b14c81e0bdae499e18ffa35cf91"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T16:00:00+00:00",
+          "rows": 3471
+        }
+      }
+    },
+    "PENDLE/USDT:USDT": {
+      "pair": "PENDLE/USDT:USDT",
+      "files": {
+        "data/futures/PENDLE_USDT_USDT-1m-futures.feather": "927639fee1c10daca965a05a1061ddf9b27a8cdf8a36b9653a81dff402e1035d",
+        "minutes/PENDLE_USDT_USDT/ohlcv.npy": "cd6c05fae691f0f06d59263726e33db1096e03b7e197e3d9c80ba3e26a964b80",
+        "minutes/PENDLE_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/PENDLE_USDT_USDT-1h-futures.feather": "aabf6739691178f4c4d23c01e970ca0b6284006f094c82458c8d8a56fe318912",
+        "data/futures/PENDLE_USDT_USDT-1h-mark.feather": "0bc760b386eaa50812d449ae55b531ba28bc678595b04ef71885f3f86bc0b8e4",
+        "data/futures/PENDLE_USDT_USDT-1h-funding_rate.feather": "8d37aa41b8a2a8e2fb9ab47cefcc2ec777a9dbdbaafde9bd9da08f2252d739a0"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T16:00:00+00:00",
+          "rows": 3471
+        }
+      }
+    },
+    "GAS/USDT:USDT": {
+      "pair": "GAS/USDT:USDT",
+      "files": {
+        "data/futures/GAS_USDT_USDT-1m-futures.feather": "efdc2691950cbe0862c08e781df14d54b67ed2f0d8510a69b214c5d70f90f079",
+        "minutes/GAS_USDT_USDT/ohlcv.npy": "7cc4de23a55c9e0fbafd66740858a1168f08d3718728d38eb1fda9b822226b92",
+        "minutes/GAS_USDT_USDT/time.npy": "ddc119c9932eb2aaee5922bf4c3428e8d6cd477b151ea9aa66daa4d8759a8261",
+        "data/futures/GAS_USDT_USDT-1h-futures.feather": "7c15aa2dd89bfb235392ea5652586b6e518cf516aad3c03535e1d84d3befeff5",
+        "data/futures/GAS_USDT_USDT-1h-mark.feather": "5a182f4432099c9326d1f96f5d095b75c60c36dffb94dcdd40a0de530697f1ce",
+        "data/futures/GAS_USDT_USDT-1h-funding_rate.feather": "a55638a3f997104d753090b053b9171e3fb78ccd09de2f9090db83b0411b5c2c"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-25T02:45:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1631355,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-25T02:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27190,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-24T13:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27179,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-24T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6835
+        }
+      }
+    },
+    "BSV/USDT:USDT": {
+      "pair": "BSV/USDT:USDT",
+      "files": {
+        "data/futures/BSV_USDT_USDT-1m-futures.feather": "9fdb069e4c7f84aac06e3f9e210258cfb7a42e8f87ef05cd71c728fbda80bf9b",
+        "minutes/BSV_USDT_USDT/ohlcv.npy": "6f1823db55722e68bcc61b8c8ce2b959fefa1c8597cd6afac953a5079f37353d",
+        "minutes/BSV_USDT_USDT/time.npy": "95165e2054a6623c934afaddfc3b8b348822d5b234a1d9e8083c6a8823e71b2d",
+        "data/futures/BSV_USDT_USDT-1h-futures.feather": "0cad1334cac9b328cea32243e6a5f4032abb576e0476637d915cc50211970794",
+        "data/futures/BSV_USDT_USDT-1h-mark.feather": "d658fe1d5e9766cb065db4b695d219a51b572990983fce5d993a3d05d0220a6d",
+        "data/futures/BSV_USDT_USDT-1h-funding_rate.feather": "13e0df20cc222c5d4a5f6341e1515f01f69c26df8a18634fbe2c826307ee4c98"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-20T12:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1637970,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-20T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27300,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-20T06:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27282,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-20T08:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6824
+        }
+      }
+    },
+    "RIF/USDT:USDT": {
+      "pair": "RIF/USDT:USDT",
+      "files": {
+        "data/futures/RIF_USDT_USDT-1m-futures.feather": "beb3b82676bd00f49657fb46af073a08b274ee4621b1c338eb73e97473f8dbe3",
+        "minutes/RIF_USDT_USDT/ohlcv.npy": "fb90ab7ad4e0eba994e0a726ceaa66fb68bce83426142c7ead1e08b3cf8f79f7",
+        "minutes/RIF_USDT_USDT/time.npy": "f7abbb6d201b8a72efa49d89f214797027100d5cd72d54b848d059e9f9b672e2",
+        "data/futures/RIF_USDT_USDT-1h-futures.feather": "40ff0c4e41ddb5559558c587fd5846bd144783fe861117f5b718509065c06091",
+        "data/futures/RIF_USDT_USDT-1h-mark.feather": "a12315d495e001b009d2ad1b0427316326360abd30b0a0fd6f01293e05303ca0",
+        "data/futures/RIF_USDT_USDT-1h-funding_rate.feather": "48dbdb3a8d401fb1cacbd061839d57eed0463e1a181977aaf8678d475c2e3c56"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-21T12:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1636530,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-21T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27276,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-21T04:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27260,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-21T08:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6848
+        }
+      }
+    },
+    "NMR/USDT:USDT": {
+      "pair": "NMR/USDT:USDT",
+      "files": {
+        "data/futures/NMR_USDT_USDT-1m-futures.feather": "efd0b599edfddcb1de8dc91dec44844ad104d4815b5eb2e6de52fe0facd1271f",
+        "minutes/NMR_USDT_USDT/ohlcv.npy": "4e8205e2477c378a28dede5a473b06865053a0cc23489ef4b3355a73ff10971c",
+        "minutes/NMR_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/NMR_USDT_USDT-1h-futures.feather": "7277b92351d758a0e033c92a3f4782613a3199bb9c6e6dda7cef0211d0c7480c",
+        "data/futures/NMR_USDT_USDT-1h-mark.feather": "60a20c9509f46bda33a68c8df63dc47147a63484d76176095e50c0f5a8df89de",
+        "data/futures/NMR_USDT_USDT-1h-funding_rate.feather": "2d1caff0c63b79b095da5d29a5924f2213960477fce367648a344b546091ec6e"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6907
+        }
+      }
+    },
+    "1000XEC/USDT:USDT": {
+      "pair": "1000XEC/USDT:USDT",
+      "files": {
+        "data/futures/1000XEC_USDT_USDT-1m-futures.feather": "628d06b03aacfe5a0488920ce0c6d9196b360e5810693cba5482bf415de561c8",
+        "minutes/1000XEC_USDT_USDT/ohlcv.npy": "8bf88f5557f7f0b837bb44dfcadd2987869264ede94ee5c39c8e96e583355a3b",
+        "minutes/1000XEC_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/1000XEC_USDT_USDT-1h-futures.feather": "8acb6cbb6e70d222ac890701ca5f554c63ad1879a86669f8d0f7999361ad377d",
+        "data/futures/1000XEC_USDT_USDT-1h-mark.feather": "1afbb1fbeb1fd9eea1508a672503613f33619a753333094a91321250d0f016b3",
+        "data/futures/1000XEC_USDT_USDT-1h-funding_rate.feather": "7781c1513fa2e669fe71738e6b45e03ffc01e608f0bc862df31ec7b0fa49aa36"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 4065
+        }
+      }
+    },
+    "ONG/USDT:USDT": {
+      "pair": "ONG/USDT:USDT",
+      "files": {
+        "data/futures/ONG_USDT_USDT-1m-futures.feather": "c97b07cb655775eec6fff2c6accc89bfdaa8279a6368d69e3f3f073f155d6d6c",
+        "minutes/ONG_USDT_USDT/ohlcv.npy": "93b014838ddad1c389bef9adafcf3d3e4e5ca420c3c00c882d54e2c32c8bb617",
+        "minutes/ONG_USDT_USDT/time.npy": "fb21b2443ab55eb81c28a1dfc0c4350d6a5a9026852156c6ce82eb693fcb1c63",
+        "data/futures/ONG_USDT_USDT-1h-futures.feather": "9c1eb4330df03fbfc5960c9ec87c73b229a30a6f4844b354f3e43bb2e15ac91e",
+        "data/futures/ONG_USDT_USDT-1h-mark.feather": "ec4b1394d17766ad7bc3e81d6c712b1bfbd6fe48467ddc4f6e4f3dbe9b39dc5c",
+        "data/futures/ONG_USDT_USDT-1h-funding_rate.feather": "741fa684b33687fe0cc6cd7e682398ac41836e7f00b3ad0060ddd7f46ac50974"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-11-27T13:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1583220,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-11-27T13:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26387,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-11-27T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26364,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-11-27T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 7011
+        }
+      }
+    },
+    "ORDI/USDT:USDT": {
+      "pair": "ORDI/USDT:USDT",
+      "files": {
+        "data/futures/ORDI_USDT_USDT-1m-futures.feather": "b1469c6b27b8831205c8b0308c83d3aedb4dd37872cee30bcc36de3c85c66e8d",
+        "minutes/ORDI_USDT_USDT/ohlcv.npy": "de583f46b11dd585d39dbfaa3c74f1c5ed9bd9c310d32871d0ac8f9b1ba376e0",
+        "minutes/ORDI_USDT_USDT/time.npy": "f689e35bf3bfc7e6f41b6d0028bc80d70cad2b39654a1cb481964ec6f36ed8b1",
+        "data/futures/ORDI_USDT_USDT-1h-futures.feather": "89804deceb70d230c72b482049411e1d78693f23d962d667582398c6b7f75dcc",
+        "data/futures/ORDI_USDT_USDT-1h-mark.feather": "124249530011f94ed947fc8c8e30ca10e3ae9166e13e01617946c6457dedcedf",
+        "data/futures/ORDI_USDT_USDT-1h-funding_rate.feather": "9ada9369d4a81f25b454c74f166c941cbabe7606a89517bfabc21db7c69e7279"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-11-07T12:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1612050,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-11-07T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26868,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-11-07T11:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26845,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-11-07T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6715
+        }
+      }
+    },
+    "CAKE/USDT:USDT": {
+      "pair": "CAKE/USDT:USDT",
+      "files": {
+        "data/futures/CAKE_USDT_USDT-1m-futures.feather": "2ac9d6d39f2f428efa07a12bf8a55398dc9529718f534ed590a96d83afffdfe2",
+        "minutes/CAKE_USDT_USDT/ohlcv.npy": "a75713910bb1d8d17ea463967cae562d79e5009309fa8d3a4282698f96a112a7",
+        "minutes/CAKE_USDT_USDT/time.npy": "a16769141e27856aaf05657249e98a4586014aced718dac4f76aa22310614503",
+        "data/futures/CAKE_USDT_USDT-1h-futures.feather": "aa38f9e4c22f8fae7ffd0acbd3cbaefb17bf528f2f5456ff73c55269fa12469d",
+        "data/futures/CAKE_USDT_USDT-1h-mark.feather": "67466d15ea970ef0433bef5960bbb7aea59a34125fe11fbdae58a9681d38a346",
+        "data/futures/CAKE_USDT_USDT-1h-funding_rate.feather": "786877e4aa12fc76d4cff6da2222ebfc92f0ebf687752197323b2a6a278be85c"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-11-02T12:45:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1619235,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-11-02T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26988,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-11-02T08:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26968,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-11-02T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6745
+        }
+      }
+    },
+    "CKB/USDT:USDT": {
+      "pair": "CKB/USDT:USDT",
+      "files": {
+        "data/futures/CKB_USDT_USDT-1m-futures.feather": "8932e9bf3943ebc4f05f967f0a9ac3c1765b7314839f857263095a81187575c4",
+        "minutes/CKB_USDT_USDT/ohlcv.npy": "8872e174415b3e89812da29b43ae4775936b924aa1464b05d6617b2d5009f38a",
+        "minutes/CKB_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "data/futures/CKB_USDT_USDT-1h-futures.feather": "33b472bac65f8f6d3ec769c88d75a2e860b45f0010516e0d98b9f7445010c609",
+        "data/futures/CKB_USDT_USDT-1h-mark.feather": "ad0a3cc35f1ff6dcc3bea1e2a6af9485732d0d60168a668870aa752ebd81dde3",
+        "data/futures/CKB_USDT_USDT-1h-funding_rate.feather": "a6a9243da746bd3a2465ab17546a9e3f2280134534b8cef085dbd80d15f3c2ca"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1666080,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27768,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 27744,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-10-01T00:00:00+00:00",
+          "last": "2026-11-30T16:00:00+00:00",
+          "rows": 3471
+        }
+      }
+    },
+    "SUPER/USDT:USDT": {
+      "pair": "SUPER/USDT:USDT",
+      "files": {
+        "data/futures/SUPER_USDT_USDT-1m-futures.feather": "04a547b84dfa606d624cee7838d662bbc4cc63a9baaacedafb0371bb2a770eb8",
+        "minutes/SUPER_USDT_USDT/ohlcv.npy": "fa57ad86f68883b609e49570e1de69dd8abe95bd15f842e2b631c436b0cab971",
+        "minutes/SUPER_USDT_USDT/time.npy": "52938c2fa3931a38a018e75698ea43eb7034d8bc9d7f4ea3341fa0196ee4384c",
+        "data/futures/SUPER_USDT_USDT-1h-futures.feather": "97a3b584420cea9b6f1b143d477b0391674f0eba2c8452fb41c03ff6ebcd52a7",
+        "data/futures/SUPER_USDT_USDT-1h-mark.feather": "c9316588638e7173f8c585904030eea49ba185a3884c3ac11e9f7549d38b1cb8",
+        "data/futures/SUPER_USDT_USDT-1h-funding_rate.feather": "2b5f26722d1944598e703ea5b772b15540b364ab09875d75642cc7adea16da59"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-11-26T13:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1584660,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-11-26T13:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26411,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-11-26T11:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26389,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-11-26T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 7927
+        }
+      }
+    },
+    "MEME/USDT:USDT": {
+      "pair": "MEME/USDT:USDT",
+      "files": {
+        "data/futures/MEME_USDT_USDT-1m-futures.feather": "b4dfe9da28f5499f254dcd85c61246f64a8ac84e4ba9aec7f229da496a9d45f3",
+        "minutes/MEME_USDT_USDT/ohlcv.npy": "d36b53084abe2915223cfcef44e8462995b6ebf859bed076b2ea7f42bc119a20",
+        "minutes/MEME_USDT_USDT/time.npy": "cdf7d24a4389327f2b559ff2ddc79a71d71a5a7daa8ea004dbf2d3af702b72bc",
+        "data/futures/MEME_USDT_USDT-1h-futures.feather": "6861bb69e520fdfeeee11939f98fc3e6cae151c67bbca68bb7920d302eb4d7d1",
+        "data/futures/MEME_USDT_USDT-1h-mark.feather": "7eafbed62602d7f40a32358ea644b350ecc9ab511d3b98d6bbbd51a043a42a2d",
+        "data/futures/MEME_USDT_USDT-1h-funding_rate.feather": "547131f485cef501da6718df9d867908afc7eac22f2d2889cb3e646e27b1c888"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-11-03T12:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1617840,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-11-03T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26964,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-11-03T10:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26942,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-11-03T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6739
+        }
+      }
+    },
+    "KAS/USDT:USDT": {
+      "pair": "KAS/USDT:USDT",
+      "files": {
+        "data/futures/KAS_USDT_USDT-1m-futures.feather": "9989ec1467ad730b493890e54a7e521e71db3e39f8425d7016b563d6bcdd8cf5",
+        "minutes/KAS_USDT_USDT/ohlcv.npy": "2567ec94980b29fa72befad5b1403d182531104807a324c6ed920cc29336237f",
+        "minutes/KAS_USDT_USDT/time.npy": "9a77dc9f2e91f5bf14ea9ccaff645784e7709974505a521fbe494096bb7d0fe9",
+        "data/futures/KAS_USDT_USDT-1h-futures.feather": "1a4309de16f0edabc51aca9967888cc8ce14ebfcbaf13ab728206b2aebdef4ab",
+        "data/futures/KAS_USDT_USDT-1h-mark.feather": "5538d19965af809ce007a1e33f0c55d81ed0871b53af9a275936f7611b1e2144",
+        "data/futures/KAS_USDT_USDT-1h-funding_rate.feather": "515a007fe056db842c93f7ea062426a027cf69f6086eb7c0c2c140a754b9cafa"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-11-17T02:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1598280,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-11-17T02:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26638,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-11-16T14:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26626,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-11-16T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6660
+        }
+      }
+    },
+    "TWT/USDT:USDT": {
+      "pair": "TWT/USDT:USDT",
+      "files": {
+        "data/futures/TWT_USDT_USDT-1m-futures.feather": "f8bc4f6f1b4fb8fb0c0155a6a5f99cf8710da2c53748c2a51fcf3aa3008b3d54",
+        "minutes/TWT_USDT_USDT/ohlcv.npy": "5ffc23e7821ae532853b8844dd046da2d4d95f1d6835ce073bb919a0a50b9987",
+        "minutes/TWT_USDT_USDT/time.npy": "5ee904fdec70f01b945bccc8d1a5fa573a23065dcd8ecc058add886a66819405",
+        "data/futures/TWT_USDT_USDT-1h-futures.feather": "68cec154d44217be2e7e6dba3e54d0aba3580d5922a29993b21738df68eb1051",
+        "data/futures/TWT_USDT_USDT-1h-mark.feather": "feb38ded317ce0729a6175939434955729e18b9cbe64155ccc0b0a855f807e9b",
+        "data/futures/TWT_USDT_USDT-1h-funding_rate.feather": "4e970c454bbfb185c451cf5fca5bbcdd5ea8287466b35b982f4ce34ea83edc5c"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-11-03T14:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1617690,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-11-03T14:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26962,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-11-03T06:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26946,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-11-03T08:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6740
+        }
+      }
+    },
+    "ILV/USDT:USDT": {
+      "pair": "ILV/USDT:USDT",
+      "files": {
+        "data/futures/ILV_USDT_USDT-1m-futures.feather": "1c752702a3930628b3e84b0efb4852febb842db55c2c45ddb31e0309f241ddce",
+        "minutes/ILV_USDT_USDT/ohlcv.npy": "20c7918b6997d5133afb008ba843c7c83f9b593e9a7307fee623afdd6037144a",
+        "minutes/ILV_USDT_USDT/time.npy": "72f1379c42e1358f144f479df7e3e22e2869c3a004b2d2ceb0fe0b3fc7f3f2c2",
+        "data/futures/ILV_USDT_USDT-1h-futures.feather": "c36b03425b43c9696ed7ca6ce464840d0c57979552520e6cd241a76c17099dbd",
+        "data/futures/ILV_USDT_USDT-1h-mark.feather": "0b509e9ed0bfa1c3a605e79ad9a14794757dc3779e2e6db8ef1eff3b51674dc3",
+        "data/futures/ILV_USDT_USDT-1h-funding_rate.feather": "093680a8dfc4d894a4de9721bb03b800e0a29aea44854ae6eaa72d990705aa42"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-11-10T16:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1607490,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-11-10T16:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26792,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-11-10T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26772,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-11-10T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6697
+        }
+      }
+    },
+    "ETHW/USDT:USDT": {
+      "pair": "ETHW/USDT:USDT",
+      "files": {
+        "data/futures/ETHW_USDT_USDT-1m-futures.feather": "fadc29cb683493fbaa92d2195ada603b7eaa1f9092c71a9b8c478e5292c93c21",
+        "minutes/ETHW_USDT_USDT/ohlcv.npy": "68882af8753135e6fba750397ebc1fdae7236a979233b1767c0816fb386f7a2d",
+        "minutes/ETHW_USDT_USDT/time.npy": "c5ee6b143d924f20871acc2f077c60997d00661d7f5171545e627fdba53b379c",
+        "data/futures/ETHW_USDT_USDT-1h-futures.feather": "fd9e620084381cc68185d6e7c048c5d5c0ca23b31fef1ff0ffa1dda9d31a9f71",
+        "data/futures/ETHW_USDT_USDT-1h-mark.feather": "f6d00a10f88941dcf64cb8164cc2ea998f0fe646a78b31210ac1b169ed0477e8",
+        "data/futures/ETHW_USDT_USDT-1h-funding_rate.feather": "8a13f29955ee8886b4ec529f70079c5c3da2ddd9bac4bbfdf02a1fb051993a78"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-11-28T12:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1581810,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-11-28T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26364,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-11-28T08:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26344,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-11-28T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6589
+        }
+      }
+    },
+    "PYTH/USDT:USDT": {
+      "pair": "PYTH/USDT:USDT",
+      "files": {
+        "data/futures/PYTH_USDT_USDT-1m-futures.feather": "bab30d6be9c345837fe9032932ef33c53a5232a42dd8afd5360529efffac7115",
+        "minutes/PYTH_USDT_USDT/ohlcv.npy": "a34fa6d383e48cd0ac985cf08fb60ae3730ef884d203245b45681297e132b641",
+        "minutes/PYTH_USDT_USDT/time.npy": "fc1d99f9eec6dcfcc5f6801ee188deb347079598317311c2e5aed5db2f0fe1d4",
+        "data/futures/PYTH_USDT_USDT-1h-futures.feather": "ff6167d5ccd0a043cbdf7a59688c198214c73d9efe2eaf411e0a72e6f3afe00f",
+        "data/futures/PYTH_USDT_USDT-1h-mark.feather": "998e235cb115770cfb32db3e51159684a6281495b1e4eef2c7dd44e01538858d",
+        "data/futures/PYTH_USDT_USDT-1h-funding_rate.feather": "cf48243aa21c4c9447f6034bc642be94e897200b5291329dd17fd8f0826d2635"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-11-22T14:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1590330,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-11-22T14:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26506,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-11-22T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26484,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-11-22T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6625
+        }
+      }
+    },
+    "1000SATS/USDT:USDT": {
+      "pair": "1000SATS/USDT:USDT",
+      "files": {
+        "data/futures/1000SATS_USDT_USDT-1m-futures.feather": "d2b1ee8caa79b6ad16018a879631016d27fc1024d9372355dacb9bb5ecdfde2d",
+        "minutes/1000SATS_USDT_USDT/ohlcv.npy": "48f959ce1b6619ed6043227cc767b69ed8329958bc31ab89a9656d725fb68432",
+        "minutes/1000SATS_USDT_USDT/time.npy": "8bf0bd39212e6d7fba7ba6c34aeeb3f35bc6bc0983dc6c340a3e60f90f8b7b86",
+        "data/futures/1000SATS_USDT_USDT-1h-futures.feather": "1fcaf3eea82fba700966de184876f2e6fe5dde88d3e1e16e27a2948725ce994c",
+        "data/futures/1000SATS_USDT_USDT-1h-mark.feather": "1a13e06f46efcd1d91472229d886a8f3c40409e86867ae329cf583f083303fda",
+        "data/futures/1000SATS_USDT_USDT-1h-funding_rate.feather": "8196baefad446822b3fd24c5b6526f058d6d1d4ff98a9aeb0f67f2031ad7da51"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-12-12T14:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1561560,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-12-12T14:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26026,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-12-12T10:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 26006,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-12-12T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6505
+        }
+      }
+    },
+    "AUCTION/USDT:USDT": {
+      "pair": "AUCTION/USDT:USDT",
+      "files": {
+        "data/futures/AUCTION_USDT_USDT-1m-futures.feather": "3cbb50606949d7e7049816949f2a1f31071c2a166ca9a64ee14d57ff96cf0df6",
+        "minutes/AUCTION_USDT_USDT/ohlcv.npy": "cf8219348aaa69450fd70f7ca87ec29a21eeea4afcb492d229e2b6c5786a5401",
+        "minutes/AUCTION_USDT_USDT/time.npy": "b12f13f7dba6e2a6eb8f95584fa29c4c95aa1cc78c6cfb869c6f9763cf1f5410",
+        "data/futures/AUCTION_USDT_USDT-1h-futures.feather": "baf6d69891af8937f05bdf30856d990005671927fd1f0893b6055809351fec9a",
+        "data/futures/AUCTION_USDT_USDT-1h-mark.feather": "8d674f25433e23841eae2d7064398fcd4a84b1fdc13294a93b5c97d68364d7bc",
+        "data/futures/AUCTION_USDT_USDT-1h-funding_rate.feather": "435206e3175948ad677581a10eb638ddab8449547542402c4de9c604c6956e79"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-12-15T13:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1557300,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-12-15T13:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 25955,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-12-15T11:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 25933,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-12-15T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6549
+        }
+      }
+    },
+    "MOVR/USDT:USDT": {
+      "pair": "MOVR/USDT:USDT",
+      "files": {
+        "data/futures/MOVR_USDT_USDT-1m-futures.feather": "077a0b602a929333076f12f211f23f0e0220752f9d7b78b895a39b647662f242",
+        "minutes/MOVR_USDT_USDT/ohlcv.npy": "edc03d1a4c068634547954ea296ec32c69ce4998f222364266d5d4693a9de8c7",
+        "minutes/MOVR_USDT_USDT/time.npy": "15bf5910c3bb36b4eb961a86610a74b17ca2cdab53ac565d82e4c53b20d88fb9",
+        "data/futures/MOVR_USDT_USDT-1h-futures.feather": "d1ee69001752891c7589d5976f8a9fe104a35ae3188ec62a58dd1302913d8391",
+        "data/futures/MOVR_USDT_USDT-1h-mark.feather": "ea10ff21590b635b42c3723e00200a42d148904acca5f1ef8e28f555b714b9f1",
+        "data/futures/MOVR_USDT_USDT-1h-funding_rate.feather": "e2f71bcf04171ba669c799b8fdb6b4321b2595733f34cb7b3660027fec7b8999"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2023-12-26T12:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1541490,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2023-12-26T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 25692,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2023-12-26T09:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 25671,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2023-12-26T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6421
+        }
+      }
+    },
+    "MANTA/USDT:USDT": {
+      "pair": "MANTA/USDT:USDT",
+      "files": {
+        "data/futures/MANTA_USDT_USDT-1m-futures.feather": "da110dfc3290be1c469c36d976a6917f49c14fe42ceb8df05144fbcbb0736d57",
+        "minutes/MANTA_USDT_USDT/ohlcv.npy": "76273728318770ac650580e25ed32e22b0036655716b3e971b0cf0d568b37fd1",
+        "minutes/MANTA_USDT_USDT/time.npy": "7a366e8db6652f373a349d9a148eb0fe2aabffba648d51c7c78ab5f6f5ca1c32",
+        "data/futures/MANTA_USDT_USDT-1h-futures.feather": "9687687632315788fc4b9b24385b2251ee8ddc5172fdb88c7b59446d6a15e58d",
+        "data/futures/MANTA_USDT_USDT-1h-mark.feather": "cb5442277e0c872419ff9d467c4dd0d0020eca66c64a2b3ef74e4a679b397dbc",
+        "data/futures/MANTA_USDT_USDT-1h-funding_rate.feather": "2a5bddbc88029977a0c7492b4fac297fdbc61e720390854be293909e113aa5c2"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2024-01-18T14:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1508280,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2024-01-18T14:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 25138,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2024-01-18T10:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 25118,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2024-01-18T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6283
+        }
+      }
+    },
+    "JUP/USDT:USDT": {
+      "pair": "JUP/USDT:USDT",
+      "files": {
+        "data/futures/JUP_USDT_USDT-1m-futures.feather": "fced6dd8896082fd2b97c26dd56488d3d18863de07d99be1b10bcd0592b26140",
+        "minutes/JUP_USDT_USDT/ohlcv.npy": "b960b60d4760f2a194766cc718a2aff410b920dfe27dd1943c8529ad8b31e195",
+        "minutes/JUP_USDT_USDT/time.npy": "87716082cd9d4696567acec2d20cce13d857f23e9c6aff7953a564b8d88b479a",
+        "data/futures/JUP_USDT_USDT-1h-futures.feather": "7e1394f423167ab6e72a7dc1af967f25ac63fd42c2340a77731279067664b761",
+        "data/futures/JUP_USDT_USDT-1h-mark.feather": "61bc2db237dd4e496585d9696064daec5c2b22a68cd0b0524b417d460fd6caeb",
+        "data/futures/JUP_USDT_USDT-1h-funding_rate.feather": "6a767ac2a08154bfe700e2fc06ef97dce8b615fd1ad2181a86fc75cf76dacc44"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2024-01-31T18:30:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1489290,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2024-01-31T18:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24822,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2024-01-31T17:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24799,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2024-02-01T04:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6202
+        }
+      }
+    },
+    "ALT/USDT:USDT": {
+      "pair": "ALT/USDT:USDT",
+      "files": {
+        "data/futures/ALT_USDT_USDT-1m-futures.feather": "9a8df3c6945af8cfe43181657e86f82dc6cdf90244dbc9cffa42fc2d0e4620ef",
+        "minutes/ALT_USDT_USDT/ohlcv.npy": "c3870534cb287d0a799c336232e30784931b9c2b232d6f3d045c464e574ff54f",
+        "minutes/ALT_USDT_USDT/time.npy": "e74598ace0ad295945f6aecf7166652cb15448defcadb93ad8525c6fa18121a4",
+        "data/futures/ALT_USDT_USDT-1h-futures.feather": "a15aa583e31fc1a5f7b9cfaff89a86fa7e7cf3d48869a7809ed5427efa0de315",
+        "data/futures/ALT_USDT_USDT-1h-mark.feather": "30b333be8bf3c477b75cd95c210a8e70647decc4b5cb7f738c54e28e02695a3b",
+        "data/futures/ALT_USDT_USDT-1h-funding_rate.feather": "44b9929965b10bcbabd379c193c3c734d591fdc87eac1cecc109520c9d9b0b44"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2024-01-25T14:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1498200,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2024-01-25T14:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24970,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2024-01-25T11:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24949,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2024-01-25T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6241
+        }
+      }
+    },
+    "XAI/USDT:USDT": {
+      "pair": "XAI/USDT:USDT",
+      "files": {
+        "data/futures/XAI_USDT_USDT-1m-futures.feather": "730990d67792553c11cb9bfc41cd41a70695fb7dd0e0a852f80d573570e52996",
+        "minutes/XAI_USDT_USDT/ohlcv.npy": "4b6eb53b66fcc2d26441ccb1361fe9087ba1b79f247c771de3d1df53a16092be",
+        "minutes/XAI_USDT_USDT/time.npy": "dd529cda8f7df9c77dc9cc91e7d1f95dc6dfcdafbb15a9eefd2e696682204d83",
+        "data/futures/XAI_USDT_USDT-1h-futures.feather": "ca9f8f1e4503680bc83c9dc54b36fd1196736453027960296ceb07dd19fd285b",
+        "data/futures/XAI_USDT_USDT-1h-mark.feather": "52bde85e517b0979dc574ca2778c0c8ea786e41418c8ad04395f78735f0edf2d",
+        "data/futures/XAI_USDT_USDT-1h-funding_rate.feather": "3299b94c08d730b7c63bb2a29b4a35fb32912ecadffa1426be74f47ecb2df34c"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2024-01-09T14:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1521240,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2024-01-09T14:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 25354,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2024-01-09T10:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 25334,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2024-01-09T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6337
+        }
+      }
+    },
+    "GLM/USDT:USDT": {
+      "pair": "GLM/USDT:USDT",
+      "files": {
+        "data/futures/GLM_USDT_USDT-1m-futures.feather": "79f69e6755828d2c056a976551c6beac37239c22ede6bc32d3f42e8ecd03070f",
+        "minutes/GLM_USDT_USDT/ohlcv.npy": "3c967ad5ac14253632579a174985d9c737dacaf4175779c3a3f4ccb30020130f",
+        "minutes/GLM_USDT_USDT/time.npy": "b3af45d23b6ba42e86f6a39c7d812ed46b51ba19d4852f59f8fa6af3f38d4ab8",
+        "data/futures/GLM_USDT_USDT-1h-futures.feather": "c4570a9958f6ffbd4f1d4e8a323c246e03f88d56bd207bab8cf9f6e498682fb6",
+        "data/futures/GLM_USDT_USDT-1h-mark.feather": "751d4afca6f82a9cd0ec82ca3a82ff4f7277041bb2cb95cc65e86138a3c97cb7",
+        "data/futures/GLM_USDT_USDT-1h-funding_rate.feather": "38117d9865dfb17e43edba17a5a3de67ae55112a7286247967c4499e9dfc99f3"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2024-02-22T10:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1458120,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2024-02-22T10:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24302,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2024-02-22T05:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24283,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2024-02-22T08:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6075
+        }
+      }
+    },
+    "STRK/USDT:USDT": {
+      "pair": "STRK/USDT:USDT",
+      "files": {
+        "data/futures/STRK_USDT_USDT-1m-futures.feather": "3ccd0e264c87411946e2661de4a987518c2f3968c96ecd3e3b49c398130a8644",
+        "minutes/STRK_USDT_USDT/ohlcv.npy": "514a0bf4bbe29d5b0b89d8abe4130b735d1fe5bff5d05314b138ca0860b96f7b",
+        "minutes/STRK_USDT_USDT/time.npy": "f89d6d767b116881b002371eda3037361ef97933df8f198cddc77d888bd36f0d",
+        "data/futures/STRK_USDT_USDT-1h-futures.feather": "4e0a61732633ce1714748c581731a5e2ceda68713a5d5845ecd7dd4dcd48f3e1",
+        "data/futures/STRK_USDT_USDT-1h-mark.feather": "cadec9ceefbeaab0afb18a83ef798bf6b8dc67bd47bf60eaf8f1c2de4ff8cdda",
+        "data/futures/STRK_USDT_USDT-1h-funding_rate.feather": "42455b6f58bbc341d183ea768bb24058e8bd3dd41f955377ca75dcbb6ad4837d"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2024-02-20T17:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1460580,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2024-02-20T17:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24343,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2024-02-20T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24324,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2024-02-20T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6085
+        }
+      }
+    },
+    "PIXEL/USDT:USDT": {
+      "pair": "PIXEL/USDT:USDT",
+      "files": {
+        "data/futures/PIXEL_USDT_USDT-1m-futures.feather": "bc4d88b8bf1dbfb658c3abc3d57e2256745b4257d61263b52eed9633f9ef70c9",
+        "minutes/PIXEL_USDT_USDT/ohlcv.npy": "b2e2fc5af6eee78a9fa4fdf0cc72c827c97d7dd50b041d9fcdd45c3e5fcd5681",
+        "minutes/PIXEL_USDT_USDT/time.npy": "ed02d1d3f559ddb3a673ebdb5e0641526d2d74bfeb70d505b9c8becf4ad6e74b",
+        "data/futures/PIXEL_USDT_USDT-1h-futures.feather": "3edc97286d78c0f999f917cede46fc1d18700ba7ce5bae2704be942d3c37e93b",
+        "data/futures/PIXEL_USDT_USDT-1h-mark.feather": "d8b8d34e03f6e957607661ac70494d9eb37f17d601f4d59547029710a5cb8b54",
+        "data/futures/PIXEL_USDT_USDT-1h-funding_rate.feather": "0a9c944eb805ec3eb11e31dd5a38f468d4db2cce1efa669fd77571b1f348d331"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2024-02-19T15:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1462140,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2024-02-19T15:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24369,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2024-02-19T12:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24348,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2024-02-19T16:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6130
+        }
+      }
+    },
+    "DYM/USDT:USDT": {
+      "pair": "DYM/USDT:USDT",
+      "files": {
+        "data/futures/DYM_USDT_USDT-1m-futures.feather": "1aaacbf25cff7f4c9f43ba2dc83bd86cb25d13d7379228ce12a8114f67d8b5ec",
+        "minutes/DYM_USDT_USDT/ohlcv.npy": "a7c6a799ee99a63b3af6355d64de9b847efd9d27d2ce38be1ff6428020e19fd3",
+        "minutes/DYM_USDT_USDT/time.npy": "aefbdaad6e3c92698c9444eaad79b6f7cdcb69df3990bd85d44f53d78499028b",
+        "data/futures/DYM_USDT_USDT-1h-futures.feather": "7259ce342748c3fd10822938506f6b908229f7db2122b3d5e33b54681b5ec968",
+        "data/futures/DYM_USDT_USDT-1h-mark.feather": "055aea8119a6def2dd7c67346846cc5f8ffe9d22614f3d4934433834de7a0fc0",
+        "data/futures/DYM_USDT_USDT-1h-funding_rate.feather": "ea4c98b82de030eeb621dfa050494e2591b364b04a081dc45945b739745ade20"
+      },
+      "coverage": {
+        "1m-futures": {
+          "first": "2024-02-07T07:00:00+00:00",
+          "last": "2026-11-30T23:59:00+00:00",
+          "rows": 1479900,
+          "missing": 0
+        },
+        "1h-futures": {
+          "first": "2024-02-07T07:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24665,
+          "missing": 0
+        },
+        "1h-mark": {
+          "first": "2024-02-07T03:00:00+00:00",
+          "last": "2026-11-30T23:00:00+00:00",
+          "rows": 24645,
+          "missing": 0
+        },
+        "1h-funding_rate": {
+          "first": "2024-02-07T08:00:00+00:00",
+          "last": "2026-11-30T20:00:00+00:00",
+          "rows": 6165
+        }
+      }
+    }
+  },
+  "source": "fa1e40afa3599e42db061b4c85ba813f1c3089be4b86d5d86a792f6005e50cd6",
+  "markets": "1f257b6de5ad1e593fba46a42fe51c88d57e1dcbd798e99610fb9e35f7e9c803",
+  "schedules": {
+    "cohort_e": "ea5ac61a5a1899c07dbf1e9542b2411e8346341b49ba679a029d8fe333fb42e3",
+    "cohort_f": "fc41769ab0e0a4bb5e769b27ab5b6d000522388883341783022c3a4b1905bcc0"
+  }
+}

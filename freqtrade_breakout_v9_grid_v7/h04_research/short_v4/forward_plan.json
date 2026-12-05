@@ -1,0 +1,7 @@
+{
+  "start_utc": "2026-12-05T15:00:00Z",
+  "first_snapshot_exclusive": "2026-12-05T15:15:00Z",
+  "purpose": "Preannounced comparison starting with the first hourly decision after freezing the candidate. Open three separate, flat 3,000-USDT simulated wallets for original quality, V2 and half_model. Use only subsequent realized market minutes as outcomes and the same prior historical data for warm-up. Candidates, weights and thresholds stay fixed. A replay of subsequently published candles must never be labelled an actual exchange fill.",
+  "execution": "Base fee of 8bp plus 5bp friction on each side. Bound quantity before order by past minute volume, allocate at most 5% of the matching contract's volume per minute. Delay unfillable exits. Mark still-open shorts at the last observed minute, charge actual paid fees, do not book a forced liquidation fee. Report resolved orders and independent observed live signal separately. No account or order credentials.",
+  "continuation": "Each on-demand run replays from the original flat start to an explicitly closed minute under the unchanged policy, records the market digest, and retains a separate immutable dated result."
+}

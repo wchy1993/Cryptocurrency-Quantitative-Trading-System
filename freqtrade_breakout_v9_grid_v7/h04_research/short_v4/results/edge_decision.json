@@ -1,0 +1,63 @@
+{
+  "passed": false,
+  "validation": {
+    "fit": 215,
+    "validation": 146,
+    "year": {
+      "False": {
+        "n": 62,
+        "mean_R": -0.10220761721390471,
+        "win_pct": 54.83870967741935
+      },
+      "True": {
+        "n": 84,
+        "mean_R": 0.1631551803939424,
+        "win_pct": 61.904761904761905
+      }
+    },
+    "passed": true,
+    "weight_sha": "1aafe98a8c5460af9896a029e0cacd112699c5e75fb7ff309d074414fcc66dd0",
+    "last_validation_exit": "2023-11-30T06:00:00+00:00",
+    "samples_sha": "38ee322aa5df2d0ea129808f746462298c882d0554de1c4f089d2e744be1af14"
+  },
+  "pools": {
+    "fixed50": {
+      "full": {
+        "start": "2023-12-01 00:00:00+00:00",
+        "end_exclusive": "2025-12-01 00:00:00+00:00",
+        "initial_equity": 3000.0,
+        "end_equity": 4314.956049225467,
+        "return_pct": 43.831868307515556,
+        "trades": 237,
+        "wins": 137,
+        "win_rate_pct": 57.80590717299579,
+        "profit_factor": 1.4982483083738416,
+        "hourly_drawdown_pct": 5.215713965713508
+      },
+      "minimum_return": 39.29399118410062,
+      "maximum_drawdown": 6.1596903906737115,
+      "beats_return": true,
+      "contains_drawdown": true
+    },
+    "daily30": {
+      "full": {
+        "start": "2023-12-01 00:00:00+00:00",
+        "end_exclusive": "2025-12-01 00:00:00+00:00",
+        "initial_equity": 3000.0,
+        "end_equity": 4286.081843508714,
+        "return_pct": 42.86939478362379,
+        "trades": 233,
+        "wins": 139,
+        "win_rate_pct": 59.65665236051502,
+        "profit_factor": 1.450885083358889,
+        "hourly_drawdown_pct": 10.057510070948982
+      },
+      "minimum_return": 53.383927084949946,
+      "maximum_drawdown": 12.458343224685574,
+      "beats_return": false,
+      "contains_drawdown": true
+    }
+  },
+  "weights": "1aafe98a8c5460af9896a029e0cacd112699c5e75fb7ff309d074414fcc66dd0",
+  "plan": "6ed64a4a10f08ffd57fb0c45e28d77ad28024f5b9e5c16ca6fe0ce63400f0f4c"
+}
