@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 import requests
 
-from paths import ALL,HOLD,MARKETS,RESULTS,RULES,default_source,digest,read_json,save_json,stem,utc
+from paths import ALL,HOLD,MARKETS,RESULTS,WINDOWS,default_source,digest,read_json,save_json,stem,utc
 import prepare_early
 from archives import archive_key,fetch
 from inputs import OHLCV
@@ -148,7 +148,7 @@ def build():
     metadata=read_json(HOLD/'markets.json')
     metadata['BTC/USDT:USDT']=read_json(MARKETS)['BTC/USDT:USDT']
     save_json(HOLD/'markets.json',metadata)
-    start,end=map(utc,RULES['external'])
+    start,end=map(utc,WINDOWS['data_coverage'])
     with patch.multiple(prepare_early,EARLY=HOLD,RESULTS=RESULTS/'external',MARKETS=HOLD/'markets.json',
                         REFERENCE=pairs,FIRST=utc('2023-06-01'),START=start,END=end,
                         restore_traded_days=complete_days,complete_marks=complete_marks,

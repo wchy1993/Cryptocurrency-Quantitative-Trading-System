@@ -13,6 +13,10 @@ RESULTS=HERE/'results'
 WORK=V1_WORK.parent/'short_v2'
 HOLD=WORK/'external'
 RULES=read_json(HERE/'protocol.json')
+WINDOWS=read_json(HERE/'evaluation_windows.json')
+if WINDOWS['external'][0]!=RULES['calibration'][1] or WINDOWS['forward'][0]!=RULES['develop2'][1]:
+    raise ValueError('An external wallet would begin before its applicable selection cutoff')
+RULES=dict(RULES,external=WINDOWS['external'])
 STRATEGY=PROJECT/'user_data'/'strategies'/'WeaknessRetestShort.py'
 MODEL=STRATEGY.with_name('weakness_short_model.json')
 CHOICE=STRATEGY.with_name('weakness_short_v2_rule.json')
