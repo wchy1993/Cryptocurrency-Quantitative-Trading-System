@@ -1,0 +1,284 @@
+{
+  "start": "2026-11-30T15:00:00+00:00",
+  "end": "2026-12-05T12:53:00+00:00",
+  "timezone": "Asia/Tokyo",
+  "pairs": 50,
+  "minute_candles_per_pair": 7073,
+  "equity": 3059.47443368,
+  "return_pct": 1.9824811226666572,
+  "realized": 59.47443368,
+  "unrealized": 0,
+  "minute_close_drawdown_pct": 1.1454416856117033,
+  "signals": [
+    {
+      "pair": "DASH/USDT:USDT",
+      "entry": "2026-12-01T07:00:00+00:00",
+      "score": 0.09596785966084113,
+      "plan": null
+    },
+    {
+      "pair": "ENA/USDT:USDT",
+      "entry": "2026-12-01T07:00:00+00:00",
+      "score": 0.014984481012847106,
+      "plan": null
+    },
+    {
+      "pair": "WLD/USDT:USDT",
+      "entry": "2026-12-01T07:00:00+00:00",
+      "score": 0.08100610651555394,
+      "plan": null
+    },
+    {
+      "pair": "1000PEPE/USDT:USDT",
+      "entry": "2026-12-01T08:00:00+00:00",
+      "score": 0.044621505876097096,
+      "plan": null
+    },
+    {
+      "pair": "1000BONK/USDT:USDT",
+      "entry": "2026-12-01T09:00:00+00:00",
+      "score": 0.04879081694044171,
+      "plan": null
+    },
+    {
+      "pair": "VIRTUAL/USDT:USDT",
+      "entry": "2026-12-01T09:00:00+00:00",
+      "score": 0.042425143220207774,
+      "plan": null
+    },
+    {
+      "pair": "BCH/USDT:USDT",
+      "entry": "2026-12-01T14:00:00+00:00",
+      "score": 0.08803028844802539,
+      "plan": null
+    },
+    {
+      "pair": "BNB/USDT:USDT",
+      "entry": "2026-12-01T14:00:00+00:00",
+      "score": 0.08943935856368863,
+      "plan": null
+    },
+    {
+      "pair": "BTC/USDT:USDT",
+      "entry": "2026-12-01T14:00:00+00:00",
+      "score": 0.029518695956642315,
+      "plan": null
+    },
+    {
+      "pair": "ICP/USDT:USDT",
+      "entry": "2026-12-01T14:00:00+00:00",
+      "score": 0.15659795252687292,
+      "plan": "cs1|0.027074961433|1.976|0.021400049517|457.74863333|W"
+    },
+    {
+      "pair": "SOL/USDT:USDT",
+      "entry": "2026-12-01T14:00:00+00:00",
+      "score": 0.046554641114997936,
+      "plan": null
+    },
+    {
+      "pair": "XRP/USDT:USDT",
+      "entry": "2026-12-01T14:00:00+00:00",
+      "score": 0.12179720419228775,
+      "plan": "cs1|0.021591021215|0.9514|0.0082166790335|12224.504905|W"
+    },
+    {
+      "pair": "TRUMP/USDT:USDT",
+      "entry": "2026-12-01T20:00:00+00:00",
+      "score": -0.1732703192152263,
+      "plan": null
+    },
+    {
+      "pair": "ICP/USDT:USDT",
+      "entry": "2026-12-01T22:00:00+00:00",
+      "score": 0.07547159370946284,
+      "plan": null
+    },
+    {
+      "pair": "AAVE/USDT:USDT",
+      "entry": "2026-12-01T23:00:00+00:00",
+      "score": 0.06599488800435173,
+      "plan": null
+    },
+    {
+      "pair": "ARB/USDT:USDT",
+      "entry": "2026-12-01T23:00:00+00:00",
+      "score": 0.03872165636936026,
+      "plan": null
+    },
+    {
+      "pair": "DOT/USDT:USDT",
+      "entry": "2026-12-01T23:00:00+00:00",
+      "score": 0.05799484638275971,
+      "plan": null
+    },
+    {
+      "pair": "SUI/USDT:USDT",
+      "entry": "2026-12-01T23:00:00+00:00",
+      "score": 0.0555771054102876,
+      "plan": null
+    },
+    {
+      "pair": "FIL/USDT:USDT",
+      "entry": "2026-12-02T19:00:00+00:00",
+      "score": -0.04496430477011948,
+      "plan": null
+    },
+    {
+      "pair": "OP/USDT:USDT",
+      "entry": "2026-12-03T19:00:00+00:00",
+      "score": -0.043173058532503,
+      "plan": null
+    },
+    {
+      "pair": "NEAR/USDT:USDT",
+      "entry": "2026-12-03T20:00:00+00:00",
+      "score": -0.28013733737969276,
+      "plan": null
+    },
+    {
+      "pair": "ARB/USDT:USDT",
+      "entry": "2026-12-04T23:00:00+00:00",
+      "score": -0.08393586316103434,
+      "plan": null
+    },
+    {
+      "pair": "ZEC/USDT:USDT",
+      "entry": "2026-12-05T02:00:00+00:00",
+      "score": -0.14583243666263362,
+      "plan": null
+    }
+  ],
+  "model_threshold": 0.10036657786789815,
+  "rejected_by_slot": [
+    {
+      "pair": "ICP/USDT:USDT",
+      "entry": "2026-12-01T14:00:00+00:00",
+      "held": [
+        "XRP/USDT:USDT"
+      ]
+    }
+  ],
+  "trades": [
+    {
+      "pair": "XRP/USDT:USDT",
+      "opened": "2026-12-01T14:00:00+00:00",
+      "closed": "2026-12-03T05:03:00+00:00",
+      "outcome": "roi",
+      "entry": 0.9514,
+      "exit_or_mark": 0.9206,
+      "stop": 0.9719,
+      "target": 0.9205874536240736,
+      "quantity": 2017.6,
+      "margin": 191.954464,
+      "leverage": 10.0,
+      "entry_notional": 1919.54464,
+      "minutes_held": 2343.0,
+      "underlying_drop_pct": 3.2373344544881277,
+      "gross": 62.1420800000001,
+      "entry_fee": 1.5356357120000002,
+      "exit_fee": 1.485922048,
+      "estimated_exit_fee": 0.0,
+      "funding": 0.3539114366557744,
+      "net": 59.47443368,
+      "margin_return_pct": 30.98361582255258,
+      "highest_fill_participation_pct": 0.17372566379072737,
+      "low_after_exit": 0.6647,
+      "further_decline_pct": 27.797088855094508
+    }
+  ],
+  "events": [
+    {
+      "event": "month_to_date",
+      "start": "2026-11-30T15:00:00+00:00",
+      "end": "2026-12-05T12:53:00+00:00",
+      "btc_from": 59071.3,
+      "btc_to": 42028.5,
+      "btc_pct": -28.851235710065637,
+      "eth_pct": -20.02562538133008,
+      "basket_median_pct": -22.13884655490496,
+      "coins_down": 48,
+      "positions": [
+        {
+          "pair": "XRP/USDT:USDT",
+          "minutes": 2343.0
+        }
+      ],
+      "account_pnl": 59.47443367999995,
+      "account_pct": 1.9824811226666572
+    },
+    {
+      "event": "peak_to_trough",
+      "start": "2026-12-01T11:10:00+00:00",
+      "end": "2026-12-05T12:50:00+00:00",
+      "btc_from": 61459.1,
+      "btc_to": 41563.7,
+      "btc_pct": -32.37177244704203,
+      "eth_pct": -24.127736100522046,
+      "basket_median_pct": -26.55281395454835,
+      "coins_down": 50,
+      "positions": [
+        {
+          "pair": "XRP/USDT:USDT",
+          "minutes": 2343.0
+        }
+      ],
+      "account_pnl": 59.47443367999995,
+      "account_pct": 1.9824811226666572
+    },
+    {
+      "event": "worst_60min",
+      "start": "2026-12-04T22:09:00+00:00",
+      "end": "2026-12-04T23:09:00+00:00",
+      "btc_from": 48604.9,
+      "btc_to": 42750.3,
+      "btc_pct": -12.045287615034695,
+      "eth_pct": -10.49778607310924,
+      "basket_median_pct": -13.46302991443496,
+      "coins_down": 50,
+      "positions": [],
+      "account_pnl": 0.0,
+      "account_pct": 0.0
+    },
+    {
+      "event": "worst_360min",
+      "start": "2026-12-04T17:09:00+00:00",
+      "end": "2026-12-04T23:09:00+00:00",
+      "btc_from": 50608.7,
+      "btc_to": 42750.3,
+      "btc_pct": -15.527764989023618,
+      "eth_pct": -12.71445722473955,
+      "basket_median_pct": -15.460179242727289,
+      "coins_down": 50,
+      "positions": [],
+      "account_pnl": 0.0,
+      "account_pct": 0.0
+    },
+    {
+      "event": "worst_1440min",
+      "start": "2026-12-04T12:50:00+00:00",
+      "end": "2026-12-05T12:50:00+00:00",
+      "btc_from": 52142.3,
+      "btc_to": 41563.7,
+      "btc_pct": -20.28794280267653,
+      "eth_pct": -17.710180971197364,
+      "basket_median_pct": -18.89880256890791,
+      "coins_down": 50,
+      "positions": [],
+      "account_pnl": 0.0,
+      "account_pct": 0.0
+    }
+  ],
+  "native_sha256": "0a82e8329e53e0e88065a8a74fc8b7ca18d66637960a5fa0a5a1c1e266d9d73b",
+  "market_manifest_sha256": "05e213d58ba8e0d87034c01443d7a9b9fe5574a97eb71f11447b801f602abf24",
+  "ledger_sha256": "fc4817079677e047c82513d94cdffebe439ec759ccece4becefc3c1b2a699738",
+  "source_model_sha256": {
+    "source": "d92fa3732a7ed7bd2bc7abfb1fa6fac56996bccc25216d8d6308b71c8aaa3b11",
+    "v1_source": "bef1cbe39bad9b127b4bad39e824dab0ff386ded80138ac2ff4be0de2d7ff6bf",
+    "model": "6de9bfe6e8f5a67366f4fcb6342162fadb7f9a13fe45a0699712f429e54f738e",
+    "choice": "9b54b0c7a141905d69798c6c4576b8db33c9891b77fb98d3ff6e7bd8add45e31",
+    "wallet": "bd5214d44f60f13bb61724175b9c8331736b26503cdb57432bde114707db1fdb",
+    "selection": "db3527cb8cf733fc9455f2feded5d612efac0da56ec38e1414b85e0741c198fd"
+  },
+  "raw_data": "research/h04_deep/short_v2/december_2026/tokyo_month/20261205T1253Z"
+}
