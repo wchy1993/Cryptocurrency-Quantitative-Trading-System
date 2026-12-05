@@ -1,0 +1,68 @@
+{
+  "selected": "anchor_rebound",
+  "training_end_exclusive": "2025-12-01 00:00:00+00:00",
+  "minimum_stress5_R": {
+    "anchor": 0.07268211979252359,
+    "anchor_rebound": 0.07630523413381336
+  },
+  "development": {
+    "original": {
+      "p30": {
+        "trades": 131,
+        "mean_R": 0.06436348119135,
+        "mean_stress5_R": 0.04324267051532279
+      },
+      "p40": {
+        "trades": 128,
+        "mean_R": 0.028851482248589473,
+        "mean_stress5_R": 0.007539111674467544
+      },
+      "p50": {
+        "trades": 123,
+        "mean_R": 0.1606956002819379,
+        "mean_stress5_R": 0.13992920128150677
+      }
+    },
+    "anchor": {
+      "p30": {
+        "trades": 97,
+        "mean_R": 0.13298537318720852,
+        "mean_stress5_R": 0.11059730171939235
+      },
+      "p40": {
+        "trades": 113,
+        "mean_R": 0.09433336489469092,
+        "mean_stress5_R": 0.07268211979252359
+      },
+      "p50": {
+        "trades": 123,
+        "mean_R": 0.1606956002819379,
+        "mean_stress5_R": 0.13992920128150677
+      }
+    },
+    "anchor_rebound": {
+      "p30": {
+        "trades": 83,
+        "mean_R": 0.09959838619742664,
+        "mean_stress5_R": 0.0774846315825715
+      },
+      "p40": {
+        "trades": 99,
+        "mean_R": 0.09765158867652676,
+        "mean_stress5_R": 0.07630523413381336
+      },
+      "p50": {
+        "trades": 107,
+        "mean_R": 0.1404330621749161,
+        "mean_stress5_R": 0.11981134034096734
+      }
+    }
+  },
+  "sources": {
+    "PoolRotationResearch.py": "483b9b99d37f8467a01aad7fc65a053524c1403c2506c13454cec9f236c22566",
+    "reference_signals.py": "3749b5eb432a88a0cf40fe1e1fcf4e416ee05560f2c173b9400e343daceb0125",
+    "replay_pool.py": "8b907e116e6f9ab8eb68fa5cbcfd395c0067bcbed546e78ddb6c28a2d6ff0b7a",
+    "inputs.py": "e1e5f67c5c71ac76528a034689dd33a108a43d99f37bd4315d948ead320787a8",
+    "protocol.json": "5e2b572e4141cd0898aeff325b3323bc68005aa900ea651201677f657a7b0a18"
+  }
+}

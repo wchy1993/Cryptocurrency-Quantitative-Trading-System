@@ -53,7 +53,11 @@ def load_trades(folder):
         if not np.isclose(receipts, t.profit_abs, rtol=1e-8, atol=0.012):
             raise ValueError('Order fees/funding do not reproduce the native PnL')
     np.testing.assert_allclose(trades.entry_qty, trades.amount, rtol=1e-9)
-    np.testing.assert_allclose(trades.price, trades.open_rate, rtol=1e-9)
+    # Freqtrade can round the aggregated trade open_rate to the contract's
+    # current tick even when an older historical order filled at finer precision.
+    # Match the fill callback to the order that generated the native cash flow.
+    executed = [next(o['safe_price'] for o in orders if o['ft_is_entry']) for orders in trades.orders]
+    np.testing.assert_allclose(trades.price, executed, rtol=1e-9)
     if not trades.first_stop.gt(trades.price).all():
         raise ValueError('Short initial stop must exceed entry')
     trades['risk_usdt'] = trades.entry_qty * (

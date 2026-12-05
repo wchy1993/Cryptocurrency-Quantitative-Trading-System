@@ -17,9 +17,10 @@ def sleeve(tag):
     raise ValueError(f"Unrecognized portfolio entry tag {tag!r}")
 
 
-def hourly_equity(trades, start, end, initial):
+def hourly_equity(trades, start, end, initial, candle_directory=None):
     # Futures are valued as cumulative signed positions plus the opposite cash
     # flows. This includes additions, partial exits and fees on their fill dates.
+    candle_directory = STORE/"data"/"futures" if candle_directory is None else Path(candle_directory)
     hours = pd.date_range(start, end, freq="h")
     ticks = hours.as_unit("ms").asi8
     flow = np.zeros(len(hours))
@@ -57,7 +58,7 @@ def hourly_equity(trades, start, end, initial):
             raise ValueError(f"Unsettled position for {pair}")
         holding[flat] = 0
         stem = pair.replace("/", "_").replace(":", "_")
-        market = pd.read_feather(STORE/"data"/"futures"/f"{stem}-1h-futures.feather", columns=["date","close"])
+        market = pd.read_feather(candle_directory/f"{stem}-1h-futures.feather", columns=["date","close"])
         prices = pd.Series(market.close.to_numpy(), index=market.date+pd.Timedelta(hours=1)).reindex(hours)
         if prices[holding != 0].isna().any():
             raise ValueError(f"Missing hourly valuation for open {pair}")

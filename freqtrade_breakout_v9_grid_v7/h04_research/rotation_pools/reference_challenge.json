@@ -1,0 +1,7 @@
+{
+  "timing": "Registered before reading the development selection or any new holdout return.",
+  "purpose": "Determine whether apparent stability depends exclusively on retaining the published 50 as the market reference.",
+  "traders": "Same p30 execution list and same selected rules from the primary study.",
+  "reference": "The remaining 20 release assets plus all 10 external contracts. None of these 30 reference contracts may trade in p30.",
+  "interpretation": "A separate stress test. A top-two rule on 30 references is also less selective than on 50. Report all outcomes separately and do not change the selected candidate."
+}
