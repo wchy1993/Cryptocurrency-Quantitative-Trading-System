@@ -1,0 +1,27 @@
+"""Paths and shared backtest inputs for the independent short system."""
+from pathlib import Path
+import sys
+
+import pandas as pd
+
+HERE = Path(__file__).resolve().parent
+PROJECT = HERE.parents[1]
+POOL = HERE.parent / 'rotation_pools'
+sys.path[:0] = [str(POOL / 'turnover'), str(POOL)]
+from turnover_inputs import ALL, BASE, CANDLES, MARKETS, REFERENCE, ROOT as POOL_DATA, digest, read_json, save_json
+from inputs import WORK as POOL_WORK, stem
+from mapped_minutes import MappedMinutes
+
+WORK = POOL_WORK.parent / 'standalone_short'
+RESULTS = HERE / 'results'
+EARLY = WORK / 'early'
+STRATEGY = PROJECT / 'user_data' / 'strategies' / 'ConfirmedWeaknessShort.py'
+PROTOCOL = read_json(HERE / 'protocol.json')
+
+
+def utc(date):
+    return pd.Timestamp(date, tz='UTC')
+
+
+def default_source():
+    return PROJECT.parents[1] / 'Cryptocurrency-Quantitative-Trading-System' / PROJECT.name / 'user_data' / 'data' / 'binance' / 'futures'
