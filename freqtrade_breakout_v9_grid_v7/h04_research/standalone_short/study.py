@@ -70,7 +70,7 @@ def develop(workers):
     print('Frozen',chosen,flush=True)
 
 
-def validate(workers):
+def validate(workers,window='all'):
     lock=read_json(RESULTS/'selection.json')
     chosen=lock['chosen']
     if (digest(STRATEGY)!=lock['strategy_sha256'] or digest(HERE/'protocol.json')!=lock['protocol_sha256']
@@ -78,9 +78,10 @@ def validate(workers):
         read_json(STRATEGY.with_name('confirmed_short_rule.json'))!=chosen):
         raise ValueError('Independent test requires the unchanged frozen source and rule')
     primary=['fixed30','daily30','fixed40','daily40','fixed50','daily50','fixed60','daily60']
-    jobs=[('main',p,chosen['setup'],chosen['exit']) for p in primary]
-    jobs.extend(('early',p,s,e) for p in ('fixed50','daily30') for s,e in
-                [('quality','published'),(chosen['setup'],chosen['exit'])])
+    jobs=[('main',p,chosen['setup'],chosen['exit']) for p in primary] if window in ('all','main') else []
+    if window in ('all','early'):
+        jobs.extend(('early',p,s,e) for p in ('fixed50','daily30') for s,e in
+                    [('quality','published'),(chosen['setup'],chosen['exit'])])
     run(jobs,workers)
 
 
@@ -88,5 +89,9 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('step',choices=('develop','validate'))
     parser.add_argument('--jobs',type=int,choices=range(1,7),default=3)
+    parser.add_argument('--window',choices=('all','main','early'),default='all')
     args=parser.parse_args()
-    (develop if args.step=='develop' else validate)(args.jobs)
+    if args.step=='develop':
+        develop(args.jobs)
+    else:
+        validate(args.jobs,args.window)

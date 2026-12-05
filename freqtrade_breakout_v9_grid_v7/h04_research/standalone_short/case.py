@@ -10,12 +10,11 @@ import numpy as np
 import pandas as pd
 
 from common import ALL, BASE, CANDLES, EARLY, HERE, MappedMinutes, POOL, POOL_DATA, PROJECT, PROTOCOL, REFERENCE, RESULTS, STRATEGY, WORK, digest, read_json, save_json, utc
-from accounting import account,metrics
+from accounting import account,metrics,observed_capacity
 from inputs import PoolMinutes
 from native_pool import auxiliary_benchmark
 from replay_pool import exchange_for
 from run import Arguments, CallbackGuard, DetailReplay, RunMode, indexed_trade_state, setup_optimize_configuration
-from pool_evaluation import volume
 
 DATES=dict(dev1=PROTOCOL['development_1'],dev2=PROTOCOL['development_2'],main=PROTOCOL['main_history'],
            early=PROTOCOL['external_time'],smoke=['2023-12-01','2024-01-01'])
@@ -119,7 +118,7 @@ def native(stage,pool,setup,exit_rule):
     nav.rename('equity').to_frame().to_parquet(folder/'hourly_equity.parquet')
     output=dict(specification=spec,directory=folder.relative_to(WORK).as_posix(),ledger_sha256=sha,
                 metrics=metrics(records,nav,cash,start,end),
-                volume=volume(records,minutes) if len(trades) else dict(minutes=0,above10=0,above100=0))
+                volume=observed_capacity(records,minutes))
     save_json(target,output)
     print(stage,pool,setup,exit_rule,len(trades),flush=True)
     return output

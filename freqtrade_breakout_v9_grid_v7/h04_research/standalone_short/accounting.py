@@ -7,6 +7,38 @@ from analyze import load_trades
 from audit import hourly_equity
 
 
+def observed_capacity(trades, minutes):
+    events={}
+    for trade in trades.itertuples():
+        for order in trade.orders:
+            stamp=order['order_filled_timestamp']//60000*60
+            key=(trade.pair,stamp)
+            qty,ids=events.get(key,(0.,set()))
+            events[key]=(qty+order['amount'],ids|{trade.Index})
+    above10=above100=zero=0
+    over=set()
+    maximum=0.
+    for (pair,stamp),(qty,ids) in events.items():
+        times,bars=minutes.arrays(pair)
+        i=times.searchsorted(stamp)
+        if i>=len(times) or times[i]!=stamp:
+            raise ValueError(f'No recorded price for an executed native fill: {pair} {stamp}')
+        volume=bars[i,4]
+        if volume<=0:
+            zero+=1
+            over.update(ids)
+        else:
+            share=qty/volume
+            maximum=max(maximum,share)
+            above10+=int(share>.1)
+            above100+=int(share>1)
+            if share>1:
+                over.update(ids)
+    return dict(minutes=len(events),above10=above10,above100=above100,zero_volume=zero,
+                highest_nonzero_pct=100*maximum,affected_trades=len(over),
+                affected_trade_net_usdt=float(trades.loc[list(over),'profit_abs'].sum()) if over else 0.)
+
+
 def account(folder, data_dir, start, end, control):
     trades=pd.read_parquet(folder/'trades.parquet')
     if trades.empty:

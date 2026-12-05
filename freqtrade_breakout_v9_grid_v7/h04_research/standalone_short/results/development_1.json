@@ -1,0 +1,125 @@
+{
+  "profiles": [
+    {
+      "setup": "down_break",
+      "exit": "bracket",
+      "trades": 144,
+      "worst_half": 0.06623217806109333,
+      "annual": 22.526736326722375
+    },
+    {
+      "setup": "impulse_break",
+      "exit": "bracket",
+      "trades": 103,
+      "worst_half": -6.924823337892896,
+      "annual": -0.7221050717776297
+    },
+    {
+      "setup": "impulse_break",
+      "exit": "channel",
+      "trades": 74,
+      "worst_half": -9.374065920301316,
+      "annual": -14.670335029602478
+    },
+    {
+      "setup": "crowded_unwind",
+      "exit": "bracket",
+      "trades": 69,
+      "worst_half": -11.386835799793664,
+      "annual": -14.567080857770641
+    },
+    {
+      "setup": "bear_retest",
+      "exit": "channel",
+      "trades": 111,
+      "worst_half": -11.668414790452507,
+      "annual": -16.11463928982193
+    },
+    {
+      "setup": "down_break",
+      "exit": "channel",
+      "trades": 89,
+      "worst_half": -15.528147216945516,
+      "annual": 2.3364657894112244
+    },
+    {
+      "setup": "compression",
+      "exit": "bracket",
+      "trades": 158,
+      "worst_half": -17.92037775569597,
+      "annual": -26.119977005031128
+    },
+    {
+      "setup": "bear_retest",
+      "exit": "bracket",
+      "trades": 155,
+      "worst_half": -21.806927887510586,
+      "annual": -23.979326811569965
+    },
+    {
+      "setup": "crowded_unwind",
+      "exit": "channel",
+      "trades": 54,
+      "worst_half": -23.791393471318706,
+      "annual": -24.804853100962863
+    },
+    {
+      "setup": "compression",
+      "exit": "channel",
+      "trades": 125,
+      "worst_half": -25.515765835308926,
+      "annual": -28.15616839793763
+    },
+    {
+      "setup": "pump_unwind",
+      "exit": "bracket",
+      "trades": 282,
+      "worst_half": -30.623199208814977,
+      "annual": -37.60023096830545
+    },
+    {
+      "setup": "pump_unwind",
+      "exit": "channel",
+      "trades": 214,
+      "worst_half": -33.75106659759421,
+      "annual": -52.17120205874859
+    },
+    {
+      "setup": "failed_high",
+      "exit": "bracket",
+      "trades": 251,
+      "worst_half": -45.81357764227062,
+      "annual": -52.88302752436634
+    },
+    {
+      "setup": "failed_high",
+      "exit": "channel",
+      "trades": 299,
+      "worst_half": -46.336844990995495,
+      "annual": -69.25098017508435
+    }
+  ],
+  "finalists": [
+    {
+      "setup": "down_break",
+      "exit": "bracket",
+      "trades": 144,
+      "worst_half": 0.06623217806109333,
+      "annual": 22.526736326722375
+    },
+    {
+      "setup": "impulse_break",
+      "exit": "bracket",
+      "trades": 103,
+      "worst_half": -6.924823337892896,
+      "annual": -0.7221050717776297
+    },
+    {
+      "setup": "crowded_unwind",
+      "exit": "bracket",
+      "trades": 69,
+      "worst_half": -11.386835799793664,
+      "annual": -14.567080857770641
+    }
+  ]
+}
