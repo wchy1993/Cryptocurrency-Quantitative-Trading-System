@@ -36,7 +36,8 @@ def cases(part):
     prior=[(p,'edge_gate',b) for p in ('fixed50','daily30','daily40','outside_a','outside_b')
            for b in ((0,5,10) if p=='fixed50' else (0,5))]
     external=[(p,s,b) for b in (5,0) for p in ('cohort_e','cohort_f') for s in ('edge_gate','quality','v2')]
-    return {'main':prior,'external':external,'all':prior+external}[part]
+    return {'main':prior,'external':external,'outside':[c for c in reversed(prior) if c[0].startswith('outside_')],
+            'all':prior+external}[part]
 
 def run(part,jobs):
     seal()
@@ -61,7 +62,7 @@ def run(part,jobs):
 
 if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)
-    cli.add_argument('part',choices=('seal','main','external','all'))
+    cli.add_argument('part',choices=('seal','main','external','outside','all'))
     cli.add_argument('--jobs',type=int,default=2)
     args=cli.parse_args()
     run(args.part,args.jobs)

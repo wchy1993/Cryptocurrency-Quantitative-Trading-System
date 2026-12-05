@@ -81,11 +81,17 @@ def chart(panel):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
+    import matplotlib.dates as mdates
+    from matplotlib import font_manager
     from matplotlib.ticker import PercentFormatter
+    chinese=any(f.name=='Microsoft YaHei' for f in font_manager.fontManager.ttflist)
+    if chinese:plt.rcParams.update({'font.family':'Microsoft YaHei','axes.unicode_minus':False})
     fig,(top,bottom)=plt.subplots(2,1,figsize=(10.4,6.6),sharex=True,gridspec_kw={'height_ratios':[2.2,1]})
-    colors=['#2e5d72','#b48219','#81868c','#9b3430']
-    for (v,label),color in zip([('quality','Quality rotation'),('v2','V2'),('v3','V3'),('v4','New short')],colors):
-        info=panel['fixed50'][v]['0']
+    curves=[('quality','原质量轮动' if chinese else 'Quality rotation','#2e5d72'),('v2','V2','#b48219'),
+            ('v3','V3','#81868c'),('v4','半仓模型补单' if chinese else 'Half model','#9b3430'),
+            ('edge','加过滤器' if chinese else 'With entry filter','#43764f')]
+    for v,label,color in curves:
+        info=read_json(RESULTS/'edge_comparison/fixed50_edge_gate_0bp.json') if v=='edge' else panel['fixed50'][v]['0']
         folder=PROJECT/info['directory']
         path=folder/'hourly_equity.parquet'
         if path.exists():eq=pd.read_parquet(path).iloc[:,0]
@@ -95,14 +101,19 @@ def chart(panel):
             eq,_=hourly_equity(pd.read_parquet(folder/'trades.parquet'),a,b,3000.,Path(cfg['datadir'])/'futures')
         top.plot(eq.resample('D').last(),lw=1.65 if v=='v4' else 1.1,color=color,label=label)
         bottom.plot((eq/eq.cummax()-1).resample('D').min(),lw=1,color=color)
-    top.set_title('Short strategies on the original 50 contracts',loc='left',fontsize=15)
-    top.set_ylabel('Account equity (USDT)')
-    bottom.set_ylabel('Drawdown')
+    top.set_title('固定 50 币 · 三年独立做空账户' if chinese else 'Short strategies on the original 50 contracts',loc='left',fontsize=15)
+    top.set_ylabel('账户净值（USDT）' if chinese else 'Equity (USDT)')
+    bottom.set_ylabel('小时净值回撤' if chinese else 'Hourly drawdown')
     bottom.yaxis.set_major_formatter(PercentFormatter(1,0))
+    begin,end=map(utc,PLAN['primary'])
+    bottom.set_xticks(pd.date_range(begin,end,freq='6MS'))
+    bottom.xaxis.set_major_formatter(mdates.DateFormatter('%Y-%m'))
+    bottom.set_xlim(begin,end)
     for ax in (top,bottom):
         ax.grid(alpha=.2);ax.spines[['top','right']].set_visible(False)
         ax.axvline(utc(PLAN['cut']),lw=1,color='#505050',ls=':')
-    top.legend(ncol=4,loc='upper left',frameon=False)
+    top.legend(ncol=len(curves),loc='upper left',frameon=False)
+    top.text(utc(PLAN['cut']),.035,' 最近一年' if chinese else ' Last year',transform=top.get_xaxis_transform(),fontsize=8,color='#555555')
     fig.tight_layout();fig.savefig(RESULTS/'equity.png',dpi=160);plt.close(fig)
 
 
@@ -116,8 +127,7 @@ def trades_html(raw):
     (RESULTS/'trades.html').write_text(body,encoding='utf-8')
 
 
-def run():
-    n=read_json(FINAL)['name']
+def standalone_panel():
     old=read_json(RESEARCH/'short_v3/results/comparison.json')['panels']
     panel={}
     for p in LABELS:
@@ -131,6 +141,12 @@ def run():
                 elif b==0:record=daily_extra(p,v)
                 else:record=get_receipt(p,v,b)
                 panel[p][v][str(b)]=compact(record)
+    return panel
+
+
+def run():
+    n=read_json(FINAL)['name']
+    panel=standalone_panel()
     orig=read_json(RESEARCH/'short_v2_portfolio/results/comparison.json')
     shared={}
     for v,k,c in [('quality','original','original'),('v2','replacement','v2')]:
@@ -138,16 +154,29 @@ def run():
         shared[v]=dict(full=q['full'],capacity=dict(highest_nonzero_pct=orig['capacity'][c]['max_pct'],above100=orig['capacity'][c]['above_100pct']))
     candidate=selected('four',0)
     shared['v4']=dict(full=candidate['full'],capacity=candidate['capacity'])
-    stress={v:read_json(RESULTS/'shared'/(k+'_5bp.json')) for v,k in [('quality','quality'),('v4',n)]}
+    stress={v:read_json(RESULTS/'shared'/(k+'_5bp.json')) for v,k in [('quality','quality'),('v2','v2'),('v4',n)]}
     gates=gate_table(panel,shared)
     paired={p:{v:uncertainty(panel[p]['v4']['0'],panel[p][v]['0']) for v in ('quality','v2')} for p in LABELS}
     full=selected('fixed50',0)
     main=panel['fixed50']
+    if any(x['engine'][k]!=stress['quality']['engine'][k] for x in stress.values() for k in ('shared','account')):
+        raise ValueError('A full portfolio used different liquidity matching or accounting code')
     audit=dict(causal=read_json(RESULTS/'causal_check.json'),minute=read_json(RESULTS/'minute_risk.json'),
-               ticks=read_json(RESULTS/'tick_check.json')['stats']['v4'])
+               orders=read_json(RESULTS/'order_check.json'),ticks=read_json(RESULTS/'tick_check.json')['stats']['v4'])
+    prior_ticks=read_json(RESEARCH/'short_v3/results/tick_check.json')['stats']
+    audit['baseline_tick_completions']={v:prior_ticks[v]['latency']['5']['complete'] for v in ('quality','v2')}
     stability={v:consistency(main[v]['0']) for v in NAMES}
+    shock=read_json(RESULTS/'shock'/(n+'.json'))
+    edge=read_json(RESULTS/'edge_decision.json')
+    forward=read_json(RESULTS/'public_forward.json') if (RESULTS/'public_forward.json').exists() else {}
+    forward_date=utc(read_json(HERE/'forward_plan.json')['first_snapshot_exclusive']).strftime('%Y%m%dT%H%MZ')
+    paper_file=RESULTS/'forward_accounts'/(forward_date+'.json')
+    paper=read_json(paper_file) if paper_file.exists() else {}
     result=dict(nominee=n,panels=panel,gates=gates,shared=shared,shared_stress=stress,paired=paired,audit=audit,consistency=stability,
-                all_historical_pass=all(gates.values()),prospective_live_fills=0)
+                all_historical_pass=all(gates.values()),prospective_live_fills=0,public_forward=forward,forward_wallet=paper,shock=shock,edge_followup=edge)
+    result['shared_stress_comparison']=dict(
+        return_difference_pp=stress['v4']['full']['return_pct']-stress['quality']['full']['return_pct'],
+        drawdown_difference_pp=stress['v4']['full']['hourly_drawdown_pct']-stress['quality']['full']['hourly_drawdown_pct'])
     save_json(RESULTS/'comparison.json',result)
     chart(panel);trades_html(full)
     desc='原质量信号优先。在全币池没有原质量信号的小时，只允许过去七天内的滚动日成交额代理值中位数达到 2,000 万 USDT 的冻结 V2 模型使用空仓。两类信号共用一个空头仓位，分别沿用自己的止损和止盈。' if n in (POLICY,HALF) else '保留原质量轮动的风险和仓位管理，使用开发期选出的入场检查间隔及 5 分钟浮盈保护规则。'
@@ -158,17 +187,31 @@ def run():
     for v,label in NAMES.items():
         f=main[v]['0']['full'];l=main[v]['0']['last_year']
         lines.append(f"| {label} | {f['end_equity']:,.2f} | {f['return_pct']:+.2f}% | {f['win_rate_pct']:.2f}% | {f['hourly_drawdown_pct']:.2f}% | {l['return_pct']:+.2f}% | {l['hourly_drawdown_pct']:.2f}% | {f['trades']} |")
-    lines+=['','![三年净值和回撤](equity.png)','','[查看每一笔成交（东京时间）](trades.html)','','## 换池和成本','','动态池每日在原备选名单内，按前一个 UTC 日的实际报价币成交额重排。旧外部 A/B 到 2026-08-01，共 32 个月。新外部 C/D 与前期研究币池互斥，均满三年。','',
+    lines+=['','![三年净值和回撤](equity.png)','','[查看每一笔成交（东京时间）](trades.html)','','## 换池和成本','','每天使用前一个 UTC 日的实际 USDT 成交额，在原 50 个备选币内取前 30、40 或 50。60 币对照使用历史研究中明确增补 10 币后的备选名单。旧外部 A/B 到 2026-08-01，共 32 个月。新外部 C/D 与前期研究币池互斥，均满三年。','',
             '| 币池 | 质量轮动 | V2 | 候选 | 质量轮动加成本限量 | V2 加成本限量 | 候选加成本限量 |','|---|---:|---:|---:|---:|---:|---:|']
     for p,label in LABELS.items():
         values=[f"{panel[p][v][b]['full']['return_pct']:+.2f}%" if b in panel[p][v] else '—' for b in ('0','5') for v in ('quality','v2','v4')]
         lines.append('| '+' | '.join([label,*values])+' |')
+    for pool in ('fresh_c','fresh_d'):
+        proof=selected(pool,5)
+        if 'short_contribution' in proof:
+            branch=proof['short_contribution']
+            lines+=['',f"{LABELS[pool]} 在成本及容量受限后，质量轮动来源 {branch['quality']['trades']} 笔合计 {branch['quality']['pnl']:+.2f} U，模型来源 {branch['model']['trades']} 笔合计 {branch['model']['pnl']:+.2f} U。"]
     lines+=['','基础单边费用为 0.08%。压力账户把单边总成本设为 0.13% 或 0.18%，开仓前以已经发生的分钟量限制下单数量，同一合约在实际成交分钟内累计不得超过该分钟成交量的 5%。未成交的入场会放弃，出场可能顺延。','',
             '## 完整四策略钱包','','| 做空组件 | 原口径组合收益 | 原口径组合回撤 | 超过整分钟市场量的成交分钟 | 0.13% 限量后组合收益 | 0.13% 限量后回撤 |','|---|---:|---:|---:|---:|---:|']
     for v in ('quality','v2','v4'):
         z=shared[v];st=stress.get(v,{}).get('full',{})
         s=[f"{st[k]:.2f}%" if k in st else '—' for k in ('return_pct','hourly_drawdown_pct')]
         lines.append(f"| {NAMES[v]} | {z['full']['return_pct']:+,.2f}% | {z['full']['hourly_drawdown_pct']:.2f}% | {z['capacity']['above100']} | {s[0]} | {s[1]} |")
+    lines+=['','在单边 0.13% 的完整组合中，同一账户共用保证金和成交量。更换空头组件会改变其他策略后来可以使用的权益和持仓机会。下表列出各自实际成交的净盈亏。','',
+            '| 组件 | 原组合笔数 | 原组合净盈亏（U） | V2 组合笔数 | V2 组合净盈亏（U） | 半仓补单组合笔数 | 半仓补单组合净盈亏（U） |','|---|---:|---:|---:|---:|---:|---:|']
+    sleeve_names={'H04 breakout':'H04 突破','H04 structural':'H04 结构','Pullback V2':'回踩 V2','Recovery':'恢复策略','Short rotation':'做空组件'}
+    for key,label in sleeve_names.items():
+        q=stress['quality']['sleeves'][key];v=stress['v2']['sleeves'][key];c=stress['v4']['sleeves'][key]
+        lines.append(f"| {label} | {q['trades']} | {q['pnl']:+,.2f} | {v['trades']} | {v['pnl']:+,.2f} | {c['trades']} | {c['pnl']:+,.2f} |")
+    for v,rec in stress.items():
+        if not np.isclose(sum(r['pnl'] for r in rec['sleeves'].values()),rec['full']['end_equity']-3000.,atol=.02):
+            raise ValueError('Shared trade attribution differs from the wallet')
     lines+=['','## 持续性','','| 策略 | 盈利月 / 36 | 最差月 | 最差滚动 12 个月 | 最长连亏 | 前三大盈利币占总净利润 |','|---|---:|---:|---:|---:|---:|']
     for v,z in stability.items():
         lines.append(f"| {NAMES[v]} | {z['positive_months']} | {z['worst_month_pct']:.2f}% | {z['worst_rolling_year_pct']:.2f}% | {z['largest_loss_streak']} | {z['top_three_pct_of_net']:.1f}% |")
@@ -185,8 +228,45 @@ def run():
             if key==p+'_13bp_profitable':label=LABELS[p]+'加成本限量后盈利'
         if key.startswith('original50_') and key.endswith('bp'):label='固定 50 在单边 '+key.split('_')[1]+' 及限量下盈利并超过两基线'
         lines.append(f"| {label} | {'是' if ok else '否'} |")
-    lines+=['','[完整指标、月度收益及冻结验收](comparison.json) · [最终冻结提交](final.json) · [分钟回撤](minute_risk.json) · [成交抽样](tick_check.json)',
+    fill=audit['ticks']['latency']['5']
+    lines+=['',f"逐笔成交抽样使用每个策略各自的 72 次进场或出场。延迟 5 秒后，同一方法可在 30 秒内足额成交的数量分别为原质量轮动 {prior_ticks['quality']['latency']['5']['complete']}、V2 {prior_ticks['v2']['latency']['5']['complete']}、半仓补单版 {fill['complete']}。对半仓补单版能足额成交的样本，按市场逐笔成交量估算的成交均价相对回测触发价的不利偏差第 95 百分位为 {fill['p95']:.2f} 个基点。"]
+    lines+=['','## 十二月急跌','',
+        f"另用与 V2、V3 相同的公开行情快照，自东京时间 2026-12-01 00:00 至 12-05 21:53，从空仓 3,000 U 开始。冻结候选成交 {len(shock['trades'])} 笔，期末 {shock['equity']:,.2f} U。",'']
+    for t in shock['trades']:
+        op=pd.Timestamp(t['opened']).tz_convert('Asia/Tokyo')
+        en=pd.Timestamp(t['closed']).tz_convert('Asia/Tokyo') if t['closed'] else None
+        lines.append(f"- {t['pair']}，{op:%m-%d %H:%M} 做空 {t['qty']:g}，成交价 {t['entry']:g}。{en:%m-%d %H:%M} 以 {t['close_or_mark']:g} 平仓，净赚 {t['net']:.2f} U。" if en is not None else f"- {t['pair']} 自 {op:%m-%d %H:%M} 持有，截止时未平仓。")
+    worst=next(x for x in shock['events'] if x['event']=='worst_60min')
+    lines+=['',f"BTC 最急一小时 {worst['btc_pct']:.2f}%，该小时账户变化 {worst['account_pnl']:+.2f} U，覆盖持仓数 {len(worst['positions'])}。",'','## 独立的第二轮模型','',
+        f"第二轮用 2020-12 至 2022-11 的 {edge['validation']['fit']} 笔已结算交易训练一个岭回归入场过滤器，输入为成交额、波动、相对强弱等 7 项。模型完整留出随后一年的 {edge['validation']['validation']} 笔历史，训练及阈值均未使用 C/D。",
+        '','| 开发池，单边 0.13% 且限量 | 二次模型净收益 | 要超过的两基线最高收益 | 回撤 | 预设回撤上限 |','|---|---:|---:|---:|---:|']
+    for p,x in edge['pools'].items():
+        lines.append(f"| {LABELS[p]} | {x['full']['return_pct']:+.2f}% | {x['minimum_return']:+.2f}% | {x['full']['hourly_drawdown_pct']:.2f}% | {x['maximum_drawdown']:.2f}% |")
+    lines+=['','第二轮模型通过开发验收。' if edge['passed'] else '第二轮模型未通过开发验收，完整三年及新币池 E/F 按冻结参数另做补充对照。底层 V2 网络在 2023 年已训练和校准，早期的过滤器验证只对过滤器本身留出。','',
+            '[第二轮三年对照和两个独立币池](第二轮三年对照.md)','',
+            '[完整指标、月度收益及冻结验收](comparison.json) · [最终冻结提交](final.json) · [分钟回撤](minute_risk.json) · [成交抽样](tick_check.json)',
             '','外部资料使用币安公布的合约历史档案和 Freqtrade 官方回测说明。[币安公开行情及校验文件](https://github.com/binance/binance-public-data) · [Freqtrade 撮合假设](https://www.freqtrade.io/en/stable/backtesting/#assumptions-made-by-backtesting)']
+    if forward:
+        t=pd.Timestamp(forward['decision']).tz_convert('Asia/Tokyo')
+        lines+=['','## 前向信号记录','',
+                f"东京时间 {t:%Y-%m-%d %H:%M} 收到 {forward['pairs']} 个已收盘合约数据，从整点到算完信号用时 {forward['signals_ready_seconds']:.2f} 秒。质量信号 {len(forward['quality_offers'])} 个，模型信号 {len(forward['model_offers'])} 个。只观察公开数据，本次没有实盘或模拟成交样本。[带时间戳的记录](public_forward.json)"]
+    if paper:
+        lines+=['','另外从这个整点以三个独立空仓钱包开始，用随后第一个已登记的 15 分钟行情重放，各账户单边成本均为 0.13%，同时受 5% 成交量约束。结果属于冻结后的行情重放。','',
+                '| 做空策略 | 成交数 | 截止时持仓 | 权益（U） |','|---|---:|---:|---:|']
+        for key,label in [('quality','原质量轮动'),('v2','V2'),(n,'半仓补单版')]:
+            pf=paper['accounts'][key]
+            lines.append(f"| {label} | {len(pf['trades'])} | {pf['open_positions']} | {pf['equity']:,.2f} |")
+        lines+=['',f'[前向钱包记录](forward_accounts/{forward_date}.json)']
+    lines+=['','## 在桌面研究副本中复核','',
+            '从仓库的 freqtrade_breakout_v9_grid_v7 目录执行。脚本校验策略、权重及逐笔成交文件的摘要，复用已完成的本地行情和回测。','',
+            '```powershell','py -3.12 -X utf8 h04_research/short_v4/run_validation.py --jobs 2',
+            'py -3.12 -X utf8 h04_research/short_v4/shared_final.py',
+            'py -3.12 -X utf8 h04_research/short_v4/shared_stress.py v2',
+            'py -3.12 -X utf8 h04_research/short_v4/edge_comparison.py all --jobs 2',
+            'py -3.12 -X utf8 h04_research/short_v4/forward_wallet.py --end 2026-12-05T15:15:00Z',
+            'py -3.12 -X utf8 h04_research/short_v4/report.py',
+            'py -3.12 -X utf8 h04_research/short_v4/edge_report.py','```','',
+            '前向账户可把 --end 设为更晚的、已经结束的 UTC 分钟。三个账户每次从同一冻结起点独立重放，使用只读公共行情，并按截止时间分别保存账本。']
     (RESULTS/'报告.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     print('Historical gates',sum(gates.values()),'/',len(gates),flush=True)
 

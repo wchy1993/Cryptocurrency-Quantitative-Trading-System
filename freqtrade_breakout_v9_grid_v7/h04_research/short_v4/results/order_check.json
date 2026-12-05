@@ -1,0 +1,9 @@
+{
+  "approved": 469,
+  "branches": {
+    "quality": 174,
+    "model": 295
+  },
+  "min_buffer_pct": 0.1212626686141638,
+  "highest_planned_model_equity_risk_pct": 0.7499997393093262
+}

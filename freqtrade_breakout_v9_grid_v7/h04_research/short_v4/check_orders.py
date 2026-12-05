@@ -40,12 +40,21 @@ def verify(r,factor):
         if not matched:raise ValueError(f'Missing pre-order approval {t.pair} {t.open_date}')
         last=matched[-1]['trials'][-1]
         fill=fillmap[t.pair,t.open_date]
-        if not (np.isclose(fill.initial_stop,last['stop']) and fill.initial_stop>ent['safe_price'] and last['buffered_liquidation']>fill.initial_stop):
-            raise ValueError('Protective stop at fill differs from pre-order clearance')
+        model_trade=t.enter_tag.startswith('cs1|')
+        # Freqtrade rounds the position's mean entry to contract tick precision,
+        # while the original market candle can retain a finer historical price.
+        expected=last['stop']
+        if model_trade:
+            distance=plan(read_plan(t.enter_tag)[0])[0]
+            if not np.isclose(last['stop'],ent['safe_price']*(1+distance),atol=1e-10,rtol=1e-8):
+                raise ValueError('Pre-order short stop disagrees with the executable lot')
+            expected=t.open_rate*(1+distance)
+        if not (np.isclose(fill.initial_stop,expected,rtol=1e-8,atol=1e-10) and fill.initial_stop>ent['safe_price'] and last['buffered_liquidation']>fill.initial_stop):
+            raise ValueError(f'Protective stop mismatch at {t.pair} {t.open_date}: planned {last["stop"]}, stored {fill.initial_stop}, entry {ent["safe_price"]}, liquidation {last["buffered_liquidation"]}')
         if not np.isclose(ent['amount'],cover['amount']) or not np.isclose(ent['amount'],t.amount):
             raise ValueError('Unbalanced round-trip quantity')
         clearance.append((last['buffered_liquidation']/fill.initial_stop-1)*100)
-        if t.enter_tag.startswith('cs1|'):
+        if model_trade:
             child=info[t.pair,t.open_date]
             dist,close,atr,volume=plan(read_plan(t.enter_tag)[0])
             eq=child['tradable_equity']
@@ -53,7 +62,7 @@ def verify(r,factor):
             notional=ent['safe_price']*ent['amount']
             if notional>cap*(1+1e-8) or abs(ent['safe_price']-close)>.5*atr+1e-8:
                 raise ValueError('Native model crossed its frozen risk or entry-gap bound')
-            if abs(fill.stop_loss-ent['safe_price']*(1+dist))>levels[t.pair]['precision']['price']*1.01:
+            if abs(fill.stop_loss-t.open_rate*(1+dist))>levels[t.pair]['precision']['price']*1.01:
                 raise ValueError('Unprotected model fill')
             max_model_risk=max(max_model_risk,notional*(dist+.0008*(2+dist))/eq*100)
             counts['model']+=1

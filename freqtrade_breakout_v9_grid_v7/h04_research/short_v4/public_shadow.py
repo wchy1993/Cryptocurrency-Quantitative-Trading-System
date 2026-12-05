@@ -102,7 +102,14 @@ def observe(at):
              signals_ready_seconds=decided-target/1000,before_30s=decided-target/1000<=30,
              quality_offers=rotation,model_offers=model,public_quotes=quotes,orders_sent=0,observations=1,
              description='One preannounced future decision. Authenticated order, queueing and fills are outside this observation.')
-    save_json(RESULTS/'public_forward.json',out)
+    label=at.strftime('%Y%m%dT%H%MZ')
+    target_file=RESULTS/'public_observations'/(label+'.json')
+    if target_file.exists():
+        raise ValueError('This hourly observation is already recorded')
+    save_json(target_file,out)
+    target_file.with_name(label+'_intent.json').write_bytes((root/'intent.json').read_bytes())
+    if at==pd.Timestamp(read_json(HERE/'forward_plan.json')['start_utc']) and not (RESULTS/'public_forward.json').exists():
+        save_json(RESULTS/'public_forward.json',out)
     print(out,flush=True)
 
 

@@ -1,0 +1,14 @@
+{
+  "quality_market_hours": 400,
+  "native_quality_samples": 4,
+  "quality_fields": [
+    "entry_short",
+    "score_short",
+    "rank_short",
+    "regime_exit_short",
+    "target_atr_short"
+  ],
+  "model_offers": 36,
+  "months_observed": 36,
+  "sent_orders": 0
+}

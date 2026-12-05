@@ -4,8 +4,7 @@ from unittest.mock import patch
 import pandas as pd
 from freqtrade.optimize.backtesting import OPEN_IDX
 import entry_wallet as native
-from union_wallet import POLICY
-from risk_wallet import HALF,FINAL,seal as risk_signature,strategy_name
+from union_wallet import POLICY,LOCK,signature as union_signature
 from locations import *
 
 
@@ -18,17 +17,17 @@ class SharedCapacity(native.CapacityReplay):
 
 
 def run(name):
-    if name not in ('quality','v2') and name!=read_json(FINAL)['name']:
+    if name not in ('quality','v2') and name!=read_json(LOCK)['name']:
         raise ValueError('Unselected replacement')
     cfg,mapped,a,b=native.setup('evaluation','four','quality',5)
     if name=='v2':
         cfg.update(strategy='H04ShortV2Portfolio',strategy_path=str(RESEARCH/'short_v2_portfolio'))
-    elif name in (POLICY,HALF):
-        cfg.update(strategy=strategy_name(name,True),strategy_path=str(HERE))
+    elif name==POLICY:
+        cfg.update(strategy='UnionRotationPortfolio',strategy_path=str(HERE))
     elif name!='quality':
         cfg.update(strategy='ClockRotationPortfolio',strategy_path=str(HERE))
     key=RESULTS/'shared'/f'{name}_5bp.json'
-    seal=dict(shared=digest(Path(__file__)),account=native.signature(),raw=risk_signature() if name in (POLICY,HALF) else None,
+    seal=dict(shared=digest(Path(__file__)),account=native.signature(),raw=union_signature() if name==POLICY else None,
               config=cfg['strategy'],leakage='Use only past volume for sizing. Match all sleeves and collateral against shared minute capacity.')
     write=native.save_json
     old_sleeve=native.sleeve

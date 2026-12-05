@@ -1,0 +1,17 @@
+{
+  "intent": "da816cdc19fee162119545c5125179c1823670027aaaf03a48b40333f6ba3475",
+  "decision": "2026-12-05T15:00:00+00:00",
+  "candidate": "half_model",
+  "final_sha256": "9586f8fff410e21954c0e0842d2388b8afee8379c9d557ae813bd853c6e108be",
+  "pairs": 50,
+  "exchange_server_ms_before_close_fetch": 1796482800719,
+  "receive_seconds": 2.0042665004730225,
+  "signals_ready_seconds": 3.501000165939331,
+  "before_30s": true,
+  "quality_offers": {},
+  "model_offers": {},
+  "public_quotes": {},
+  "orders_sent": 0,
+  "observations": 1,
+  "description": "One preannounced future decision. Authenticated order, queueing and fills are outside this observation."
+}

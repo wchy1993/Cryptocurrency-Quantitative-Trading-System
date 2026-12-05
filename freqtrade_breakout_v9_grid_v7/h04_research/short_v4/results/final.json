@@ -1,0 +1,121 @@
+{
+  "name": "half_model",
+  "ranking": [
+    {
+      "name": "base",
+      "pools": {
+        "fixed50": {
+          "return_pct": 11.729880950276561,
+          "dd": 8.26406563778319,
+          "quality_return": 32.892106688985855,
+          "quality_dd": 6.192131695796254,
+          "v2_return": 39.29399118410062,
+          "uplift": -27.56411023382406,
+          "dd_ratio": 1.3346075380459916
+        },
+        "daily30": {
+          "return_pct": 12.18885629376889,
+          "dd": 12.509589344901705,
+          "quality_return": 22.417160957630244,
+          "quality_dd": 10.737410064855712,
+          "v2_return": 53.383927084949946,
+          "uplift": -41.19507079118105,
+          "dd_ratio": 1.1650471826391784
+        }
+      },
+      "qualified": false,
+      "worst_risk_ratio": 1.3346075380459916,
+      "worst_uplift": -41.19507079118105
+    },
+    {
+      "name": "quality_plus_model",
+      "pools": {
+        "fixed50": {
+          "return_pct": 88.04715688945512,
+          "dd": 8.148911987795437,
+          "quality_return": 32.892106688985855,
+          "quality_dd": 6.192131695796254,
+          "v2_return": 39.29399118410062,
+          "uplift": 48.753165705354505,
+          "dd_ratio": 1.3160107678794382
+        },
+        "daily30": {
+          "return_pct": 93.98856755440575,
+          "dd": 12.727726350608592,
+          "quality_return": 22.417160957630244,
+          "quality_dd": 10.737410064855712,
+          "v2_return": 53.383927084949946,
+          "uplift": 40.6046404694558,
+          "dd_ratio": 1.1853627898842498
+        }
+      },
+      "qualified": true,
+      "worst_risk_ratio": 1.3160107678794382,
+      "worst_uplift": 40.6046404694558
+    },
+    {
+      "name": "half_model",
+      "pools": {
+        "fixed50": {
+          "return_pct": 53.61872592999717,
+          "dd": 6.1596903906737115,
+          "quality_return": 32.892106688985855,
+          "quality_dd": 6.192131695796254,
+          "v2_return": 39.29399118410062,
+          "uplift": 14.32473474589655,
+          "dd_ratio": 0.9947608825657622
+        },
+        "daily30": {
+          "return_pct": 59.42151087200005,
+          "dd": 12.458343224685574,
+          "quality_return": 22.417160957630244,
+          "quality_dd": 10.737410064855712,
+          "v2_return": 53.383927084949946,
+          "uplift": 6.037583787050103,
+          "dd_ratio": 1.1602745121435378
+        }
+      },
+      "qualified": true,
+      "worst_risk_ratio": 1.1602745121435378,
+      "worst_uplift": 6.037583787050103
+    }
+  ],
+  "development_qualified": true,
+  "initial_nominee": "base",
+  "risk_engine": {
+    "rotation_short_exit_v4.py": "186970d1cc997d2482a593726f346c221a97f6bef216a6d4d8f6f4e177cc9d71",
+    "plan.json": "0bebd161397f9cb2ba1d388853d6f12686602b66efcca9662f71d33e22de7ad8",
+    "menu.json": "4928171db50447e1a3c1dd51733a30502fa522827fc741a63834266b8cb9bef9",
+    "RotationV4Research.py": "d409328d0831bdb83085c99ed807fc0f21d7e7f0b9a52cda6b621a03afdc6a53",
+    "RotationV4Portfolio.py": "cac07cf9163452135cfdf0f7f5e0ff7beff77e47717dd39373a9fd74e3cbbaf3",
+    "execution.py": "490334a1afb960299f213ace910fcd5c68111d8c59c7453551a2a70dbeeb6797",
+    "wallet4.py": "f2836ef445cf47aad9171c375a7ad9199b0ab94076b80a6f9ccb3553ceb007aa",
+    "entry_plan.json": "fa7eae48c7219196eb99837e008db60a0affa030d351a2acd1f95ec2d3e542f2",
+    "entry_wallet.py": "29d396d7f9369eafd5ced6826acaa72662a90cc40b352756ba86fc9294555ae8",
+    "entry_campaign.py": "106237b056b3363f86264d59e3f44faaed32893361a95ffc5e6cb0d628337d4b",
+    "ClockRotationResearch.py": "eb4dde497640b471e1218acfcac8adf117250f8aeebb764cf1d7da7565b95225",
+    "ClockRotationPortfolio.py": "5808b72f00aeac2a99d71db051267b74cec2ef657c900f5b98be1b87db6e8d51",
+    "short_rotation_entry_clock.py": "b4c4fa2952bff7a5c0f89a8c9aebef11b3d05e7794c766dc788af3b67b44b28d",
+    "selection.json": "6b815bbc5fe59ee8e77cdbb7d14b9a041969f7876006e8b135efd57c777a1185",
+    "rotation_short_v4_rule.json": "ff2783368a878e2be429d209f7200e84b5696d5f8e259072e2b8b60afb9994aa",
+    "model": "6de9bfe6e8f5a67366f4fcb6342162fadb7f9a13fe45a0699712f429e54f738e",
+    "choice": "9b54b0c7a141905d69798c6c4576b8db33c9891b77fb98d3ff6e7bd8add45e31",
+    "v1_source": "bef1cbe39bad9b127b4bad39e824dab0ff386ded80138ac2ff4be0de2d7ff6bf",
+    "source": "d92fa3732a7ed7bd2bc7abfb1fa6fac56996bccc25216d8d6308b71c8aaa3b11",
+    "union_plan.json": "41d44586eebf6be02515703e2b11c0e6178dee25b267ae7d02a474f359b5b9a8",
+    "union_wallet.py": "eeb06445d5f1475e59385b56877e96849e8a34dc87a7faaebadcaf387a1e1c6b",
+    "QualityModelSlot.py": "16ecca8095e9b85627676a6d477fda2413b4fb63467e51c7a2b2bc946f11ab9f",
+    "UnionRotationResearch.py": "9baa3dae1fea588bbdb707e1bb60bc2af79708bad75be1a411656929d17e9c92",
+    "UnionRotationPortfolio.py": "d464add706b80c6ebc23cbde4296567ed105e72c735b2b345600d3cd769ef615",
+    "submission.py": "32419529b7b62dd291acfefa51f6d835b1622e266ebde825de5a7084c53a6323",
+    "V2 portfolio": "88c66c3de4ea953d419fa5befd15f66f79c840b19019ffb42b1f9dd80219089a",
+    "risk_plan.json": "c02849193ac1df1f40aa8eaeec75581e32e1d61163077fdabb5aea2867ff9dd6",
+    "risk_wallet.py": "284cf4e615acb53af1f4273a43b3209487bbe1542fabd8a58ffcc8d04eb04902",
+    "risk_campaign.py": "364d01ea1a284a9cfaec1914b243e9dde8a40575cdb07afb03fccee1dec3b123",
+    "HalfModelRotation.py": "99b94818d9b53f927059a6679d58606b453251013b09c5d4f18f6298a6aa9574",
+    "HalfModelResearch.py": "f54bc17582e661ac2c5d65a8455947550375d5d1e3e5aab7f3d1e0d6f5d8d0bb",
+    "HalfModelPortfolio.py": "12fb9f1660b08f222ac058cb9869dd352a5aa9c4a54776743184178397f60c42"
+  },
+  "initial_seal": "45cd2e5e95ca65a8456434313483c3285ae761b3fb6710241062ce13561ded5b",
+  "fresh": "5670045c9727756a8d511dace03df517b4a07772ca275558d9697c7e3f9607ed"
+}

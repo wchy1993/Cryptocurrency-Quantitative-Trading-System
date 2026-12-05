@@ -1,0 +1,167 @@
+{
+  "name": "base",
+  "comparisons": [
+    {
+      "name": "base",
+      "wins_risk": 2,
+      "wins": 2,
+      "worst": -10.549994751979664,
+      "median": -2.544852676928565,
+      "blocks": [
+        {
+          "start": "2023-12-01 00:00:00+00:00",
+          "pool": "fixed50",
+          "ret": -1.8850738974524717,
+          "dd": 0.15710380569516857
+        },
+        {
+          "start": "2024-06-01 00:00:00+00:00",
+          "pool": "fixed50",
+          "ret": -2.9794002677133724,
+          "dd": -0.85362040517587
+        },
+        {
+          "start": "2024-12-01 00:00:00+00:00",
+          "pool": "fixed50",
+          "ret": -2.1103050861437573,
+          "dd": -0.9330142218165749
+        },
+        {
+          "start": "2025-06-01 00:00:00+00:00",
+          "pool": "fixed50",
+          "ret": -10.549994751979664,
+          "dd": 2.071933941986936
+        },
+        {
+          "start": "2023-12-01 00:00:00+00:00",
+          "pool": "daily30",
+          "ret": 1.2018832012899558,
+          "dd": -1.4994196760683804
+        },
+        {
+          "start": "2024-06-01 00:00:00+00:00",
+          "pool": "daily30",
+          "ret": 5.505965544420388,
+          "dd": -2.0157382925893748
+        },
+        {
+          "start": "2024-12-01 00:00:00+00:00",
+          "pool": "daily30",
+          "ret": -8.947487721738078,
+          "dd": -0.035681126218800596
+        },
+        {
+          "start": "2025-06-01 00:00:00+00:00",
+          "pool": "daily30",
+          "ret": -6.819754927005527,
+          "dd": 2.749649035064749
+        }
+      ]
+    },
+    {
+      "name": "quality_plus_model",
+      "wins_risk": 1,
+      "wins": 7,
+      "worst": -6.697002724939869,
+      "median": 10.973082842079592,
+      "blocks": [
+        {
+          "start": "2023-12-01 00:00:00+00:00",
+          "pool": "fixed50",
+          "ret": 25.73731855070591,
+          "dd": 3.043282729416396
+        },
+        {
+          "start": "2024-06-01 00:00:00+00:00",
+          "pool": "fixed50",
+          "ret": 10.306839282983038,
+          "dd": 1.7848991449231795
+        },
+        {
+          "start": "2024-12-01 00:00:00+00:00",
+          "pool": "fixed50",
+          "ret": -6.697002724939869,
+          "dd": 4.799066266495643
+        },
+        {
+          "start": "2025-06-01 00:00:00+00:00",
+          "pool": "fixed50",
+          "ret": 9.464530141349137,
+          "dd": 0.9818117833470872
+        },
+        {
+          "start": "2023-12-01 00:00:00+00:00",
+          "pool": "daily30",
+          "ret": 26.09789363796589,
+          "dd": 2.4185068069529247
+        },
+        {
+          "start": "2024-06-01 00:00:00+00:00",
+          "pool": "daily30",
+          "ret": 11.639326401176143,
+          "dd": 0.7599921311309821
+        },
+        {
+          "start": "2024-12-01 00:00:00+00:00",
+          "pool": "daily30",
+          "ret": 13.080573221417826,
+          "dd": 2.129511987904354
+        },
+        {
+          "start": "2025-06-01 00:00:00+00:00",
+          "pool": "daily30",
+          "ret": 2.742703361758625,
+          "dd": -1.0682063544625855
+        }
+      ]
+    }
+  ],
+  "clock": "base",
+  "clock_sources": {
+    "rotation_short_exit_v4.py": "186970d1cc997d2482a593726f346c221a97f6bef216a6d4d8f6f4e177cc9d71",
+    "plan.json": "0bebd161397f9cb2ba1d388853d6f12686602b66efcca9662f71d33e22de7ad8",
+    "menu.json": "4928171db50447e1a3c1dd51733a30502fa522827fc741a63834266b8cb9bef9",
+    "RotationV4Research.py": "d409328d0831bdb83085c99ed807fc0f21d7e7f0b9a52cda6b621a03afdc6a53",
+    "RotationV4Portfolio.py": "cac07cf9163452135cfdf0f7f5e0ff7beff77e47717dd39373a9fd74e3cbbaf3",
+    "execution.py": "490334a1afb960299f213ace910fcd5c68111d8c59c7453551a2a70dbeeb6797",
+    "wallet4.py": "f2836ef445cf47aad9171c375a7ad9199b0ab94076b80a6f9ccb3553ceb007aa",
+    "entry_plan.json": "fa7eae48c7219196eb99837e008db60a0affa030d351a2acd1f95ec2d3e542f2",
+    "entry_wallet.py": "29d396d7f9369eafd5ced6826acaa72662a90cc40b352756ba86fc9294555ae8",
+    "entry_campaign.py": "106237b056b3363f86264d59e3f44faaed32893361a95ffc5e6cb0d628337d4b",
+    "ClockRotationResearch.py": "eb4dde497640b471e1218acfcac8adf117250f8aeebb764cf1d7da7565b95225",
+    "ClockRotationPortfolio.py": "5808b72f00aeac2a99d71db051267b74cec2ef657c900f5b98be1b87db6e8d51",
+    "short_rotation_entry_clock.py": "b4c4fa2952bff7a5c0f89a8c9aebef11b3d05e7794c766dc788af3b67b44b28d",
+    "selection.json": "6b815bbc5fe59ee8e77cdbb7d14b9a041969f7876006e8b135efd57c777a1185",
+    "rotation_short_v4_rule.json": "ff2783368a878e2be429d209f7200e84b5696d5f8e259072e2b8b60afb9994aa"
+  },
+  "union_sources": {
+    "rotation_short_exit_v4.py": "186970d1cc997d2482a593726f346c221a97f6bef216a6d4d8f6f4e177cc9d71",
+    "plan.json": "0bebd161397f9cb2ba1d388853d6f12686602b66efcca9662f71d33e22de7ad8",
+    "menu.json": "4928171db50447e1a3c1dd51733a30502fa522827fc741a63834266b8cb9bef9",
+    "RotationV4Research.py": "d409328d0831bdb83085c99ed807fc0f21d7e7f0b9a52cda6b621a03afdc6a53",
+    "RotationV4Portfolio.py": "cac07cf9163452135cfdf0f7f5e0ff7beff77e47717dd39373a9fd74e3cbbaf3",
+    "execution.py": "490334a1afb960299f213ace910fcd5c68111d8c59c7453551a2a70dbeeb6797",
+    "wallet4.py": "f2836ef445cf47aad9171c375a7ad9199b0ab94076b80a6f9ccb3553ceb007aa",
+    "entry_plan.json": "fa7eae48c7219196eb99837e008db60a0affa030d351a2acd1f95ec2d3e542f2",
+    "entry_wallet.py": "29d396d7f9369eafd5ced6826acaa72662a90cc40b352756ba86fc9294555ae8",
+    "entry_campaign.py": "106237b056b3363f86264d59e3f44faaed32893361a95ffc5e6cb0d628337d4b",
+    "ClockRotationResearch.py": "eb4dde497640b471e1218acfcac8adf117250f8aeebb764cf1d7da7565b95225",
+    "ClockRotationPortfolio.py": "5808b72f00aeac2a99d71db051267b74cec2ef657c900f5b98be1b87db6e8d51",
+    "short_rotation_entry_clock.py": "b4c4fa2952bff7a5c0f89a8c9aebef11b3d05e7794c766dc788af3b67b44b28d",
+    "selection.json": "6b815bbc5fe59ee8e77cdbb7d14b9a041969f7876006e8b135efd57c777a1185",
+    "rotation_short_v4_rule.json": "ff2783368a878e2be429d209f7200e84b5696d5f8e259072e2b8b60afb9994aa",
+    "model": "6de9bfe6e8f5a67366f4fcb6342162fadb7f9a13fe45a0699712f429e54f738e",
+    "choice": "9b54b0c7a141905d69798c6c4576b8db33c9891b77fb98d3ff6e7bd8add45e31",
+    "v1_source": "bef1cbe39bad9b127b4bad39e824dab0ff386ded80138ac2ff4be0de2d7ff6bf",
+    "source": "d92fa3732a7ed7bd2bc7abfb1fa6fac56996bccc25216d8d6308b71c8aaa3b11",
+    "union_plan.json": "41d44586eebf6be02515703e2b11c0e6178dee25b267ae7d02a474f359b5b9a8",
+    "union_wallet.py": "eeb06445d5f1475e59385b56877e96849e8a34dc87a7faaebadcaf387a1e1c6b",
+    "QualityModelSlot.py": "16ecca8095e9b85627676a6d477fda2413b4fb63467e51c7a2b2bc946f11ab9f",
+    "UnionRotationResearch.py": "9baa3dae1fea588bbdb707e1bb60bc2af79708bad75be1a411656929d17e9c92",
+    "UnionRotationPortfolio.py": "d464add706b80c6ebc23cbde4296567ed105e72c735b2b345600d3cd769ef615",
+    "submission.py": "32419529b7b62dd291acfefa51f6d835b1622e266ebde825de5a7084c53a6323",
+    "V2 portfolio": "88c66c3de4ea953d419fa5befd15f66f79c840b19019ffb42b1f9dd80219089a"
+  },
+  "entry_lock": "6811b3c8d764d252ecd36388a2b22927dab35402dcfad21a1c7006dbe0e64a92",
+  "fresh_members": "5670045c9727756a8d511dace03df517b4a07772ca275558d9697c7e3f9607ed"
+}

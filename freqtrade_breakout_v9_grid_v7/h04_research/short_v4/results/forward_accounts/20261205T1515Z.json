@@ -1,0 +1,37 @@
+{
+  "start": "2026-12-05T15:00:00+00:00",
+  "end": "2026-12-05T15:15:00+00:00",
+  "freeze": "3fc60886c339f65f52068219fdf9caafa9d7eece50322a2964b6e8e8922945e7",
+  "market": "8f6d4e1be02c833b33bd4dc069e703f46b4486e95cd513e8d36c86f4272e1f01",
+  "accounts": {
+    "quality": {
+      "initial": 3000.0,
+      "equity": 3000,
+      "trades": [],
+      "raw_offers": 0,
+      "open_positions": 0,
+      "execution_events": {},
+      "ledger_sha256": "8700f20c6addf2ae7cc625ea0644a76be0ccac4e07ad1335f8edd0b6e971a5e5"
+    },
+    "v2": {
+      "initial": 3000.0,
+      "equity": 3000,
+      "trades": [],
+      "raw_offers": 0,
+      "open_positions": 0,
+      "execution_events": {},
+      "ledger_sha256": "8700f20c6addf2ae7cc625ea0644a76be0ccac4e07ad1335f8edd0b6e971a5e5"
+    },
+    "half_model": {
+      "initial": 3000.0,
+      "equity": 3000,
+      "trades": [],
+      "raw_offers": 0,
+      "open_positions": 0,
+      "execution_events": {},
+      "ledger_sha256": "8700f20c6addf2ae7cc625ea0644a76be0ccac4e07ad1335f8edd0b6e971a5e5"
+    }
+  },
+  "exchange_orders_sent": 0,
+  "method": "post-freeze public-candle replay, not broker fills"
+}
