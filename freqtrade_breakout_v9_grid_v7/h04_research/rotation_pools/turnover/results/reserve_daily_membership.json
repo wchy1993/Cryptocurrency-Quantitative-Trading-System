@@ -1,0 +1,60 @@
+{
+  "kind": "daily",
+  "files_by_size": {
+    "30": {
+      "file": "reserve_50_daily_ranks.parquet",
+      "sha256": "3d3b804ff656192389a4b5ff33f3565a1213ec6d04447ccf8dd00b29f05c70f0"
+    },
+    "40": {
+      "file": "reserve_50_daily_ranks.parquet",
+      "sha256": "3d3b804ff656192389a4b5ff33f3565a1213ec6d04447ccf8dd00b29f05c70f0"
+    },
+    "50": {
+      "file": "reserve_50_daily_ranks.parquet",
+      "sha256": "3d3b804ff656192389a4b5ff33f3565a1213ec6d04447ccf8dd00b29f05c70f0"
+    },
+    "60": {
+      "file": "reserve_60_daily_ranks.parquet",
+      "sha256": "d6ebf81d68ce5718b90acd9c601ca8ada0d23eafe44aac1697dfff37771f90d7"
+    }
+  },
+  "pool_size_by_cutoff": {
+    "30": 50,
+    "40": 50,
+    "50": 50,
+    "60": 60
+  },
+  "stats": {
+    "30": {
+      "distinct": 50,
+      "min_members": 30,
+      "days_with_fewer_than_n": 0,
+      "days": 1096,
+      "mean_members_replaced_per_day": 1.6821917808219178
+    },
+    "40": {
+      "distinct": 50,
+      "min_members": 38,
+      "days_with_fewer_than_n": 50,
+      "days": 1096,
+      "mean_members_replaced_per_day": 0.8721461187214612
+    },
+    "50": {
+      "distinct": 50,
+      "min_members": 38,
+      "days_with_fewer_than_n": 548,
+      "days": 1096,
+      "mean_members_replaced_per_day": 0.010958904109589041
+    },
+    "60": {
+      "distinct": 60,
+      "min_members": 44,
+      "days_with_fewer_than_n": 548,
+      "days": 1096,
+      "mean_members_replaced_per_day": 0.014611872146118721
+    }
+  },
+  "quote_file": "reserve_quote_turnover.parquet",
+  "quote_sha256": "b10f755757e8e5407ee15f33520451889ca5d804f321ee55e4709fc24b2d1229",
+  "source_archives": 2116
+}

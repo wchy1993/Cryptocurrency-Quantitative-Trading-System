@@ -1,0 +1,366 @@
+{
+  "retrieved": "2026-12-05T05:00:47.377535+00:00",
+  "source_sha256": "b813aeac6319d428e5ab2f2554d6c77fffba93ce717593132c86c33abdde55f5",
+  "ranked_60": [
+    {
+      "pair": "BTC/USDT:USDT",
+      "quote_usdt": 46042188733.24,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844696
+    },
+    {
+      "pair": "ETH/USDT:USDT",
+      "quote_usdt": 17790479564.57,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844432
+    },
+    {
+      "pair": "SOL/USDT:USDT",
+      "quote_usdt": 4484125131.2182,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842880
+    },
+    {
+      "pair": "ZEC/USDT:USDT",
+      "quote_usdt": 4307116639.72,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843278
+    },
+    {
+      "pair": "XRP/USDT:USDT",
+      "quote_usdt": 1885102676.9664,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842724
+    },
+    {
+      "pair": "HYPE/USDT:USDT",
+      "quote_usdt": 1534784090.18777,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844416
+    },
+    {
+      "pair": "BNB/USDT:USDT",
+      "quote_usdt": 1063092273.257,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844354
+    },
+    {
+      "pair": "DOGE/USDT:USDT",
+      "quote_usdt": 814381790.89026,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843859
+    },
+    {
+      "pair": "NEAR/USDT:USDT",
+      "quote_usdt": 769593492.256,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842791
+    },
+    {
+      "pair": "1000PEPE/USDT:USDT",
+      "quote_usdt": 379124124.639903,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843653
+    },
+    {
+      "pair": "SUI/USDT:USDT",
+      "quote_usdt": 356836485.53258,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842759
+    },
+    {
+      "pair": "ADA/USDT:USDT",
+      "quote_usdt": 319679680.2092,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843014
+    },
+    {
+      "pair": "ENA/USDT:USDT",
+      "quote_usdt": 312230105.77,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844414
+    },
+    {
+      "pair": "UNI/USDT:USDT",
+      "quote_usdt": 266989234.912,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844471
+    },
+    {
+      "pair": "LINK/USDT:USDT",
+      "quote_usdt": 266846914.661,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844603
+    },
+    {
+      "pair": "WLD/USDT:USDT",
+      "quote_usdt": 211591219.2401,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844033
+    },
+    {
+      "pair": "TAO/USDT:USDT",
+      "quote_usdt": 175109909.31,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842330
+    },
+    {
+      "pair": "AVAX/USDT:USDT",
+      "quote_usdt": 171997463.472,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844082
+    },
+    {
+      "pair": "TRUMP/USDT:USDT",
+      "quote_usdt": 169441390.75243,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843809
+    },
+    {
+      "pair": "LTC/USDT:USDT",
+      "quote_usdt": 168395043.45,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843813
+    },
+    {
+      "pair": "AAVE/USDT:USDT",
+      "quote_usdt": 160378240.743,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844579
+    },
+    {
+      "pair": "INJ/USDT:USDT",
+      "quote_usdt": 159626259.19,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842641
+    },
+    {
+      "pair": "FIL/USDT:USDT",
+      "quote_usdt": 156434818.99498,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844407
+    },
+    {
+      "pair": "ARB/USDT:USDT",
+      "quote_usdt": 126699771.285583,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843575
+    },
+    {
+      "pair": "XLM/USDT:USDT",
+      "quote_usdt": 122143124.98708,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844410
+    },
+    {
+      "pair": "DOT/USDT:USDT",
+      "quote_usdt": 118960148.81716,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844422
+    },
+    {
+      "pair": "BCH/USDT:USDT",
+      "quote_usdt": 114914386.79,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843377
+    },
+    {
+      "pair": "XMR/USDT:USDT",
+      "quote_usdt": 101255812.94,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843059
+    },
+    {
+      "pair": "ONDO/USDT:USDT",
+      "quote_usdt": 94524215.78992,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842487
+    },
+    {
+      "pair": "TRX/USDT:USDT",
+      "quote_usdt": 91376961.21502,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842789
+    },
+    {
+      "pair": "PENGU/USDT:USDT",
+      "quote_usdt": 72938992.272105,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844707
+    },
+    {
+      "pair": "HBAR/USDT:USDT",
+      "quote_usdt": 72905855.80694,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843374
+    },
+    {
+      "pair": "1000SHIB/USDT:USDT",
+      "quote_usdt": 71187143.317555,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844020
+    },
+    {
+      "pair": "FET/USDT:USDT",
+      "quote_usdt": 63653696.1808,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843254
+    },
+    {
+      "pair": "TIA/USDT:USDT",
+      "quote_usdt": 56328282.8725,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842992
+    },
+    {
+      "pair": "ICP/USDT:USDT",
+      "quote_usdt": 55312208.954,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844264
+    },
+    {
+      "pair": "CRV/USDT:USDT",
+      "quote_usdt": 54579096.77618,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842325
+    },
+    {
+      "pair": "APT/USDT:USDT",
+      "quote_usdt": 53456909.18564,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842327
+    },
+    {
+      "pair": "OP/USDT:USDT",
+      "quote_usdt": 48979747.529367,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843098
+    },
+    {
+      "pair": "PORTAL/USDT:USDT",
+      "quote_usdt": 48618352.149747,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844307
+    },
+    {
+      "pair": "1000BONK/USDT:USDT",
+      "quote_usdt": 46208642.967346,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844933
+    },
+    {
+      "pair": "ETC/USDT:USDT",
+      "quote_usdt": 46085511.87,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842874
+    },
+    {
+      "pair": "APE/USDT:USDT",
+      "quote_usdt": 40801442.5412,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844282
+    },
+    {
+      "pair": "DASH/USDT:USDT",
+      "quote_usdt": 40264723.97,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844373
+    },
+    {
+      "pair": "WIF/USDT:USDT",
+      "quote_usdt": 27812287.54128,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844522
+    },
+    {
+      "pair": "VIRTUAL/USDT:USDT",
+      "quote_usdt": 25594672.45277,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842299
+    },
+    {
+      "pair": "RENDER/USDT:USDT",
+      "quote_usdt": 25204143.3315,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842839
+    },
+    {
+      "pair": "ATOM/USDT:USDT",
+      "quote_usdt": 24743610.293,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843915
+    },
+    {
+      "pair": "SEI/USDT:USDT",
+      "quote_usdt": 21330005.4447,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844056
+    },
+    {
+      "pair": "LDO/USDT:USDT",
+      "quote_usdt": 21306564.5518,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843347
+    },
+    {
+      "pair": "JTO/USDT:USDT",
+      "quote_usdt": 21113746.7826,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842780
+    },
+    {
+      "pair": "GALA/USDT:USDT",
+      "quote_usdt": 14965487.851729,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446844666
+    },
+    {
+      "pair": "DYDX/USDT:USDT",
+      "quote_usdt": 9176609.008006,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842465
+    },
+    {
+      "pair": "ACE/USDT:USDT",
+      "quote_usdt": 9064118.577071,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843060
+    },
+    {
+      "pair": "CHZ/USDT:USDT",
+      "quote_usdt": 8931472.1311,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843476
+    },
+    {
+      "pair": "SIREN/USDT:USDT",
+      "quote_usdt": 8809471.25698,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842029
+    },
+    {
+      "pair": "TUT/USDT:USDT",
+      "quote_usdt": 7494591.35073,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842436
+    },
+    {
+      "pair": "B/USDT:USDT",
+      "quote_usdt": 5334440.7381,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446842089
+    },
+    {
+      "pair": "BICO/USDT:USDT",
+      "quote_usdt": 4928007.33082,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446843137
+    },
+    {
+      "pair": "COW/USDT:USDT",
+      "quote_usdt": 3027871.7069,
+      "open_ms": 1796360400000,
+      "close_ms": 1796446819223
+    }
+  ]
+}

@@ -30,7 +30,8 @@ def fetch(root, key):
     path = root / key
     checksum = path.with_suffix(".zip.CHECKSUM")
     if path.exists() and checksum.exists():
-        if hashlib.sha256(path.read_bytes()).hexdigest() == checksum.read_text().split()[0]:
+        words = checksum.read_bytes().split()
+        if words and hashlib.sha256(path.read_bytes()).hexdigest().encode('ascii') == words[0]:
             return
     if not hasattr(LOCAL, "session"):
         LOCAL.session = requests.Session()
@@ -41,13 +42,15 @@ def fetch(root, key):
             response.raise_for_status()
             expected = LOCAL.session.get(url + ".CHECKSUM", timeout=25)
             expected.raise_for_status()
-            if hashlib.sha256(response.content).hexdigest() != expected.text.split()[0]:
+            words = expected.content.split()
+            if not words or hashlib.sha256(response.content).hexdigest().encode('ascii') != words[0]:
                 raise ValueError(f"Public SHA256 mismatch for {key}")
             path.parent.mkdir(parents=True, exist_ok=True)
             temp = path.with_suffix(".part")
             temp.write_bytes(response.content)
             temp.replace(path)
-            checksum.write_text(expected.text, encoding="ascii")
+            # The official filename following the ASCII hash can contain Unicode.
+            checksum.write_bytes(expected.content)
             return
         except (requests.RequestException, ValueError):
             if attempt == 3:

@@ -1,0 +1,8 @@
+{
+  "user_scope": "Rank only contracts in the original candidate reserve. The published reserve has 50. For 30/40/50 we rank exclusively inside those 50. For 60 we explicitly add the ten previously documented reserve replacements. The exact user's additional ten and historical snapshot date were not supplied.",
+  "timing": "At user clarification, no PnL from the requested reserve-turnover rankings had been read. The fixed reference + BTC/ETH rebound veto was already locked using only the first 24 months. The separate 3x one-week turnover-veto hypothesis was registered before opening global-turnover PnL and is unchanged for this corrected scope.",
+  "fixed": "Within-reserve ranking by the 24h USDT quote-volume ticker at the captured 2026-12-05 snapshot; retrospective static composition only.",
+  "daily": "At UTC midnight use the previous complete UTC day's actual USDT quote turnover. If fewer than N contracts are listed/liquid on that date, keep them all, do not fill from outside the declared reserve. Dropped open positions keep the original exit. The 50-reserve was published in 2026, so historical membership remains affected by survivorship.",
+  "comparisons": "Compare original, the locked reference/rebound rule, and the single preregistered turnover-spike veto under the same native fee, funding, quantities, risk and real-minute settlement. Three-year accounts and a separate last-12-month comparison. Apply the identical worst-pool after-cost and drawdown criteria to each group. Report failed comparisons without retuning.",
+  "extension": "A larger portfolio cannot be constructed from only 50 unique assets. The 60-contract scenario is identified separately."
+}

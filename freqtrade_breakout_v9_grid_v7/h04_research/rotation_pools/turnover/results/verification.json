@@ -1,0 +1,110 @@
+{
+  "all_prior_utc_rankings": {
+    "30": {
+      "days": 1096,
+      "pool": 50,
+      "static_verified": true
+    },
+    "40": {
+      "days": 1096,
+      "pool": 50,
+      "static_verified": true
+    },
+    "50": {
+      "days": 1096,
+      "pool": 50,
+      "static_verified": true
+    },
+    "60": {
+      "days": 1096,
+      "pool": 60,
+      "static_verified": true
+    }
+  },
+  "minute_volume_spot_checks": [
+    {
+      "date": "2024-02-29",
+      "pair": "ATOM/USDT:USDT",
+      "minute_rows": 1440,
+      "day_quote_usdt": 246154141.8901,
+      "minute_sum_usdt": 246154141.8901,
+      "minute_archive_sha256": "e784bb9a835dcc174487743d4f9823d7dab883d0bc65d2b0818e3fdabce01d74"
+    },
+    {
+      "date": "2025-05-12",
+      "pair": "TIA/USDT:USDT",
+      "minute_rows": 1440,
+      "day_quote_usdt": 197628601.0423,
+      "minute_sum_usdt": 197628601.0423,
+      "minute_archive_sha256": "59ee177e002d7839b2e34816b57e19be5c3646e3f381e8432fe049d8281b6fbd"
+    },
+    {
+      "date": "2026-09-18",
+      "pair": "XRP/USDT:USDT",
+      "minute_rows": 1440,
+      "day_quote_usdt": 1545451469.13875,
+      "minute_sum_usdt": 1545451469.13875,
+      "minute_archive_sha256": "a28a4de41559ead96b00db22ab4fa6aecbffd48331b7e876386b99da04861e48"
+    },
+    {
+      "date": "2026-11-15",
+      "pair": "BTC/USDT:USDT",
+      "minute_rows": 1440,
+      "day_quote_usdt": 16189386276.3798,
+      "minute_sum_usdt": 16189386276.379799,
+      "minute_archive_sha256": "601a5e0db52ffa41f6738fce8e43c55bf9f2f7dc27b23f2ecc30f49a106c2aba"
+    }
+  ],
+  "turnover_prefix_checks": [
+    "2025-04-01",
+    "2026-06-01"
+  ],
+  "full_pool_parity": [
+    {
+      "size": 50,
+      "variant": "original",
+      "matched": 193
+    },
+    {
+      "size": 50,
+      "variant": "anchor_rebound",
+      "matched": 173
+    },
+    {
+      "size": 60,
+      "variant": "original",
+      "matched": 195
+    },
+    {
+      "size": 60,
+      "variant": "anchor_rebound",
+      "matched": 182
+    }
+  ],
+  "ledger_hashes": {
+    "reserve_fixed_30_original": "44cea9432a07333a38d04d4f24b0bcf7e6663c8cfbc1548b3b7ae8054a6b6678",
+    "reserve_fixed_30_anchor_rebound": "e19b68fa573d81fc7a02b6da37c31b79474096a89965fc8033e968d85b519984",
+    "reserve_fixed_30_persistent_liquidity": "e19b68fa573d81fc7a02b6da37c31b79474096a89965fc8033e968d85b519984",
+    "reserve_fixed_40_original": "918f7a8f57d9b670209aa65c8c3b14e366507bbc3f9fd225bb40e59006223234",
+    "reserve_fixed_40_anchor_rebound": "07de66e00fc5c2f2b9e2bef6abf94e854d7f8aa00caffed84c45214c6311ab06",
+    "reserve_fixed_40_persistent_liquidity": "07de66e00fc5c2f2b9e2bef6abf94e854d7f8aa00caffed84c45214c6311ab06",
+    "reserve_fixed_50_original": "5c3cad40a3b08896749be91286636266d8eedd8024b2a1ba595ca15a61439da6",
+    "reserve_fixed_50_anchor_rebound": "f692d98840880960c915ca5f3370f5937f91a0fc2085930b5e11727f930b7286",
+    "reserve_fixed_50_persistent_liquidity": "f692d98840880960c915ca5f3370f5937f91a0fc2085930b5e11727f930b7286",
+    "reserve_fixed_60_original": "4470bde8f8cd0d6102261ccd4b7899910bb0e78c5940c57ea09819d40a33b0ba",
+    "reserve_fixed_60_anchor_rebound": "77ee0b31db4a614be90baaf5b6eb66605381d20cd69dafafb6a22c8e7fb2be3b",
+    "reserve_fixed_60_persistent_liquidity": "77ee0b31db4a614be90baaf5b6eb66605381d20cd69dafafb6a22c8e7fb2be3b",
+    "reserve_daily_30_original": "d77207043b02e53f14a161c755d1bcec60842dbd33068854a6c17a7669b7ff28",
+    "reserve_daily_30_anchor_rebound": "247c3d54391d0043709149f577a694287f481d35b0d737ee138df3ac1137109f",
+    "reserve_daily_30_persistent_liquidity": "247c3d54391d0043709149f577a694287f481d35b0d737ee138df3ac1137109f",
+    "reserve_daily_40_original": "1d6a961da473fdccc22d91c02bcdededce3f04b5799d8ddd16c1e0303542a40a",
+    "reserve_daily_40_anchor_rebound": "683918ad38b2a5c480c3f2e416bcfc9a01f086a14e09561ceedb685e9c20def3",
+    "reserve_daily_40_persistent_liquidity": "683918ad38b2a5c480c3f2e416bcfc9a01f086a14e09561ceedb685e9c20def3",
+    "reserve_daily_50_original": "5c3cad40a3b08896749be91286636266d8eedd8024b2a1ba595ca15a61439da6",
+    "reserve_daily_50_anchor_rebound": "f692d98840880960c915ca5f3370f5937f91a0fc2085930b5e11727f930b7286",
+    "reserve_daily_50_persistent_liquidity": "f692d98840880960c915ca5f3370f5937f91a0fc2085930b5e11727f930b7286",
+    "reserve_daily_60_original": "4470bde8f8cd0d6102261ccd4b7899910bb0e78c5940c57ea09819d40a33b0ba",
+    "reserve_daily_60_anchor_rebound": "77ee0b31db4a614be90baaf5b6eb66605381d20cd69dafafb6a22c8e7fb2be3b",
+    "reserve_daily_60_persistent_liquidity": "77ee0b31db4a614be90baaf5b6eb66605381d20cd69dafafb6a22c8e7fb2be3b"
+  }
+}

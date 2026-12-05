@@ -11,7 +11,7 @@ from replay_pool import receipt
 
 def run_case(case):
     pool,variant = case
-    command = [sys.executable,'-X','utf8',str(HERE/'replay_pool.py'),pool,variant]
+    command = [sys.executable,'-X','utf8',str(HERE/'native_pool.py'),pool,variant]
     # The replay validates code and market hashes even on a cache hit.
     path = WORK/f'{pool}_{variant}.log'
     if receipt(pool,variant).exists():

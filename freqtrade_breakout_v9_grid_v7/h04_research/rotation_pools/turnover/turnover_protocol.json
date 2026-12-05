@@ -1,0 +1,8 @@
+{
+  "reason": "The user clarified selection by quote turnover after the reference-and-rebound rule had been locked. No volume-ranked account return was inspected before this additional rule was registered.",
+  "groups": "Inspect all four cutoffs (30/40/50/60) as distinct independent wallets under identical execution. Capture full-exchange 24h quote turnover at the current timestamp for a static reproduction proxy. Also rank prior UTC day quote volumes in the explicitly bounded 86 replayable contracts; do not describe the 86-contract exercise as a full-exchange historical ranking.",
+  "original": "Same published short rotation and shared position and cost conventions as independent baseline.",
+  "frozen_candidate": "Previously selected reference-ranked short with BTC+ETH rebound veto.",
+  "one_additional_candidate": "Keep the frozen_candidate, and skip a short if its last complete UTC day's quote turnover exceeds three times the median of its seven preceding complete daily quote turnovers. Missing or partial listing-day history is ineligible. The window and multiplier are fixed; no search, no size changes.",
+  "selection": "Report all variants. Last 12 months, require each N to have at least 15 trades, positive account return and positive 5bps-per-fill stressed R, and improvement over original in worst stressed R without increased worst hourly drawdown. Distinguish retrospective present-day constituents from point-in-time membership. Prior studies already exposed historical returns for overlapping markets."
+}
