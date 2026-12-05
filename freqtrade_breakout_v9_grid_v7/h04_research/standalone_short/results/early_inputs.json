@@ -1,0 +1,1076 @@
+{
+  "pairs": [
+    "BTC/USDT:USDT",
+    "ETH/USDT:USDT",
+    "SOL/USDT:USDT",
+    "ZEC/USDT:USDT",
+    "XRP/USDT:USDT",
+    "DOGE/USDT:USDT",
+    "BNB/USDT:USDT",
+    "1000PEPE/USDT:USDT",
+    "NEAR/USDT:USDT",
+    "WLD/USDT:USDT",
+    "SUI/USDT:USDT",
+    "ADA/USDT:USDT",
+    "SEI/USDT:USDT",
+    "AVAX/USDT:USDT",
+    "LINK/USDT:USDT",
+    "FIL/USDT:USDT",
+    "XLM/USDT:USDT",
+    "BCH/USDT:USDT",
+    "AAVE/USDT:USDT",
+    "DOT/USDT:USDT",
+    "LTC/USDT:USDT",
+    "TRX/USDT:USDT",
+    "FET/USDT:USDT",
+    "UNI/USDT:USDT",
+    "INJ/USDT:USDT",
+    "DASH/USDT:USDT",
+    "ARB/USDT:USDT",
+    "1000SHIB/USDT:USDT",
+    "APE/USDT:USDT",
+    "XMR/USDT:USDT",
+    "APT/USDT:USDT",
+    "ICP/USDT:USDT",
+    "ETC/USDT:USDT",
+    "HBAR/USDT:USDT",
+    "CRV/USDT:USDT",
+    "OP/USDT:USDT",
+    "CHZ/USDT:USDT",
+    "1000BONK/USDT:USDT"
+  ],
+  "start": "2021-12-01 00:00:00+00:00",
+  "end_exclusive": "2023-12-01 00:00:00+00:00",
+  "minimum_daily_contracts": 27,
+  "maximum_daily_contracts": 38,
+  "rank_hash": "24e599ba7cddd48d8972369600ab99597a7221302ae86fa405bbceb82ec86783",
+  "quote_hash": "c264c913eff3ee4c3c3764b1139ed3549b08e2aee2b3e729a63043317d06d6d1",
+  "data": {
+    "BTC/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "afe5301c9f81b8965551dec7105e7cb63b08fb2f91764e66436378fd3c8307c0",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "62e6f7e6d6a6e5174a53277939dd137ac19d854cad600d7152fb180d8de2201b"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "6feebaff0d29f4fe32453702d3a7269f6e4ea816aaba2051d7768eb9a65be761"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "48e4093f899102b0ddedd7b13fa4ec6bd63bacdb7b7c5d51832ca61bd39915e6"
+      }
+    },
+    "ETH/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "8059ebe3671aca78a4dc4430ad7a3580ce8aff3881e5e4f7532bcc969f6c2ce9",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "66a2b0c3eeb1ca9847f6ca1bdaacca1e2b68d0d81726a60559b19808c13f4697"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "319b3d780f241773b140156879c88cc091bb7be358f3b575f06ad19aa3d2a7fd"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "e83a1e8f3bcc75744367359036436df396bf782f77c5d2e3154d8f8c97dab550"
+      }
+    },
+    "SOL/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "9eac752b090bdcaf17de0b4814cdaf906c282d36c4fd723cf09a38b8d1dc777b",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "39a5b621c3b1e34a40b74e738853fe7730314cd08778483e7147c5ad604433f8"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "d622235431d9d3f9ba3c70311e79f256c5bcd2a16f49fb6289bfb2a521e5e33e"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2448,
+        "digest": "92471c92958604891a6d98416c48718fffbde02bfbcbbdc600a4f90390d67646"
+      }
+    },
+    "ZEC/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "6cc618ebdf6288a4bf8af4918a09a55823aa9f73b48727ae718c44cd37c6eb74",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "13827446d3d7a40c343d7805e0a48091e011287b5aca666014d5a7edf93ee111"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "4617d4395f01d7a02210d18077e90e5e503884d78d963c3ede9daa4bde7ae81f"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "3f3fc404cdfe80786962f9eda50dd9ed0a523397d95af86d2b8814c748eb247d"
+      }
+    },
+    "XRP/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "dea2749eaa1ebc5a000797df1b548f3ee82c7b6c5643d9497254804572357cc4",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "c605f1a5db1d7d2b22dc56876d7962d1bbc32e2e89ed874bf271986b7c49be58"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "e006b7e92f169e3d81784e60d83d100a2e22a46864920714f5ac9a294f63492b"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "7f5f99f58dce809402b4aa0368203402424c0335b134b09736d25bdc12634a3a"
+      }
+    },
+    "DOGE/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "83e978abff4db025c887c1d4756c8c5e89d58ade78fd14d9a5a4d0e3e5f9a8c2",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "3841d51e6026f2960def8f9c56228271e38e91d6924a842f7d7f38012eb6ed97"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "2ba6221636eac49c74ca6ce2fbd7a8e9e161e4b03bb11afea04b4fb6cba6595b"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "b139a24d306440ce3c28bf0afd9b8bebcd20ed1ee80e928edfaa7d3fe3fa0e2f"
+      }
+    },
+    "BNB/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "e78f20e69a0a3df8a0fd5c65cc7ba0ac22f10373498d6dbfb3e3bf561ecc8c7e",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "54e9e0a8b198269f0420184faa6843b99acc572097a3525e89ee4336d5034bef"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "1669c093ad036aaeb4555a1336451a12d76e37089fe1295ded41038c1625baca"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "e4db81f0783c441eda81adbd86e3c7d818f807a8c2ba68ea676366358361f34f"
+      }
+    },
+    "1000PEPE/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-05-05 16:30:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 301410,
+        "digest": "3603f7c50c23705f19b1b0c90850dea1e9438421ad63400054744a3e844575f4",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-05-05 16:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 5024,
+        "digest": "2b7b704b8b0244f957b0e9145365960ca38ecd6d235c0a29252ed42eecc57a24"
+      },
+      "1h-mark": {
+        "first": "2023-05-05 11:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 5029,
+        "digest": "8e33b188c502fb4e9619184dd131fa0cb9a6b7d05035fbc463f357607765c587"
+      },
+      "1h-funding_rate": {
+        "first": "2023-05-05 16:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 628,
+        "digest": "816942960713356ded2579450a317a15b42998de36c0e35fdffc118a50c12105"
+      }
+    },
+    "NEAR/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "682c7ad3996dd6275f632428eb873c2713c7c6c15ce30e0c5218e9cc45e396d7",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "299f42556cdc3b312072e86df948b1c07a383304e4c630e06f9add28ca911a89"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "4d9f7af43e8195c5ea9666ad923a19ee4c47b2f45c943002bfe54413829a2478"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "e50b7ef03045ac619506d61458f2d393f76ec300f945d3768f8c30343bad86a7"
+      }
+    },
+    "WLD/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-07-24 12:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 186480,
+        "digest": "831f32c30d4c5fca202bfc424f8ae70079e56594b73b8ee79ecdd27a77be6076",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-07-24 12:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 3108,
+        "digest": "ad046a3fc046ee7cc080ce4abec73ea8d3db3b1b9c8693ccbd474b0a1aabfd81"
+      },
+      "1h-mark": {
+        "first": "2023-07-24 09:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 3111,
+        "digest": "2816a2f25ca9efbbf0b399823fbf2bbc7944417c4967bd88ac940383c9cd7d5c"
+      },
+      "1h-funding_rate": {
+        "first": "2023-07-24 16:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 388,
+        "digest": "564e9c5ecbf912b4746bdf12255e60202fd3d1858b202b3dbe37692155edcbea"
+      }
+    },
+    "SUI/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-05-03 16:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 304320,
+        "digest": "b2df66e3339eec091445ae602b1d2ea86d2cb4c55f7c5a6094c154192225db7c",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-05-03 16:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 5072,
+        "digest": "91002449f4137da4d26400acb0e4432a4b02c1ffc4a03abe00b85e535a40221d"
+      },
+      "1h-mark": {
+        "first": "2023-05-03 12:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 5076,
+        "digest": "b96711ad834b18f61b0483539c8536f52b40acd3b9eeb7a5ec8c8f9b9765c4e9"
+      },
+      "1h-funding_rate": {
+        "first": "2023-05-03 16:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 634,
+        "digest": "f02287e335bcb21e0b338affcb5e71af269e36158550f1e1eb2dbb49066d6e4b"
+      }
+    },
+    "ADA/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "fe637dd34ca1541f972014263ed9c5b069e2a6fd94da5b3546c9471f5b0a259f",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "cadadd1e04f44a082f513936519fcd7e57ad9490042985f155caaf6bdb02d579"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "c1b3cfc9d2768d397bc389b522ab9e0cdfa9a42604976308b372cfaa26957beb"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "4da94d0817bcd8cf7df3f85b2dca17e7e0d4243f32b162440a81ee8d96edffd5"
+      }
+    },
+    "SEI/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-08-17 02:30:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 152490,
+        "digest": "5aa2818ba58dc605b747316a8a2a4eefb82cddb0cf42a608db1dbbeffc9cd5f1",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-08-17 02:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 2542,
+        "digest": "6e9133c33d6301878d247581ae0486991ca96eda1dfbc86db7204e33c5993014"
+      },
+      "1h-mark": {
+        "first": "2023-08-16 09:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 2559,
+        "digest": "0ca6d4767ba22cdfcc2c7669a652d49bb0dad6d20213305865806545436e7e1b"
+      },
+      "1h-funding_rate": {
+        "first": "2023-08-16 16:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 319,
+        "digest": "7df7d34302209e4440080f230e4c48244bd84a4364221f7fe328b4ac473aebd8"
+      }
+    },
+    "AVAX/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "418e7dc62509937c1fa65db78bc411e015d146d915c83d4534d9c86fec7c5ad6",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "1a54d883ec9f02a1f4b102fd96dc5b160d5f5fd6b52ba4a16f591433a662c65e"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "9b11dbe6b72886ad31cbb72587ae700e96ca5023551956eced1477d848a06848"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "f15b65627ef8fc98840bb448f5d75853a76c90d1a4ffc30ea9c40f941ffac323"
+      }
+    },
+    "LINK/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "c2ddd32754b4522562a7d90567e5e2943b273f9cbeb5535b285d9502061c707d",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "59f5d4b1660c5effcce34ab47b08684f00777d7a58e6b7516eb1f575236495cc"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "f5461e5e9504f2c787c2a70f76309579f4e81eeb80471dbd39955a0605786d4d"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "78137c3724d0ad43594fa9e2b713f7c62893e98117fd39c7fe23f99ed4312e75"
+      }
+    },
+    "FIL/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "949ed67afbbd0c049200a1dd28a1f3a6a0fb3031955d2c9684ee7323b73671df",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "66a2c3ce7abdecf32eba47ceedaf0d588c60b698b2c4fcb26d0ba7f7aeebde02"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "6c67672728a10032a511321eaecc78d1423a862cec30748584d0c059423d048f"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "201869e23b0ed4a8e07ebb57de4365f7db54752f9ae7763195559fa6756e912b"
+      }
+    },
+    "XLM/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "1a84253697cb70d691006cb1f33463fa85eab2527815ad975a3f04e4c51ccef6",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "97821dbad4885d62d9a9067c9b04764675a9cc49be82207cc854d4b9e923964b"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "c905798537cf21f7373f40350ed21af89ddcbf102a4227ca29b20d3b803543ec"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "aa226c97bd0d052f28eca698f4f2730445d01025a9bba774352f5b9bb1d7b31b"
+      }
+    },
+    "BCH/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "48640021d0d4590e27e3716879dd4f5e1e3b35f5e932442b7a28f8562ee840f2",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "d76d1b937a856fc824d9c8312db8742caeb18682f22c4d65c05d5f6d7a07d91a"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "f906d9987cffea572fb1af4a18cb36b408eae9f0e1d781d7ed26435015b52360"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "9db1b24f36ac79fde75e4789bb5c51144dafabeb8771c1939c9bda43433b27f5"
+      }
+    },
+    "AAVE/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "439f9f4d4b6449ea363ad1046e66c353a7cef2d25f71d1a9ba22cb53143bdaee",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "fea6493f871a54fc119b4e4390098a7f07ca2327077c50543cbe9d2ca2c86824"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "be695c11347c68091301fcb6e35fc53830164c00b12c737b4dbf89ae9d07003d"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "62eee350f9a5514d4bc2979575a7794e92406444c66743302d03c74b15aa4769"
+      }
+    },
+    "DOT/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "e407a92f53bb47516f907126ff2dce7f05780c7eb3b7d2fd21c48b0824e78209",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "01cfc6bb286e711409c7cadd190fe1e0793bb0afdd181b3929116d3967d19578"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "e1e46af43425d689df91a8ad0bfc7ceb9f9685c0a2974fd4b96b29e26aae69b5"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "59fcdb1053d04d2d89290c80b2408a0a4c47a132ff8dd32329651b56613fbe1d"
+      }
+    },
+    "LTC/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "de10e8069ba9ec2de52b6d724bf0a7f71d247dd44e4c58699387559b5fa6d21e",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "e9e3279a37392f73233becc5b74ac05c2bf5aa31bbb18239f4b8abb44329ca20"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "43120927145c5aa717a07e380c330f0efc6ab70502e4e78d706dc50c53ff8541"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "c2895726fa8d58c683c43b44b2890cb6bb42478db51918f30f4f0cabba9725e9"
+      }
+    },
+    "TRX/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "d4eaee0ffc1aa374d8891c527c9df0f968ff622651055291336c84db76f74db0",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "6ede1b3461af0aa732e90eda5b9128bcd0433e70cf08b475d5058c5329ba0ac7"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "a13e0f922a065f7646517404783f86c680ef54a3d905eb395e5d75fb9b65f868"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "0285396c83ad846edf1e577cae99ae10618017b9891771b6dae3904258068929"
+      }
+    },
+    "FET/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-01-17 02:30:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 457770,
+        "digest": "d0caac5bb52fe21e046a355376520fdb0b38916c047a35a16b33d3e58977aee3",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-01-17 02:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 7630,
+        "digest": "3fd20fe2d66e314b3997e6f97711b3d1ca7b9fa6eaaa57c0cbf6705387c4eb0c"
+      },
+      "1h-mark": {
+        "first": "2023-01-16 06:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 7650,
+        "digest": "37b561d9e286a06a3f11a7f1dbcfd37fe639600accd5c1cc13e02bb407a9e274"
+      },
+      "1h-funding_rate": {
+        "first": "2023-01-16 08:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 956,
+        "digest": "1dcc2891fe64b5a6563cd39ace69fd867fce361a442100cad01d8a8f32313c74"
+      }
+    },
+    "UNI/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "a02b8a75c3235ecd083486f85afe84a5ee67fc64d2f2b05fea160a4096ed23a2",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "96c612f9dcb7ccfba7eca337839965755962152227000bc00b0a1464f943f8aa"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "81b62e49713050e3a471fde9feabb3a6979d83cb81ea279eadb1ff7559634019"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "f041d77ec22aa0e60c3b3da70c76741f4901da3fdeb1a3681fe3f99da62b4854"
+      }
+    },
+    "INJ/USDT:USDT": {
+      "1m-futures": {
+        "first": "2022-08-17 02:45:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 678075,
+        "digest": "5ef4b973a0a171c5448577ae1da9de9984396325ca6f05842ed2622a01031007",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2022-08-17 02:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 11302,
+        "digest": "3a6f56bbbf3a76f73d9dbdf35fb47407400f8996958db89184be61104838f510"
+      },
+      "1h-mark": {
+        "first": "2022-08-16 08:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 11320,
+        "digest": "5cd5adda2707355457f2b55f321297887b2670029ded669791a8b0eb8804e125"
+      },
+      "1h-funding_rate": {
+        "first": "2022-08-16 16:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 1414,
+        "digest": "6fc218582aa6ae69510ee5b5af4536cf382ee3d0abe7fe484ba83c4b9a20fba6"
+      }
+    },
+    "DASH/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "4387ec6b1a4cfe1f186f6f64f50753d7a73e712aed6d9afb9868d393ad5fb195",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "d4b106b401279ae7947e2e2cd9ee859aaa1483a74360ad8e7e73bc2244bc5898"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "72d717fa2fa11b952b25a18fb2d9d0f95ca5af0b97030125541474b71b9b9718"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "dbf98bf9691303cbbc485a4cf501e51e8cc2a46164e96eda2056d5d39e37ba8f"
+      }
+    },
+    "ARB/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-03-23 15:01:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 363419,
+        "digest": "879748bb9cfad49a8775afbdc8e9880d7d1b7200c0d4f79913f147ec076e7438",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-03-23 15:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 6057,
+        "digest": "c95a720aaf35f57c3640d54f508eeb09630c2c5886bb2e77a00216061842b865"
+      },
+      "1h-mark": {
+        "first": "2023-03-23 13:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 6059,
+        "digest": "1b2cd3d31a7d4a52c89db0af8f3abae23bf5409f0fa6c6bf7f3d7632254ecfa8"
+      },
+      "1h-funding_rate": {
+        "first": "2023-03-23 08:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 758,
+        "digest": "5c4a1642a1d14d9f409b49416141f3728a61b8feef1cee8285fb44796d5fe7b7"
+      }
+    },
+    "1000SHIB/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "b82a59a8f2334fbd15ab3799c6fae4cdc0e23037866f033fd634e3e353d563d5",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "84b921d954ab1c6e90b7ed8bc1a9932129f2cbbcfb5f3ee4674b4c3cd92b7d42"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "699a46fe52773a50e152435a136339c7c38f6bb4d02e1a67ec86f465214c212f"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "416a73115283cfef4d71978000e54abc5572eaa79c9b129ef44c6bed30d5dc62"
+      }
+    },
+    "APE/USDT:USDT": {
+      "1m-futures": {
+        "first": "2022-03-17 15:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 897660,
+        "digest": "60208e47594c5f96ef5571c43f3e1ee173c90b4bd7c284931527806519ff88c4",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2022-03-17 15:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 14961,
+        "digest": "22f253a6f427905a14646e70485da5a50ce8b340e7a67ebf75f38ae7107e2ff2"
+      },
+      "1h-mark": {
+        "first": "2022-03-17 13:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 14963,
+        "digest": "4a317e9844fe287f2d3d784de99f9962dc7c05612b59631565abaf33f3976be0"
+      },
+      "1h-funding_rate": {
+        "first": "2022-03-17 16:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 1870,
+        "digest": "da29a0a753d7669ac8cd3ea3e777699ba3796401274b1acb829381856bac1872"
+      }
+    },
+    "XMR/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "f93b607024e13d08165d2900547773f4c324710ceaa3ff29b0f9cae652bf8607",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "2bd9ce91f47545b72d3c516cb1f03fba8ef61dadc30ea35de1a027aa779bbc11"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "e045819953993674551ae42077bb8bbac219820d1d16784b0dcad41149a10890"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "edd912d1b47ae47e5280fbaa76429ac7f0b9a0ef753068055bc4db175a9a393b"
+      }
+    },
+    "APT/USDT:USDT": {
+      "1m-futures": {
+        "first": "2022-10-19 02:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 587400,
+        "digest": "c7b23144b576101bb218348b4f6130d592e747db7738bce19ce7a52e0bd8c870",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2022-10-19 02:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 9790,
+        "digest": "02f275a808c305bd916acc8d667e9bbab4eab0df4dc928f92f317675d640a726"
+      },
+      "1h-mark": {
+        "first": "2022-10-19 01:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 9791,
+        "digest": "243e440ef9cae90dd419187d0d7240741821969cf3351fff26160edc194f8d7c"
+      },
+      "1h-funding_rate": {
+        "first": "2022-10-18 16:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 1225,
+        "digest": "2b92825045782775b7ed7f8ede29406c9fb8299241b8d07539c6133caa523ef3"
+      }
+    },
+    "ICP/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1101450,
+        "digest": "60e66cb799b41c33170275195d09ac6eff0521dd55b7871f8c6d884bb49efb7a",
+        "interior_missing_minutes": 37590
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18358,
+        "digest": "1ae74c77851735afdeda47cb234da37bb01e1f09ed15e1e27f5462473696a9a8"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "68f5a3f49b8822e41ac3e5984bedf214510b9d0b08da6f88b998e4ba7e91f34e"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "7ca08383709f3f9f1f94058768d77e8c82463cfd9a90c0a669e7c3d96ff7d660"
+      }
+    },
+    "ETC/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "2f0cacba9eed6fd6e77d025609b4347405ae5e758dbdee49f8175b731266ee8d",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "4ac2f9cc5bde80e5a3ce7b6cbca53a905eb870dcfcb27e0f5b66546690b961a3"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "e3c5ec0cb720c7bbc3ca159a336a5e11f381b8ec09107b70ffbb14bad9caa93b"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "727625a2a5d5126cd1fc2b058b1ba3524d0b77a8a5dea703a68b3b69afa279df"
+      }
+    },
+    "HBAR/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "4f80ae8f02fec1ae78bf4335d18e0137dfb08e1dc5701b9378c5cac0452bcff3",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "61fef0091fed9842552d0f63256f17c9dcf3267a8377a38efa5836b081c33248"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "9c781518f59513fc9fe0f97e47bc4195c7a0af3ee81cd3cf8f0b24211468a632"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "a94b9d75c09d39cd099460404b8d1e62d325b60a97073d8102f95efcf49e1884"
+      }
+    },
+    "CRV/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "66c56a2948425f9088626942d793750348c84118b0bad2b7276ca28aa689c534",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "47a99a9bd2169119005cae6ac14d07641749469de5a857d9e1b0c3b748a941b7"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "b3ea76c50af290353375d5e8b9e7f8b145361a7d5efd9c85cad9ad59e3a07914"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "d74abedd3b5f7ab60980fb11a9819d8a96992ff066555fff6bc7790c23374685"
+      }
+    },
+    "OP/USDT:USDT": {
+      "1m-futures": {
+        "first": "2022-06-01 14:01:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 788279,
+        "digest": "05464d3976169f2b8b56b498c594517c25579fe984e45fb4c45f66ae49690d48",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2022-06-01 14:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 13138,
+        "digest": "d28ae65f77f07e743f6c2eb190331c1dc529658e4d0d1a308c7b21bfcfa1e251"
+      },
+      "1h-mark": {
+        "first": "2022-06-01 06:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 13146,
+        "digest": "05376955e29b389391b9cae3c94961e3c4079cbe62239f31fca7525b5b444882"
+      },
+      "1h-funding_rate": {
+        "first": "2022-06-01 08:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 1643,
+        "digest": "5c8e1cfdb7f7a83376d3d20b332c6c52c5131b7cb54cc4a883c30ac1796ce1c5"
+      }
+    },
+    "CHZ/USDT:USDT": {
+      "1m-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 1139040,
+        "digest": "bcdc5f72883912fc2987c8725283153b735bce01627d8d04c642c77ddc5cca84",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "46f509ac4931acaca3c620a2574d74f4ed1f49d1c3407683dd76e9edb5749b5f"
+      },
+      "1h-mark": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 18984,
+        "digest": "f2e13dc7567d6cb94ede4a3848d92b2fb764d49bbceca3bd21befe17d3c4879e"
+      },
+      "1h-funding_rate": {
+        "first": "2021-10-01 00:00:00+00:00",
+        "last": "2023-11-30 16:00:00+00:00",
+        "rows": 2373,
+        "digest": "88981806a62bac331ce099e08888a2e96ceaa0eee3165629f7068a60dae2a5af"
+      }
+    },
+    "1000BONK/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-11-22 14:00:00+00:00",
+        "last": "2023-11-30 23:59:00+00:00",
+        "rows": 12120,
+        "digest": "a8095f2ae18a534a18f34bf3144dac7f80511b5754c539978749b1e029c621b7",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-11-22 14:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 202,
+        "digest": "fdb74f054d69250a72d806c7ba5dd487a1a2b8780a70e8b9f0eba6565acd381c"
+      },
+      "1h-mark": {
+        "first": "2023-11-22 12:00:00+00:00",
+        "last": "2023-11-30 23:00:00+00:00",
+        "rows": 204,
+        "digest": "b2633a649269dc00111c7a474649bc73dec25bc99bc605478ed4a3ca99f50b8f"
+      },
+      "1h-funding_rate": {
+        "first": "2023-11-22 16:00:00+00:00",
+        "last": "2023-11-30 20:00:00+00:00",
+        "rows": 50,
+        "digest": "dabb44f0db6d706ca936b70df58cda48ca7df533639631ec7df1bc1cc84c9adf"
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "main": {
+    "cutoffs": [
+      "2024-06-01 00:00:00+00:00",
+      "2025-03-01 00:00:00+00:00"
+    ],
+    "asset_prefixes": 107,
+    "pools": {
+      "fixed30": {
+        "verified_trades": 392,
+        "max_initial_risk_pct": 1.4850206159214678,
+        "max_stop_rounding_ticks": 0.9987691874235871,
+        "max_entry_gap_atr": 0.09028947238687154
+      },
+      "daily30": {
+        "verified_trades": 400,
+        "max_initial_risk_pct": 1.4849595288653807,
+        "max_stop_rounding_ticks": 1.6286976724700253,
+        "max_entry_gap_atr": 0.26325304473028144
+      },
+      "fixed40": {
+        "verified_trades": 428,
+        "max_initial_risk_pct": 1.4858485450150003,
+        "max_stop_rounding_ticks": 0.9987691874235871,
+        "max_entry_gap_atr": 0.26325304473028144
+      },
+      "daily40": {
+        "verified_trades": 436,
+        "max_initial_risk_pct": 1.4849590402272062,
+        "max_stop_rounding_ticks": 1.6286976724700253,
+        "max_entry_gap_atr": 0.26325304473028144
+      },
+      "fixed50": {
+        "verified_trades": 463,
+        "max_initial_risk_pct": 1.484958040750333,
+        "max_stop_rounding_ticks": 1.6286976724700253,
+        "max_entry_gap_atr": 0.26325304473028144
+      },
+      "daily50": {
+        "verified_trades": 463,
+        "max_initial_risk_pct": 1.484958040750333,
+        "max_stop_rounding_ticks": 1.6286976724700253,
+        "max_entry_gap_atr": 0.26325304473028144
+      },
+      "fixed60": {
+        "verified_trades": 484,
+        "max_initial_risk_pct": 1.4849685954111458,
+        "max_stop_rounding_ticks": 1.6286976724700253,
+        "max_entry_gap_atr": 0.26325304473028144
+      },
+      "daily60": {
+        "verified_trades": 484,
+        "max_initial_risk_pct": 1.4849685954111458,
+        "max_stop_rounding_ticks": 1.6286976724700253,
+        "max_entry_gap_atr": 0.26325304473028144
+      }
+    }
+  },
+  "early": {
+    "cutoffs": [
+      "2022-06-01 00:00:00+00:00",
+      "2023-03-01 00:00:00+00:00"
+    ],
+    "asset_prefixes": 60,
+    "pools": {
+      "fixed50": {
+        "verified_trades": 237,
+        "max_initial_risk_pct": 1.4953805579350605,
+        "max_stop_rounding_ticks": 1.3324650231890445,
+        "max_entry_gap_atr": 0.0596554253321574
+      },
+      "daily30": {
+        "verified_trades": 229,
+        "max_initial_risk_pct": 1.4954489338336094,
+        "max_stop_rounding_ticks": 1.3324650231890445,
+        "max_entry_gap_atr": 0.0596554253321574
+      }
+    }
+  },
+  "prior": {
+    "cutoffs": [
+      "2021-03-01 00:00:00+00:00",
+      "2021-08-01 00:00:00+00:00"
+    ],
+    "asset_prefixes": 51,
+    "pools": {
+      "fixed50": {
+        "verified_trades": 81,
+        "max_initial_risk_pct": 1.4862782808747756,
+        "max_stop_rounding_ticks": 1.6490315522652566,
+        "max_entry_gap_atr": 0.08182405998696675
+      }
+    }
+  }
+}

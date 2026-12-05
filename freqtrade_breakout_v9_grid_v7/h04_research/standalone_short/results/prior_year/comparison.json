@@ -1,0 +1,75 @@
+{
+  "dates": [
+    "2020-12-01",
+    "2021-12-01"
+  ],
+  "markets": 27,
+  "wallets": {
+    "quality": {
+      "metrics": {
+        "trades": 43,
+        "wins": 27,
+        "win_pct": 62.7906976744186,
+        "return_pct": 2.264424054092918,
+        "stressed_pct": 1.1269259194595846,
+        "stress10_pct": -0.010572215173748607,
+        "dd_pct": 9.201390549795574,
+        "start_equity": 3000.0,
+        "end_equity": 3067.9327216227875,
+        "turnover": 68249.888078,
+        "mean_R": 0.02091410708924709,
+        "mean_stress_R": 0.005283082150454635,
+        "without_five_best_R": -9.511669488757903,
+        "funding": 15.36146808518889,
+        "carry_in": 0,
+        "carry_out": 0
+      },
+      "volume": {
+        "minutes": 86,
+        "above10": 5,
+        "above100": 1,
+        "zero_volume": 0,
+        "highest_nonzero_pct": 343.08510638297867,
+        "affected_trades": 1,
+        "affected_trade_net_usdt": 6.1817781
+      },
+      "ledger_sha256": "f28f9ec030dfb9329450bd50a664fac18fcf3347328e92f1a48e3d3cf550a8d4",
+      "directory": "runs/prior_fixed50_quality_published_2bya72od"
+    },
+    "new": {
+      "metrics": {
+        "trades": 81,
+        "wins": 38,
+        "win_pct": 46.913580246913575,
+        "return_pct": 4.456300484968779,
+        "stressed_pct": 1.9351558710187782,
+        "stress10_pct": -0.5859887429312219,
+        "dd_pct": 7.6157353890054065,
+        "start_equity": 3000.0,
+        "end_equity": 3133.6890145490634,
+        "turnover": 151268.676837,
+        "mean_R": 0.10070098845666595,
+        "mean_stress_R": 0.0781545418339718,
+        "without_five_best_R": 0.9597980429514594,
+        "funding": 11.243811018664202,
+        "carry_in": 0,
+        "carry_out": 0
+      },
+      "volume": {
+        "minutes": 162,
+        "above10": 2,
+        "above100": 0,
+        "zero_volume": 0,
+        "highest_nonzero_pct": 44.095477386934675,
+        "affected_trades": 0,
+        "affected_trade_net_usdt": 0.0
+      },
+      "ledger_sha256": "cb9713812c4899ea59811a385a583738fc8ceb79212fa20d6e9708225ade054f",
+      "directory": "runs/prior_fixed50_impulse_break_bracket_gz3441qp"
+    }
+  },
+  "selection_sha256": "3a9a08d86929b11101b926c4e96349983d03cd15553da4d59021cf442fdeda68",
+  "inputs_sha256": "7635de0b29778fb2208184793f596ddec10161d000c8b1cc581aaea485ce6356",
+  "beats_and_stress_positive": true,
+  "has20": true
+}

@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import sys
+from tempfile import TemporaryDirectory
 
 import pandas as pd
 
@@ -24,7 +25,10 @@ def save_json(path, value):
     # Preserve the byte hashes of the original Windows study on every platform.
     path.parent.mkdir(parents=True,exist_ok=True)
     body=json.dumps(value,indent=2,ensure_ascii=False,allow_nan=False)+'\n'
-    path.write_text(body,encoding='utf-8',newline='\r\n')
+    with TemporaryDirectory(dir=path.parent) as temp:
+        pending=Path(temp)/path.name
+        pending.write_text(body,encoding='utf-8',newline='\r\n')
+        pending.replace(path)
 
 
 def utc(date):

@@ -1,0 +1,51 @@
+{
+  "dates": [
+    "2026-12-01",
+    "2026-12-04"
+  ],
+  "source_sha256": "25ac8225d71853cfbf739457f62075fa2c42c43c7b16e4de51300173f32da0b9",
+  "wallets": {
+    "quality": {
+      "ledger_sha256": "8700f20c6addf2ae7cc625ea0644a76be0ccac4e07ad1335f8edd0b6e971a5e5",
+      "metrics": {
+        "trades": 0,
+        "wins": 0,
+        "win_pct": null,
+        "return_pct": 0.0,
+        "stressed_pct": 0.0,
+        "stress10_pct": 0.0,
+        "dd_pct": 0.0,
+        "start_equity": 3000.0,
+        "end_equity": 3000.0,
+        "turnover": 0.0,
+        "mean_R": null,
+        "mean_stress_R": null,
+        "without_five_best_R": null,
+        "funding": 0.0,
+        "carry_in": 0,
+        "carry_out": 0
+      }
+    },
+    "new": {
+      "ledger_sha256": "509d9a61ffe28a688040dea16067ccff1d0d67aa86e218a80ce2e05850167760",
+      "metrics": {
+        "trades": 3,
+        "wins": 2,
+        "win_pct": 66.66666666666666,
+        "return_pct": 1.3063654797711781,
+        "stressed_pct": 1.2418893254378447,
+        "stress10_pct": 1.1774131711045115,
+        "dd_pct": 1.4688763290146123,
+        "start_equity": 3000.0,
+        "end_equity": 3039.1909643931353,
+        "turnover": 3868.5692599999998,
+        "mean_R": 0.5915425948217533,
+        "mean_stress_R": 0.5713302456537456,
+        "without_five_best_R": null,
+        "funding": -1.822640198864486,
+        "carry_in": 0,
+        "carry_out": 0
+      }
+    }
+  }
+}
