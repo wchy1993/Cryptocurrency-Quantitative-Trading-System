@@ -1,0 +1,46 @@
+{
+  "revision": 3,
+  "origin": "d6bb0c7",
+  "decision": "Keep the frozen V2 failed-high branch and its Q/W payoffs. Add a bearish-BTC trend continuation on a fresh support break or a failed rebound. Both compete for one short in the published native order. No coin IDs or December examples as model inputs.",
+  "fit": [
+    "2020-12-01",
+    "2022-12-01"
+  ],
+  "calibration": [
+    "2022-12-01",
+    "2023-03-01"
+  ],
+  "validation": [
+    [
+      "2023-03-01",
+      "2023-07-01"
+    ],
+    [
+      "2023-07-01",
+      "2023-12-01"
+    ]
+  ],
+  "outcome": "Fixed two exit brackets: 1R or 36h, 3R or 96h. Per sample net of 8bps fee plus 5bps execution cost each way, measured funding, stop first for ambiguous minutes and adverse gaps. Purge 120h at boundaries. Ridge regression after training-only 1/99% winsorization and scaling, fixed regularization; equalize simultaneous signals. Frozen V2 is not refit.",
+  "selection": "Calibrate score cutoffs at 70/85/95 percentiles from Dec 2022 to Feb 2023, floored at zero. Select once on two later pre-Dec-2023 validation wallets, descending worst then mean stressed return minus drawdown; require at least five trades per window if possible; disclose if no positive validation. No revision on primary, transfer, or December results.",
+  "account": "3000 USDT, 1 slot, original equity risk <=1.5%, gross exposure <=tradable capital, 1h decisions, actual 1m execution. V3 max leverage 3x, separate from gross exposure. Frozen V2 liquidity caps and half-ATR gap. No live orders.",
+  "main": [
+    "2023-12-01",
+    "2026-12-01"
+  ],
+  "primary_pools": [
+    "fixed50",
+    "daily30",
+    "daily40"
+  ],
+  "external": [
+    "outside_a",
+    "outside_b"
+  ],
+  "external_window": [
+    "2023-12-01",
+    "2026-08-01"
+  ],
+  "december": "Known case Dec 1 Tokyo midnight through Dec 5 21:53 JST, not used in selection; same cutoff as V2.",
+  "execution": "In addition to frozen native results rerun all three independent fixed50 wallets with doubled fee budget as appropriate: total per-side 13 and 18 bps (8 bps exchange fee plus 5 or 10 bps execution friction), concurrent slots and sizing recomputed. Stress also limits entry using a 5% cap on the median of prior 5 completed market minutes, skips thin or empty current fills and audits exits against actual tape. Inspect deterministic time-stratified historical Binance aggregate trades and last available bookDepth samples by side at baselines' and V3's orders to estimate spread/latency/participation. Tick samples are a diagnostic, not full L2 replays.",
+  "promotion": "Predeclare a historical replacement pass only if fixed50 native V3 beats both in full-period return and latest-year return with full-period DD no worse than V2 and latest-year DD no worse than quality; the common cost/capacity replays retain a lead over both and remain profitable. Both daily30 and daily40 full histories must outperform quality, and both external 20-coin wallets must be positive under cost stress and beat quality in net returns. Count unique trades, inspect concentration, yearly returns and 3-month paired uncertainty. Actual out-of-time forward dry run remains separate from retrospective promotion."
+}

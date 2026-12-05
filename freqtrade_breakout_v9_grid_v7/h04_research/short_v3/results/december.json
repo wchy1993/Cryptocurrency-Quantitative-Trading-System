@@ -1,0 +1,229 @@
+{
+  "start": "2026-11-30T15:00:00+00:00",
+  "end": "2026-12-05T12:53:00+00:00",
+  "seal": "d962134ec7baecfc5403749672e8328ddfa463b47d9db95a8731d8b852615d54",
+  "market_sha256": "05e213d58ba8e0d87034c01443d7a9b9fe5574a97eb71f11447b801f602abf24",
+  "v2": {
+    "equity": 3059.47443368,
+    "return_pct": 1.9824811226666572,
+    "trades": [
+      {
+        "pair": "XRP/USDT:USDT",
+        "opened": "2026-12-01T14:00:00+00:00",
+        "closed": "2026-12-03T05:03:00+00:00",
+        "outcome": "roi",
+        "entry": 0.9514,
+        "exit_or_mark": 0.9206,
+        "stop": 0.9719,
+        "target": 0.9205874536240736,
+        "quantity": 2017.6,
+        "margin": 191.954464,
+        "leverage": 10.0,
+        "entry_notional": 1919.54464,
+        "minutes_held": 2343.0,
+        "underlying_drop_pct": 3.2373344544881277,
+        "gross": 62.1420800000001,
+        "entry_fee": 1.5356357120000002,
+        "exit_fee": 1.485922048,
+        "estimated_exit_fee": 0.0,
+        "funding": 0.3539114366557744,
+        "net": 59.47443368,
+        "margin_return_pct": 30.98361582255258,
+        "highest_fill_participation_pct": 0.17372566379072737,
+        "low_after_exit": 0.6647,
+        "further_decline_pct": 27.797088855094508
+      }
+    ],
+    "events": [
+      {
+        "event": "month_to_date",
+        "start": "2026-11-30T15:00:00+00:00",
+        "end": "2026-12-05T12:53:00+00:00",
+        "btc_from": 59071.3,
+        "btc_to": 42028.5,
+        "btc_pct": -28.851235710065637,
+        "eth_pct": -20.02562538133008,
+        "basket_median_pct": -22.13884655490496,
+        "coins_down": 48,
+        "positions": [
+          {
+            "pair": "XRP/USDT:USDT",
+            "minutes": 2343.0
+          }
+        ],
+        "account_pnl": 59.47443367999995,
+        "account_pct": 1.9824811226666572
+      },
+      {
+        "event": "peak_to_trough",
+        "start": "2026-12-01T11:10:00+00:00",
+        "end": "2026-12-05T12:50:00+00:00",
+        "btc_from": 61459.1,
+        "btc_to": 41563.7,
+        "btc_pct": -32.37177244704203,
+        "eth_pct": -24.127736100522046,
+        "basket_median_pct": -26.55281395454835,
+        "coins_down": 50,
+        "positions": [
+          {
+            "pair": "XRP/USDT:USDT",
+            "minutes": 2343.0
+          }
+        ],
+        "account_pnl": 59.47443367999995,
+        "account_pct": 1.9824811226666572
+      },
+      {
+        "event": "worst_60min",
+        "start": "2026-12-04T22:09:00+00:00",
+        "end": "2026-12-04T23:09:00+00:00",
+        "btc_from": 48604.9,
+        "btc_to": 42750.3,
+        "btc_pct": -12.045287615034695,
+        "eth_pct": -10.49778607310924,
+        "basket_median_pct": -13.46302991443496,
+        "coins_down": 50,
+        "positions": [],
+        "account_pnl": 0.0,
+        "account_pct": 0.0
+      },
+      {
+        "event": "worst_360min",
+        "start": "2026-12-04T17:09:00+00:00",
+        "end": "2026-12-04T23:09:00+00:00",
+        "btc_from": 50608.7,
+        "btc_to": 42750.3,
+        "btc_pct": -15.527764989023618,
+        "eth_pct": -12.71445722473955,
+        "basket_median_pct": -15.460179242727289,
+        "coins_down": 50,
+        "positions": [],
+        "account_pnl": 0.0,
+        "account_pct": 0.0
+      },
+      {
+        "event": "worst_1440min",
+        "start": "2026-12-04T12:50:00+00:00",
+        "end": "2026-12-05T12:50:00+00:00",
+        "btc_from": 52142.3,
+        "btc_to": 41563.7,
+        "btc_pct": -20.28794280267653,
+        "eth_pct": -17.710180971197364,
+        "basket_median_pct": -18.89880256890791,
+        "coins_down": 50,
+        "positions": [],
+        "account_pnl": 0.0,
+        "account_pct": 0.0
+      }
+    ]
+  },
+  "v3": {
+    "equity": 3059.4744336766557,
+    "return_pct": 1.9824811225551908,
+    "trades": [
+      {
+        "pair": "XRP/USDT:USDT",
+        "code": "W",
+        "opened": "2026-12-01T14:00:00+00:00",
+        "closed": "2026-12-03T05:03:00+00:00",
+        "outcome": "roi",
+        "entry": 0.9514,
+        "exit_or_mark": 0.9206,
+        "quantity": 2017.6,
+        "entry_fee": 1.5356357120000002,
+        "exit_fee": 1.485922048,
+        "net": 59.47443367665587,
+        "funding": 0.3539114366557744
+      }
+    ],
+    "events": [
+      {
+        "event": "month_to_date",
+        "start": "2026-11-30T15:00:00+00:00",
+        "end": "2026-12-05T12:53:00+00:00",
+        "btc_from": 59071.3,
+        "btc_to": 42028.5,
+        "btc_pct": -28.851235710065637,
+        "eth_pct": -20.02562538133008,
+        "basket_median_pct": -22.13884655490496,
+        "coins_down": 48,
+        "positions": [
+          {
+            "pair": "XRP/USDT:USDT",
+            "minutes": 2343.0
+          }
+        ],
+        "account_pnl": 59.474433676655735,
+        "account_pct": 1.9824811225551908
+      },
+      {
+        "event": "peak_to_trough",
+        "start": "2026-12-01T11:10:00+00:00",
+        "end": "2026-12-05T12:50:00+00:00",
+        "btc_from": 61459.1,
+        "btc_to": 41563.7,
+        "btc_pct": -32.37177244704203,
+        "eth_pct": -24.127736100522046,
+        "basket_median_pct": -26.55281395454835,
+        "coins_down": 50,
+        "positions": [
+          {
+            "pair": "XRP/USDT:USDT",
+            "minutes": 2343.0
+          }
+        ],
+        "account_pnl": 59.474433676655735,
+        "account_pct": 1.9824811225551908
+      },
+      {
+        "event": "worst_60min",
+        "start": "2026-12-04T22:09:00+00:00",
+        "end": "2026-12-04T23:09:00+00:00",
+        "btc_from": 48604.9,
+        "btc_to": 42750.3,
+        "btc_pct": -12.045287615034695,
+        "eth_pct": -10.49778607310924,
+        "basket_median_pct": -13.46302991443496,
+        "coins_down": 50,
+        "positions": [],
+        "account_pnl": 0.0,
+        "account_pct": 0.0
+      },
+      {
+        "event": "worst_360min",
+        "start": "2026-12-04T17:09:00+00:00",
+        "end": "2026-12-04T23:09:00+00:00",
+        "btc_from": 50608.7,
+        "btc_to": 42750.3,
+        "btc_pct": -15.527764989023618,
+        "eth_pct": -12.71445722473955,
+        "basket_median_pct": -15.460179242727289,
+        "coins_down": 50,
+        "positions": [],
+        "account_pnl": 0.0,
+        "account_pct": 0.0
+      },
+      {
+        "event": "worst_1440min",
+        "start": "2026-12-04T12:50:00+00:00",
+        "end": "2026-12-05T12:50:00+00:00",
+        "btc_from": 52142.3,
+        "btc_to": 41563.7,
+        "btc_pct": -20.28794280267653,
+        "eth_pct": -17.710180971197364,
+        "basket_median_pct": -18.89880256890791,
+        "coins_down": 50,
+        "positions": [],
+        "account_pnl": 0.0,
+        "account_pct": 0.0
+      }
+    ],
+    "dd_pct": 1.1454416856117033,
+    "signals": 2,
+    "trend_events": 362,
+    "trend_accepted": 0,
+    "trend_high_score": 0.5547266498912847,
+    "trend_threshold": 0.5678071198316534
+  },
+  "ledger": "c1efb446dbedbd197a029ff90ce36b5c64f881d662f46ec633709f5d44552f08"
+}

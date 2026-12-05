@@ -1,0 +1,97 @@
+{
+  "strategy": "29a420b6421b90ad79d9928117a6d03b8dc3d5fff5065952730a5d49e0f49d9e",
+  "weights": "8e9a385038c66ebb7f8f4db1cf8187e41dcda876d8f90a9b5db08d153426bfff",
+  "training": "1e05468ee05065cd3986fbd0057ab6eb9d427ab3db353adefd557c1bbdebea0a",
+  "protocol": "b2920cf37d2ea32fc04ed75031a371a9541eae39e64843d1ac9e244783488829",
+  "v2": {
+    "model": "6de9bfe6e8f5a67366f4fcb6342162fadb7f9a13fe45a0699712f429e54f738e",
+    "choice": "9b54b0c7a141905d69798c6c4576b8db33c9891b77fb98d3ff6e7bd8add45e31",
+    "v1_source": "bef1cbe39bad9b127b4bad39e824dab0ff386ded80138ac2ff4be0de2d7ff6bf",
+    "source": "d92fa3732a7ed7bd2bc7abfb1fa6fac56996bccc25216d8d6308b71c8aaa3b11"
+  },
+  "samples": "40f146313ad69997f3470fe201bb0a549f43896c87badbb77f7e5149f079f5b2",
+  "train_events": 14640,
+  "train_markets": 31,
+  "train_timestamps": 2600,
+  "train_last": "2022-11-23 17:00:00+00:00",
+  "calibration_events": 1117,
+  "latest_label_before": "2023-11-26 15:00:00+00:00",
+  "threshold_trials": [
+    {
+      "q": 0.7,
+      "threshold": 0.3218087513945673,
+      "windows": [
+        {
+          "net": -5.479266261069993,
+          "dd": 11.464979994450575,
+          "trades": 36
+        },
+        {
+          "net": -4.266178853178038,
+          "dd": 11.540508833743834,
+          "trades": 37
+        }
+      ],
+      "min_n": 36,
+      "worst": -16.944246255520568,
+      "mean": -16.375466971221222
+    },
+    {
+      "q": 0.85,
+      "threshold": 0.42296401991789523,
+      "windows": [
+        {
+          "net": 1.3103592736781522,
+          "dd": 8.006396234301072,
+          "trades": 33
+        },
+        {
+          "net": -12.9518244902724,
+          "dd": 13.441672461819588,
+          "trades": 39
+        }
+      ],
+      "min_n": 33,
+      "worst": -26.393496952091986,
+      "mean": -16.544766956357453
+    },
+    {
+      "q": 0.95,
+      "threshold": 0.5678071198316534,
+      "windows": [
+        {
+          "net": 8.558684722694053,
+          "dd": 3.619342936254244,
+          "trades": 15
+        },
+        {
+          "net": -7.248426764694527,
+          "dd": 9.675213924237946,
+          "trades": 28
+        }
+      ],
+      "min_n": 15,
+      "worst": -16.923640688932473,
+      "mean": -5.992149451246331
+    }
+  ],
+  "chosen": {
+    "q": 0.95,
+    "threshold": 0.5678071198316534,
+    "windows": [
+      {
+        "net": 8.558684722694053,
+        "dd": 3.619342936254244,
+        "trades": 15
+      },
+      {
+        "net": -7.248426764694527,
+        "dd": 9.675213924237946,
+        "trades": 28
+      }
+    ],
+    "min_n": 15,
+    "worst": -16.923640688932473,
+    "mean": -5.992149451246331
+  }
+}

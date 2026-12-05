@@ -1,0 +1,21 @@
+{
+  "orders_sent": 0,
+  "provider": "historical candles exposed through the dry-run callbacks",
+  "informative_pairs": 51,
+  "counts": {
+    "prefix": 72,
+    "traded": 36,
+    "controls": 36,
+    "finite_lookback": 72,
+    "finite_signal_differences": 0,
+    "volume_matches": 36
+  },
+  "brackets_tested": [
+    "Q",
+    "W",
+    "F",
+    "T"
+  ],
+  "startup": 720,
+  "expiry_sec": 30
+}

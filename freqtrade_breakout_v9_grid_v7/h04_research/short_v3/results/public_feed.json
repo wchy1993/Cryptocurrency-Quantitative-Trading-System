@@ -1,0 +1,414 @@
+{
+  "start": "2026-12-05T13:23:23.869943+00:00",
+  "end": "2026-12-05T13:23:46.058363+00:00",
+  "mode": "public market data only",
+  "valid": 50,
+  "complete": 50,
+  "missing": [],
+  "subscriptions": 100,
+  "cold_refresh_sec": 20.900365299996338,
+  "analysis_sec": 1.2752012999990257,
+  "records": [
+    {
+      "pair": "BTC/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "ETH/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "SOL/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "ZEC/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "HYPE/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "XRP/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "DOGE/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "BNB/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "SIREN/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "1000PEPE/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "TAO/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "NEAR/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "WLD/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "SUI/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "ADA/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "SEI/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "AVAX/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "ENA/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "LINK/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "FIL/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "XLM/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "BCH/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "ONDO/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "TRUMP/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "AAVE/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "DOT/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "PENGU/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "LTC/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "TRX/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "FET/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "UNI/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "INJ/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "DASH/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "B/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "ARB/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "1000SHIB/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "APE/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "XMR/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "APT/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "WIF/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "ICP/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "ETC/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "VIRTUAL/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "HBAR/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "RENDER/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "CRV/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "JTO/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "OP/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "CHZ/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    },
+    {
+      "pair": "1000BONK/USDT:USDT",
+      "hour_rows": 997,
+      "minute_rows": 997,
+      "last_hour": "2026-12-05T12:00:00+00:00",
+      "last_minute": "2026-12-05T13:22:00+00:00",
+      "offers_available": true
+    }
+  ],
+  "orders_sent": 0
+}

@@ -1,0 +1,29 @@
+{
+  "quality": {
+    "dd_pct": 7.640947234630424,
+    "peak": "2025-07-06T12:32:00+00:00",
+    "trough": "2025-08-31T03:07:00+00:00",
+    "peak_equity": 4514.068476498948,
+    "trough_equity": 4169.150886074578,
+    "max_funding_timing_settlement_adjustment": 0.4649939972691697,
+    "minutes": 1578240
+  },
+  "v2": {
+    "dd_pct": 9.633805400531925,
+    "peak": "2026-04-14T19:26:00+00:00",
+    "trough": "2026-05-26T14:28:00+00:00",
+    "peak_equity": 5236.5480020800005,
+    "trough_equity": 4732.069157854171,
+    "max_funding_timing_settlement_adjustment": 0.14292260735999995,
+    "minutes": 1578240
+  },
+  "v3": {
+    "dd_pct": 19.827449941946472,
+    "peak": "2024-11-17T02:16:00+00:00",
+    "trough": "2025-09-22T01:34:00+00:00",
+    "peak_equity": 3975.3241993327906,
+    "trough_equity": 3187.1187836799973,
+    "max_funding_timing_settlement_adjustment": 0.2506046399999997,
+    "minutes": 1578240
+  }
+}
