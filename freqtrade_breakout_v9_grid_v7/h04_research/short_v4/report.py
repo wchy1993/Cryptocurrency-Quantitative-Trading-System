@@ -10,7 +10,7 @@ from summarize_v3 import uncertainty
 from wallet_v3 import archived
 from audit import hourly_equity,period_metrics
 
-NAMES={'quality':'原质量轮动','v2':'V2','v3':'V3','v4':'本轮候选'}
+NAMES={'quality':'原质量轮动','v2':'V2','v3':'V3','v4':'半仓补单版'}
 LABELS={'fixed50':'发布固定 50','daily30':'每日成交额前 30','daily40':'每日成交额前 40','daily50':'每日成交额前 50','daily60':'每日成交额前 60','outside_a':'旧外部 A（20）','outside_b':'旧外部 B（20）','fresh_c':'新外部 C（20）','fresh_d':'新外部 D（19）'}
 
 
@@ -161,6 +161,14 @@ def run():
     main=panel['fixed50']
     if any(x['engine'][k]!=stress['quality']['engine'][k] for x in stress.values() for k in ('shared','account')):
         raise ValueError('A full portfolio used different liquidity matching or accounting code')
+    accounts=[]
+    for wallet in stress.values():
+        cfg=read_json(PROJECT/wallet['directory']/'config.json')
+        accounts.append({k:v for k,v in cfg.items() if k not in ('research_output','research_rotation_audit_path','strategy','strategy_path')})
+        if (wallet['full']['initial_equity']!=3000. or wallet['extra_bps']!=5 or
+                wallet['capacity']['zero_volume'] or wallet['capacity']['highest_nonzero_pct']>5.000001):
+            raise ValueError('A whole-wallet stress missed its matching or capital requirement')
+    if any(a!=accounts[0] for a in accounts[1:]):raise ValueError('The shared wallet configuration differs across policies')
     audit=dict(causal=read_json(RESULTS/'causal_check.json'),minute=read_json(RESULTS/'minute_risk.json'),
                orders=read_json(RESULTS/'order_check.json'),ticks=read_json(RESULTS/'tick_check.json')['stats']['v4'])
     prior_ticks=read_json(RESEARCH/'short_v3/results/tick_check.json')['stats']
@@ -180,8 +188,8 @@ def run():
     save_json(RESULTS/'comparison.json',result)
     chart(panel);trades_html(full)
     desc='原质量信号优先。在全币池没有原质量信号的小时，只允许过去七天内的滚动日成交额代理值中位数达到 2,000 万 USDT 的冻结 V2 模型使用空仓。两类信号共用一个空头仓位，分别沿用自己的止损和止盈。' if n in (POLICY,HALF) else '保留原质量轮动的风险和仓位管理，使用开发期选出的入场检查间隔及 5 分钟浮盈保护规则。'
-    if n==HALF:desc+=' 模型补充单的目标名义金额是原 V2 的一半，质量轮动单使用原风险预算。'
-    lines=['# 做空策略替代检验','','研究期为 2023-12-01 至 2026-12-01（UTC，不含终点）。单策略独立账户从 3,000 USDT 开始，逐笔按真实合约分钟线执行，含双边手续费及历史资金费。', '',desc,'',
+    if n==HALF:desc+='模型补充单的目标名义金额是原 V2 的一半，质量轮动单使用原风险预算。'
+    lines=['# 做空策略替代检验','','研究期为 2023-12-01 至 2026-12-01（UTC，不含终点）。单策略独立账户从 3,000 USDT 开始，使用真实合约 1 分钟 K 线模拟撮合，计入双边手续费及历史资金费。', '',desc,'',
            '通过历史验收。仍需要真实前向观测才能判断实盘成交。' if all(gates.values()) else '候选未通过全部替代条件。原实盘配置保留。','','## 主币池的三年结果','',
            '| 策略 | 期末权益 (U) | 净收益 | 胜率 | 小时回撤 | 最近一年收益 | 最近一年回撤 | 笔数 |','|---|---:|---:|---:|---:|---:|---:|---:|']
     for v,label in NAMES.items():
@@ -197,13 +205,13 @@ def run():
         if 'short_contribution' in proof:
             branch=proof['short_contribution']
             lines+=['',f"{LABELS[pool]} 在成本及容量受限后，质量轮动来源 {branch['quality']['trades']} 笔合计 {branch['quality']['pnl']:+.2f} U，模型来源 {branch['model']['trades']} 笔合计 {branch['model']['pnl']:+.2f} U。"]
-    lines+=['','基础单边费用为 0.08%。压力账户把单边总成本设为 0.13% 或 0.18%，开仓前以已经发生的分钟量限制下单数量，同一合约在实际成交分钟内累计不得超过该分钟成交量的 5%。未成交的入场会放弃，出场可能顺延。','',
+    lines+=['','基础单边费用为 0.08%。压力账户把单边总成本设为 0.13% 或 0.18%，开仓前以已经发生的分钟量限制下单数量，同一合约在实际成交分钟内累计不得超过该分钟成交量的 5%。未成交的入场会放弃，出场可能顺延。回放使用固定的合约规则快照。历史上的每一次最小下单量、价格精度和账户费率变更没有逐日还原。','',
             '## 完整四策略钱包','','| 做空组件 | 原口径组合收益 | 原口径组合回撤 | 超过整分钟市场量的成交分钟 | 0.13% 限量后组合收益 | 0.13% 限量后回撤 |','|---|---:|---:|---:|---:|---:|']
     for v in ('quality','v2','v4'):
         z=shared[v];st=stress.get(v,{}).get('full',{})
         s=[f"{st[k]:.2f}%" if k in st else '—' for k in ('return_pct','hourly_drawdown_pct')]
         lines.append(f"| {NAMES[v]} | {z['full']['return_pct']:+,.2f}% | {z['full']['hourly_drawdown_pct']:.2f}% | {z['capacity']['above100']} | {s[0]} | {s[1]} |")
-    lines+=['','在单边 0.13% 的完整组合中，同一账户共用保证金和成交量。更换空头组件会改变其他策略后来可以使用的权益和持仓机会。下表列出各自实际成交的净盈亏。','',
+    lines+=['','在单边 0.13% 的完整组合中，四个策略共用保证金和成交量。更换空头组件会改变其他策略后来可以使用的权益和持仓机会。下表按回测成交归因，H04 的突破和结构信号分两行列出。','',
             '| 组件 | 原组合笔数 | 原组合净盈亏（U） | V2 组合笔数 | V2 组合净盈亏（U） | 半仓补单组合笔数 | 半仓补单组合净盈亏（U） |','|---|---:|---:|---:|---:|---:|---:|']
     sleeve_names={'H04 breakout':'H04 突破','H04 structural':'H04 结构','Pullback V2':'回踩 V2','Recovery':'恢复策略','Short rotation':'做空组件'}
     for key,label in sleeve_names.items():
@@ -212,9 +220,15 @@ def run():
     for v,rec in stress.items():
         if not np.isclose(sum(r['pnl'] for r in rec['sleeves'].values()),rec['full']['end_equity']-3000.,atol=.02):
             raise ValueError('Shared trade attribution differs from the wallet')
+    lines+=['','| 限量后的完整组合 | 未成交而放弃的入场 | 因容量顺延的出场 | 最长顺延（分钟） |','|---|---:|---:|---:|']
+    for v,rec in stress.items():
+        events=rec['extra_events']
+        lines.append(f"| {NAMES[v]} | {events.get('unfilled_entries_expired',0)} | {events.get('deferred_exit_orders',0)} | {rec['max_delay']} |")
     lines+=['','## 持续性','','| 策略 | 盈利月 / 36 | 最差月 | 最差滚动 12 个月 | 最长连亏 | 前三大盈利币占总净利润 |','|---|---:|---:|---:|---:|---:|']
     for v,z in stability.items():
         lines.append(f"| {NAMES[v]} | {z['positive_months']} | {z['worst_month_pct']:.2f}% | {z['worst_rolling_year_pct']:.2f}% | {z['largest_loss_streak']} | {z['top_three_pct_of_net']:.1f}% |")
+    counts={v:main[v]['5']['positive_months'] for v in ('quality','v2','v4')}
+    lines+=['',f"固定 50 加至单边 0.13% 并限量后，原质量轮动有 {counts['quality']}/36 个盈利月，V2 有 {counts['v2']}/36 个，半仓补单版有 {counts['v4']}/36 个。"]
     lines+=['','## 不确定性与成交验证','',
             f"固定 50 对质量轮动的年化相对增幅为 {paired['fixed50']['quality']['relative_annual_pct']:+.2f}%。按配对的三个月滚动区块重抽 20,000 次，描述性 95% 区间为 {paired['fixed50']['quality']['low']:+.2f}% 至 {paired['fixed50']['quality']['high']:+.2f}%。同一市场日期和轮动持仓相互关联，且已经做过多轮研究。该区间没有校正所有择优偏差。",
             '',f"按真实分钟收盘及资金费结算重建的固定 50 最大回撤为 {audit['minute']['dd_pct']:.2f}%。抽查 {audit['ticks']['legs']} 次开仓或平仓，触发后延迟 5 秒，在后续 30 秒内最多参与同向成交量的 5%，可足额成交 {audit['ticks']['latency']['5']['complete']} 次。实际队列、网络延迟、部分成交和市场冲击仍可能改变结果。",
