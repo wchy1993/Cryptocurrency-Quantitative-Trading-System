@@ -9,6 +9,8 @@ from validation import selected
 from summarize_v3 import uncertainty
 from wallet_v3 import archived
 from audit import hourly_equity,period_metrics
+from inputs import PoolMinutes
+from portfolio_minute import portfolio_minute_risk
 
 NAMES={'quality':'原质量轮动','v2':'V2','v3':'V3','v4':'半仓补单版'}
 LABELS={'fixed50':'发布固定 50','daily30':'每日成交额前 30','daily40':'每日成交额前 40','daily50':'每日成交额前 50','daily60':'每日成交额前 60','outside_a':'旧外部 A（20）','outside_b':'旧外部 B（20）','fresh_c':'新外部 C（20）','fresh_d':'新外部 D（19）'}
@@ -144,6 +146,72 @@ def standalone_panel():
     return panel
 
 
+def portfolio_metrics_table(books):
+    columns = []
+    for version in ('quality', 'v2', 'v4'):
+        full = books[version]['full']
+        final_year = books[version]['years'][-1]
+        columns.append([
+            f"{full['end_equity']:,.2f}",
+            f"{full['return_pct']:+,.2f}%",
+            f"{full['hourly_drawdown_pct']:.2f}%",
+            f"{full['win_rate_pct']:.2f}%",
+            f"{full['trades']:,}",
+            f"{final_year['return_pct']:+,.2f}%",
+        ])
+    labels = ('期末权益（USDT）', '三年累计净收益率', '最大回撤（小时净值）', '交易胜率', '平仓笔数', '最后一年净收益率')
+    rows = ['| 指标 | 原四策略（质量轮动） | 四策略（做空 V2） | 四策略（半仓补单版） |',
+            '|---|---:|---:|---:|']
+    for row in zip(labels, *columns, strict=True):
+        rows.append('| ' + ' | '.join(row) + ' |')
+    return rows
+
+
+def portfolio_chart(shared, stress):
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.dates as mdates
+    import matplotlib.pyplot as plt
+    from matplotlib import font_manager
+
+    chinese = any(f.name == 'Microsoft YaHei' for f in font_manager.fontManager.ttflist)
+    if chinese:
+        plt.rcParams.update({'font.family': 'Microsoft YaHei', 'axes.unicode_minus': False})
+    styles = [('quality', '原质量轮动' if chinese else 'Quality rotation', '#166078', '-'),
+              ('v2', '做空 V2' if chinese else 'Short V2', '#aa7411', '--'),
+              ('v4', '半仓补单' if chinese else 'Half-size model entries', '#902e50', '-')]
+    titles = (('单边 0.08% · 原表成交口径', '单边 0.13% · 每分钟最多参与成交量的 5%') if chinese else
+              ('0.08% per side · original execution', '0.13% per side · 5% per-minute participation cap'))
+    start, end = map(utc, PLAN['primary'])
+    cut = utc(PLAN['cut'])
+    fig, axes = plt.subplots(2, 1, figsize=(9.4, 6.6), sharex=True, layout='constrained')
+    for ax, title, books in zip(axes, titles, (shared, stress), strict=True):
+        for version, name, color, style in styles:
+            book = books[version]
+            hourly = pd.read_parquet(PROJECT / book['directory'] / 'hourly_equity.parquet')['equity']
+            if not np.isclose(hourly.at[end], book['full']['end_equity'], rtol=1e-10):
+                raise ValueError('Portfolio chart and summary disagree on final equity')
+            daily = hourly.asfreq('D')
+            ax.plot(daily.index, daily.values, color=color, ls=style, lw=1.6, label=name)
+        ax.axvline(cut, color='#5e6268', ls=':', lw=1)
+        ax.text(cut, .06, ' 最近一年' if chinese else ' Last year', transform=ax.get_xaxis_transform(),
+                va='bottom', fontsize=9, color='#555555')
+        ax.set(yscale='log', xlim=(start, end))
+        lower, upper = ax.get_ylim()
+        levels = [x for x in (1000, 3000, 10000, 30000, 100000, 300000, 1000000, 3000000) if lower <= x <= upper]
+        ax.set_yticks(levels, [f'{x:,}' for x in levels])
+        ax.set_ylabel('权益（USDT，对数轴）' if chinese else 'Equity (USDT, log)')
+        ax.set_title(title, loc='left', fontsize=12)
+        ax.spines[['top', 'right']].set_visible(False)
+        ax.grid(axis='y', alpha=.2)
+    axes[0].legend(loc='upper left', frameon=False, ncol=3, fontsize=9)
+    axes[-1].set_xticks(pd.date_range(start, end, freq='6MS'))
+    axes[-1].xaxis.set_major_formatter(mdates.DateFormatter('%Y-%m'))
+    axes[-1].set_xlabel('UTC')
+    fig.savefig(RESULTS / 'four_portfolios.png', dpi=160)
+    plt.close(fig)
+
+
 def run():
     n=read_json(FINAL)['name']
     panel=standalone_panel()
@@ -151,9 +219,10 @@ def run():
     shared={}
     for v,k,c in [('quality','original','original'),('v2','replacement','v2')]:
         q=orig[k]
-        shared[v]=dict(full=q['full'],capacity=dict(highest_nonzero_pct=orig['capacity'][c]['max_pct'],above100=orig['capacity'][c]['above_100pct']))
+        shared[v]=dict(full=q['full'],years=q['annual'],directory=Path(q['ledger']).parent.as_posix(),
+                       capacity=dict(highest_nonzero_pct=orig['capacity'][c]['max_pct'],above100=orig['capacity'][c]['above_100pct']))
     candidate=selected('four',0)
-    shared['v4']=dict(full=candidate['full'],capacity=candidate['capacity'])
+    shared['v4']=dict(full=candidate['full'],years=candidate['years'],directory=candidate['directory'],capacity=candidate['capacity'])
     stress={v:read_json(RESULTS/'shared'/(k+'_5bp.json')) for v,k in [('quality','quality'),('v2','v2'),('v4',n)]}
     gates=gate_table(panel,shared)
     paired={p:{v:uncertainty(panel[p]['v4']['0'],panel[p][v]['0']) for v in ('quality','v2')} for p in LABELS}
@@ -180,13 +249,18 @@ def run():
     forward_date=utc(read_json(HERE/'forward_plan.json')['first_snapshot_exclusive']).strftime('%Y%m%dT%H%MZ')
     paper_file=RESULTS/'forward_accounts'/(forward_date+'.json')
     paper=read_json(paper_file) if paper_file.exists() else {}
+    tape = PoolMinutes()
+    minute_risk = {name: {v: portfolio_minute_risk(book, tape) for v, book in books.items()}
+                   for name, books in [('original', shared), ('limited', stress)]}
     result=dict(nominee=n,panels=panel,gates=gates,shared=shared,shared_stress=stress,paired=paired,audit=audit,consistency=stability,
-                all_historical_pass=all(gates.values()),prospective_live_fills=0,public_forward=forward,forward_wallet=paper,shock=shock,edge_followup=edge)
+                portfolio_minute_risk=minute_risk,all_historical_pass=all(gates.values()),prospective_live_fills=0,
+                public_forward=forward,forward_wallet=paper,shock=shock,edge_followup=edge)
     result['shared_stress_comparison']=dict(
         return_difference_pp=stress['v4']['full']['return_pct']-stress['quality']['full']['return_pct'],
         drawdown_difference_pp=stress['v4']['full']['hourly_drawdown_pct']-stress['quality']['full']['hourly_drawdown_pct'])
     save_json(RESULTS/'comparison.json',result)
     chart(panel);trades_html(full)
+    portfolio_chart(shared, stress)
     desc='原质量信号优先。在全币池没有原质量信号的小时，只允许过去七天内的滚动日成交额代理值中位数达到 2,000 万 USDT 的冻结 V2 模型使用空仓。两类信号共用一个空头仓位，分别沿用自己的止损和止盈。' if n in (POLICY,HALF) else '保留原质量轮动的风险和仓位管理，使用开发期选出的入场检查间隔及 5 分钟浮盈保护规则。'
     if n==HALF:desc+='模型补充单的目标名义金额是原 V2 的一半，质量轮动单使用原风险预算。'
     lines=['# 做空策略替代检验','','研究期为 2023-12-01 至 2026-12-01（UTC，不含终点）。单策略独立账户从 3,000 USDT 开始，使用真实合约 1 分钟 K 线模拟撮合，计入双边手续费及历史资金费。', '',desc,'',
@@ -206,17 +280,38 @@ def run():
             branch=proof['short_contribution']
             lines+=['',f"{LABELS[pool]} 在成本及容量受限后，质量轮动来源 {branch['quality']['trades']} 笔合计 {branch['quality']['pnl']:+.2f} U，模型来源 {branch['model']['trades']} 笔合计 {branch['model']['pnl']:+.2f} U。"]
     lines+=['','基础单边费用为 0.08%。压力账户把单边总成本设为 0.13% 或 0.18%，开仓前以已经发生的分钟量限制下单数量，同一合约在实际成交分钟内累计不得超过该分钟成交量的 5%。未成交的入场会放弃，出场可能顺延。回放使用固定的合约规则快照。历史上的每一次最小下单量、价格精度和账户费率变更没有逐日还原。','',
-            '## 完整四策略钱包','','| 做空组件 | 原口径组合收益 | 原口径组合回撤 | 超过整分钟市场量的成交分钟 | 0.13% 限量后组合收益 | 0.13% 限量后回撤 |','|---|---:|---:|---:|---:|---:|']
-    for v in ('quality','v2','v4'):
-        z=shared[v];st=stress.get(v,{}).get('full',{})
-        s=[f"{st[k]:.2f}%" if k in st else '—' for k in ('return_pct','hourly_drawdown_pct')]
-        lines.append(f"| {NAMES[v]} | {z['full']['return_pct']:+,.2f}% | {z['full']['hourly_drawdown_pct']:.2f}% | {z['capacity']['above100']} | {s[0]} | {s[1]} |")
+            '## 完整四策略钱包','',
+            '三个组合均使用发布名单中的 50 个合约。每个组合内的四个策略共用 3,000 USDT 初始资金，最多同时持有四笔仓位。每小时判断入场，用 1 分钟行情回放成交，计入历史资金费。最大回撤按持仓逐小时估值。最后一年从 2025-12-01 00:00 UTC 当时的组合净值起算。','',
+            '### 原表口径 · 单边手续费 0.08%','']
+    lines.extend(portfolio_metrics_table(shared))
+    counts=[str(shared[v]['capacity']['above100']) for v in ('quality','v2','v4')]
+    lines+=['',f'按合约逐分钟核对，质量轮动、V2 和半仓补单组合各有 {"、".join(counts)} 个合约分钟的模拟成交量超过当分钟整个市场的成交量。这些成交无法按原假设执行。','',
+            '### 单边成本 0.13% · 每个合约每分钟最多参与 5% 成交量','']
+    lines.extend(portfolio_metrics_table(stress))
+    lines += ['', '逐分钟按合约收盘价重估所有持仓，计入每次成交的手续费。持仓期间按历史资金费率和标记价格估算每次结算额，平仓时按原生成交账本对齐尾差。','',
+              '| 分钟收盘最大回撤 | 原四策略（质量轮动） | 四策略（做空 V2） | 四策略（半仓补单版） |',
+              '|---|---:|---:|---:|']
+    for name, label in [('original', '原表口径'), ('limited', '单边 0.13% 并限量')]:
+        cells = [f"{minute_risk[name][v]['drawdown_pct']:.2f}%" for v in ('quality', 'v2', 'v4')]
+        lines.append('| ' + ' | '.join([label, *cells]) + ' |')
+    monthly = pd.DataFrame({v: {m['start']: m['return_pct'] for m in book['months']} for v, book in stress.items()})
+    if len(monthly) != 36 or monthly.isna().any().any():
+        raise ValueError('Portfolio monthly returns do not cover the same three years')
+    positive = monthly.gt(0).sum()
+    lines += ['', f"36 个月中，质量轮动组合有 {positive['quality']} 个盈利月，V2 有 {positive['v2']} 个，半仓补单版有 {positive['v4']} 个。逐月比较收益，半仓补单版有 {(monthly.v4 > monthly.quality).sum()} 个月超过质量轮动，有 {(monthly.v4 > monthly.v2).sum()} 个月超过 V2。",
+              '', '![三个四策略组合的三年净值，以每日 UTC 零点权益和对数纵轴绘制](four_portfolios.png)']
     lines+=['','在单边 0.13% 的完整组合中，四个策略共用保证金和成交量。更换空头组件会改变其他策略后来可以使用的权益和持仓机会。下表按回测成交归因，H04 的突破和结构信号分两行列出。','',
             '| 组件 | 原组合笔数 | 原组合净盈亏（U） | V2 组合笔数 | V2 组合净盈亏（U） | 半仓补单组合笔数 | 半仓补单组合净盈亏（U） |','|---|---:|---:|---:|---:|---:|---:|']
     sleeve_names={'H04 breakout':'H04 突破','H04 structural':'H04 结构','Pullback V2':'回踩 V2','Recovery':'恢复策略','Short rotation':'做空组件'}
     for key,label in sleeve_names.items():
         q=stress['quality']['sleeves'][key];v=stress['v2']['sleeves'][key];c=stress['v4']['sleeves'][key]
         lines.append(f"| {label} | {q['trades']} | {q['pnl']:+,.2f} | {v['trades']} | {v['pnl']:+,.2f} | {c['trades']} | {c['pnl']:+,.2f} |")
+    limited = stress['v4']
+    ledger = pd.read_parquet(PROJECT / limited['directory'] / 'trades.parquet', columns=['pair', 'is_short', 'profit_abs'])
+    largest = ledger.nlargest(2, 'profit_abs')
+    leaders = [f"{t.pair.split('/')[0]}{'空单' if t.is_short else '多单'}（{t.profit_abs:+,.2f} U）" for t in largest.itertuples()]
+    share = 100 * largest.profit_abs.sum() / ledger.profit_abs.sum()
+    lines += ['', f"限量后，半仓补单组合中盈利最大的两笔是{'和'.join(leaders)}，合计占该组合三年净利润的 {share:.2f}%。"]
     for v,rec in stress.items():
         if not np.isclose(sum(r['pnl'] for r in rec['sleeves'].values()),rec['full']['end_equity']-3000.,atol=.02):
             raise ValueError('Shared trade attribution differs from the wallet')
@@ -274,6 +369,7 @@ def run():
     lines+=['','## 在桌面研究副本中复核','',
             '从仓库的 freqtrade_breakout_v9_grid_v7 目录执行。脚本校验策略、权重及逐笔成交文件的摘要，复用已完成的本地行情和回测。','',
             '```powershell','py -3.12 -X utf8 h04_research/short_v4/run_validation.py --jobs 2',
+            'py -3.12 -X utf8 h04_research/short_v4/risk_wallet.py evaluation four half_model 0',
             'py -3.12 -X utf8 h04_research/short_v4/shared_final.py',
             'py -3.12 -X utf8 h04_research/short_v4/shared_stress.py v2',
             'py -3.12 -X utf8 h04_research/short_v4/edge_comparison.py all --jobs 2',

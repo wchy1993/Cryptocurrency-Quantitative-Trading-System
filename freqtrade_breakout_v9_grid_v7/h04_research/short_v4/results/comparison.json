@@ -33968,6 +33968,54 @@
         "extra_5bp_return_pct": 74807.98956412074,
         "extra_10bp_return_pct": 70045.20138242026
       },
+      "years": [
+        {
+          "start": "2023-12-01 00:00:00+00:00",
+          "end_exclusive": "2024-12-01 00:00:00+00:00",
+          "initial_equity": 3000.0,
+          "end_equity": 20303.57924185232,
+          "return_pct": 576.7859747284106,
+          "trades": 646,
+          "wins": 383,
+          "win_rate_pct": 59.28792569659442,
+          "profit_factor": 2.220902986320288,
+          "hourly_drawdown_pct": 30.393571470626334,
+          "turnover": 1894600.0514765002,
+          "extra_5bp_return_pct": 545.2093072038024,
+          "extra_10bp_return_pct": 513.632639679194
+        },
+        {
+          "start": "2024-12-01 00:00:00+00:00",
+          "end_exclusive": "2025-12-01 00:00:00+00:00",
+          "initial_equity": 20303.57924185232,
+          "end_equity": 180037.2074179882,
+          "return_pct": 786.7264499200841,
+          "trades": 619,
+          "wins": 374,
+          "win_rate_pct": 60.42003231017771,
+          "profit_factor": 1.8666721689024073,
+          "hourly_drawdown_pct": 22.01673785503231,
+          "turnover": 29028645.3826159,
+          "extra_5bp_return_pct": 715.2399276748379,
+          "extra_10bp_return_pct": 643.7534054295917
+        },
+        {
+          "start": "2025-12-01 00:00:00+00:00",
+          "end_exclusive": "2026-12-01 00:00:00+00:00",
+          "initial_equity": 180037.2074179882,
+          "end_equity": 2390123.3323746365,
+          "return_pct": 1227.5718761986475,
+          "trades": 715,
+          "wins": 442,
+          "win_rate_pct": 61.81818181818181,
+          "profit_factor": 2.6589198463020707,
+          "hourly_drawdown_pct": 19.444744239604706,
+          "turnover": 254844045.46793652,
+          "extra_5bp_return_pct": 1156.7964933978383,
+          "extra_10bp_return_pct": 1086.021110597029
+        }
+      ],
+      "directory": "research/h04_deep/ranking/runs/original_four_v2_comparison",
       "capacity": {
         "highest_nonzero_pct": 24836.72780689217,
         "above100": 723
@@ -33989,6 +34037,54 @@
         "extra_5bp_return_pct": 76085.96839809418,
         "extra_10bp_return_pct": 71487.74470012706
       },
+      "years": [
+        {
+          "start": "2023-12-01 00:00:00+00:00",
+          "end_exclusive": "2024-12-01 00:00:00+00:00",
+          "initial_equity": 3000.0,
+          "end_equity": 36531.619963061574,
+          "return_pct": 1117.7206654353859,
+          "trades": 711,
+          "wins": 409,
+          "win_rate_pct": 57.52461322081576,
+          "profit_factor": 2.246813358728788,
+          "hourly_drawdown_pct": 28.348917092500226,
+          "turnover": 3538746.8810461,
+          "extra_5bp_return_pct": 1058.741550751284,
+          "extra_10bp_return_pct": 999.7624360671824
+        },
+        {
+          "start": "2024-12-01 00:00:00+00:00",
+          "end_exclusive": "2025-12-01 00:00:00+00:00",
+          "initial_equity": 36531.619963061574,
+          "end_equity": 282119.43498859974,
+          "return_pct": 672.2609489364578,
+          "trades": 662,
+          "wins": 384,
+          "win_rate_pct": 58.006042296072515,
+          "profit_factor": 1.8859547702239798,
+          "hourly_drawdown_pct": 20.563524225306086,
+          "turnover": 43563635.5904162,
+          "extra_5bp_return_pct": 612.6363885768775,
+          "extra_10bp_return_pct": 553.0118282172972
+        },
+        {
+          "start": "2025-12-01 00:00:00+00:00",
+          "end_exclusive": "2026-12-01 00:00:00+00:00",
+          "initial_equity": 282119.43498859974,
+          "end_equity": 2423525.7628818387,
+          "return_pct": 759.0424700729221,
+          "trades": 744,
+          "wins": 452,
+          "win_rate_pct": 60.752688172043015,
+          "profit_factor": 2.7939507245900246,
+          "hourly_drawdown_pct": 26.819118886931147,
+          "turnover": 228791039.4065645,
+          "extra_5bp_return_pct": 718.4938564306522,
+          "extra_10bp_return_pct": 677.9452427883822
+        }
+      ],
+      "directory": "research/h04_deep/short_v2_portfolio/four_with_v2_eswn7skr",
       "capacity": {
         "highest_nonzero_pct": 25011.910433539782,
         "above100": 648
@@ -34007,6 +34103,45 @@
         "profit_factor": 2.468105665671807,
         "hourly_drawdown_pct": 30.48906652116826
       },
+      "years": [
+        {
+          "start": "2023-12-01 00:00:00+00:00",
+          "end_exclusive": "2024-12-01 00:00:00+00:00",
+          "initial_equity": 3000.0,
+          "end_equity": 35496.44408349201,
+          "return_pct": 1083.214802783067,
+          "trades": 771,
+          "wins": 448,
+          "win_rate_pct": 58.10635538261998,
+          "profit_factor": 2.2557147797693133,
+          "hourly_drawdown_pct": 29.050299299061212
+        },
+        {
+          "start": "2024-12-01 00:00:00+00:00",
+          "end_exclusive": "2025-12-01 00:00:00+00:00",
+          "initial_equity": 35496.44408349201,
+          "end_equity": 342562.1866782801,
+          "return_pct": 865.0605730324189,
+          "trades": 716,
+          "wins": 425,
+          "win_rate_pct": 59.357541899441344,
+          "profit_factor": 1.8527185920707256,
+          "hourly_drawdown_pct": 25.174723077974193
+        },
+        {
+          "start": "2025-12-01 00:00:00+00:00",
+          "end_exclusive": "2026-12-01 00:00:00+00:00",
+          "initial_equity": 342562.1866782801,
+          "end_equity": 2888007.4130484294,
+          "return_pct": 743.0607712580734,
+          "trades": 786,
+          "wins": 488,
+          "win_rate_pct": 62.086513994910945,
+          "profit_factor": 2.6124774852781756,
+          "hourly_drawdown_pct": 18.13705612753069
+        }
+      ],
+      "directory": "research/h04_deep/short_v4/runs/evaluation_four_half_model_0bp_5c9vj_4u",
       "capacity": {
         "minutes": 4605,
         "above10": 1746,
@@ -36208,6 +36343,60 @@
       "top_asset": "JTO/USDT:USDT",
       "top_pct_of_net": 18.71213062501965,
       "top_three_pct_of_net": 39.618766288453735
+    }
+  },
+  "portfolio_minute_risk": {
+    "original": {
+      "quality": {
+        "drawdown_pct": 31.924882288362767,
+        "peak": "2025-11-08T07:08:00+00:00",
+        "trough": "2025-12-12T16:43:00+00:00",
+        "peak_equity": 225216.12466773784,
+        "trough_equity": 153316.1419731502,
+        "max_funding_settlement_adjustment": 246.45857612245797
+      },
+      "v2": {
+        "drawdown_pct": 37.03267754018642,
+        "peak": "2025-11-08T07:08:00+00:00",
+        "trough": "2026-03-12T12:38:00+00:00",
+        "peak_equity": 331755.73945320566,
+        "trough_equity": 208897.70624043897,
+        "max_funding_settlement_adjustment": 361.927886508888
+      },
+      "v4": {
+        "drawdown_pct": 31.273605492666878,
+        "peak": "2025-11-08T07:08:00+00:00",
+        "trough": "2025-12-12T16:43:00+00:00",
+        "peak_equity": 425086.0179923371,
+        "trough_equity": 292146.2937209267,
+        "max_funding_settlement_adjustment": 464.4293391649632
+      }
+    },
+    "limited": {
+      "quality": {
+        "drawdown_pct": 31.784803981194855,
+        "peak": "2024-02-20T01:47:00+00:00",
+        "trough": "2024-05-30T14:18:00+00:00",
+        "peak_equity": 4406.808705182744,
+        "trough_equity": 3006.1131964141778,
+        "max_funding_settlement_adjustment": 14.896442138146801
+      },
+      "v2": {
+        "drawdown_pct": 28.658836157409816,
+        "peak": "2023-12-06T07:16:00+00:00",
+        "trough": "2024-01-11T15:51:00+00:00",
+        "peak_equity": 3229.275289829017,
+        "trough_equity": 2303.802575445198,
+        "max_funding_settlement_adjustment": 32.259319044414006
+      },
+      "v4": {
+        "drawdown_pct": 29.796377502918638,
+        "peak": "2023-12-06T07:16:00+00:00",
+        "trough": "2024-01-11T15:51:00+00:00",
+        "peak_equity": 3275.7862942001984,
+        "trough_equity": 2299.7206437914383,
+        "max_funding_settlement_adjustment": 40.0569790116468
+      }
     }
   },
   "all_historical_pass": false,
