@@ -1,14 +1,105 @@
 """Construct the two reserved baskets using June 2023 liquidity only, and seal their market inputs."""
 import hashlib
-import os
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import time
+from types import SimpleNamespace
 from unittest.mock import patch
+import zipfile
 
 import ccxt
+import numpy as np
 import pandas as pd
 import requests
 
-from paths import ALL,CANDLES,HOLD,RESULTS,RULES,default_source,digest,read_json,save_json,stem,utc
+from paths import ALL,HOLD,MARKETS,RESULTS,RULES,default_source,digest,read_json,save_json,stem,utc
 import prepare_early
+from archives import archive_key,fetch
+from inputs import OHLCV
+
+
+def request_public(*args,**kwargs):
+    for attempt in range(5):
+        response=requests.get(*args,**kwargs)
+        if response.status_code not in (429,418) or attempt==4:
+            return response
+        time.sleep(max(2,min(60,int(response.headers.get('Retry-After','60')))))
+
+
+def restore_archives(path,pair,kind,days):
+    if days.empty:
+        return
+    keys=[archive_key(pair,kind,month) for month in sorted(set(days.strftime('%Y-%m')))]
+    archive=HOLD/'archives'
+    def load(key):
+        fetch(archive,key)
+        with zipfile.ZipFile(archive/key) as z,z.open(z.namelist()[0]) as f:
+            raw=pd.read_csv(f,header=None,usecols=range(6),names=OHLCV,low_memory=False)
+        stamps=pd.to_numeric(raw.date,errors='coerce')
+        raw=raw[stamps.notna()].copy()
+        raw['date']=pd.to_datetime(stamps.dropna().astype('int64'),unit='ms',utc=True)
+        raw=raw[raw.date.dt.floor('D').isin(days)]
+        raw[OHLCV[1:]]=raw[OHLCV[1:]].astype(float)
+        return raw
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        official=pd.concat(pool.map(load,keys),ignore_index=True)
+    original=pd.read_feather(path)
+    extra=official.loc[~official.date.isin(original.date)]
+    if extra.empty:
+        return
+    overlap=original.merge(official,on='date',suffixes=('_local','_official'))
+    for k in OHLCV[1:]:
+        np.testing.assert_allclose(overlap[k+'_local'],overlap[k+'_official'],rtol=1e-6,atol=1e-9)
+    merged=pd.concat([original,extra],ignore_index=True).sort_values('date').reset_index(drop=True)
+    if merged.date.duplicated().any():
+        raise ValueError(f'Duplicated archived {kind} for {pair}')
+    merged['date']=merged.date.dt.as_unit('ms')
+    with TemporaryDirectory(dir=HOLD) as temp:
+        tmp=Path(temp)/path.name
+        merged.to_feather(tmp)
+        tmp.replace(path)
+
+
+original_days=prepare_early.restore_traded_days
+original_marks=prepare_early.complete_marks
+original_funding=prepare_early.official_funding
+
+
+def archive_fixings(symbol,month):
+    key=archive_key(symbol.removesuffix('USDT')+'/USDT:USDT','1h-funding_rate',month)
+    fetch(HOLD/'archives',key)
+    with zipfile.ZipFile(HOLD/'archives'/key) as z,z.open(z.namelist()[0]) as stream:
+        df=pd.read_csv(stream,usecols=['calc_time','last_funding_rate'],dtype={'last_funding_rate':str})
+    return [dict(symbol=symbol,fundingTime=int(r.calc_time),fundingRate=r.last_funding_rate) for r in df.itertuples()]
+
+
+def funding_history(symbol):
+    receipt=HOLD/'funding'/(symbol+'.json')
+    if not receipt.exists():
+        months=pd.period_range('2023-06','2026-07',freq='M')
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            rows=[r for month in pool.map(lambda m:archive_fixings(symbol,str(m)),months) for r in month]
+        times=[r['fundingTime'] for r in rows]
+        if times!=sorted(set(times)):
+            raise ValueError('Unordered or duplicate archived funding settlements')
+        save_json(receipt,rows)
+    return original_funding(symbol)
+
+
+def complete_days(path,pair,symbol,kind,active):
+    dates=pd.read_feather(path,columns=['date']).date.dt.floor('D')
+    count=dates.value_counts().reindex(active,fill_value=0)
+    restore_archives(path,pair,kind,count[count<(1440 if kind=='1m-futures' else 24)].index)
+    original_days(path,pair,symbol,kind,active)
+
+
+def complete_marks(futures,pair,symbol):
+    path=futures/(stem(pair)+'-1h-mark.feather')
+    expected=pd.DatetimeIndex(pd.read_feather(futures/(stem(pair)+'-1h-futures.feather'),columns=['date']).date)
+    observed=pd.DatetimeIndex(pd.read_feather(path,columns=['date']).date)
+    restore_archives(path,pair,'1h-mark',expected.difference(observed).floor('D').unique())
+    original_marks(futures,pair,symbol)
 
 
 def membership():
@@ -54,9 +145,15 @@ def build():
     pairs=sorted(groups['outside_a']+groups['outside_b'])
     if set(pairs)&set(ALL) or len(set(pairs))!=40:
         raise ValueError('Holdout overlaps the earlier study')
+    metadata=read_json(HOLD/'markets.json')
+    metadata['BTC/USDT:USDT']=read_json(MARKETS)['BTC/USDT:USDT']
+    save_json(HOLD/'markets.json',metadata)
     start,end=map(utc,RULES['external'])
     with patch.multiple(prepare_early,EARLY=HOLD,RESULTS=RESULTS/'external',MARKETS=HOLD/'markets.json',
-                        REFERENCE=pairs,FIRST=utc('2023-06-01'),START=start,END=end):
+                        REFERENCE=pairs,FIRST=utc('2023-06-01'),START=start,END=end,
+                        restore_traded_days=complete_days,complete_marks=complete_marks,
+                        official_funding=funding_history,
+                        requests=SimpleNamespace(get=request_public)):
         prepare_early.prepare(default_source())
     # BTC is informative only on these baskets, including during the warm-up.
     name='BTC_USDT_USDT-1h-futures.feather'

@@ -1,0 +1,96 @@
+{
+  "training_rows": 14646,
+  "calibration_rows": 3783,
+  "calibration_by_family": {
+    "break": 173,
+    "retest": 2754,
+    "rejection": 940,
+    "union": 3783
+  },
+  "train_dates": [
+    "2020-12-01 01:00:00+00:00",
+    "2023-05-28 18:00:00+00:00"
+  ],
+  "calibration_dates": [
+    "2023-06-01 00:00:00+00:00",
+    "2023-11-27 20:00:00+00:00"
+  ],
+  "pairs": [
+    "1000SHIB/USDT:USDT",
+    "AAVE/USDT:USDT",
+    "ADA/USDT:USDT",
+    "APE/USDT:USDT",
+    "APT/USDT:USDT",
+    "ARB/USDT:USDT",
+    "AVAX/USDT:USDT",
+    "BCH/USDT:USDT",
+    "BNB/USDT:USDT",
+    "BTC/USDT:USDT",
+    "CHZ/USDT:USDT",
+    "CRV/USDT:USDT",
+    "DASH/USDT:USDT",
+    "DOGE/USDT:USDT",
+    "DOT/USDT:USDT",
+    "ETC/USDT:USDT",
+    "ETH/USDT:USDT",
+    "FET/USDT:USDT",
+    "FIL/USDT:USDT",
+    "HBAR/USDT:USDT",
+    "ICP/USDT:USDT",
+    "INJ/USDT:USDT",
+    "LINK/USDT:USDT",
+    "LTC/USDT:USDT",
+    "NEAR/USDT:USDT",
+    "OP/USDT:USDT",
+    "SOL/USDT:USDT",
+    "TRX/USDT:USDT",
+    "UNI/USDT:USDT",
+    "XLM/USDT:USDT",
+    "XMR/USDT:USDT",
+    "XRP/USDT:USDT",
+    "ZEC/USDT:USDT"
+  ],
+  "unique_training_times": 4554,
+  "training_mse": [
+    0.9370559453964233,
+    0.9384663701057434,
+    0.9354756474494934
+  ],
+  "calibration_mse": 0.8939325912364652,
+  "calibration_constant_mse": 0.8847464559427386,
+  "calibration_quartiles": [
+    {
+      "n": 946,
+      "mean_net_R": -0.11232665619942775
+    },
+    {
+      "n": 946,
+      "mean_net_R": -0.08806946729336311
+    },
+    {
+      "n": 945,
+      "mean_net_R": -0.011075429517306412
+    },
+    {
+      "n": 946,
+      "mean_net_R": -0.055205990518807174
+    }
+  ],
+  "seeds": [
+    17,
+    37,
+    67
+  ],
+  "epochs": 55,
+  "architecture": [
+    20,
+    16,
+    8,
+    2
+  ],
+  "parameters_per_net": 490,
+  "events_sha256": "8d41df0c3339008ef082ec717a66619a1f7b8b09f792eb2ff968832cb8d558e3",
+  "model_sha256": "6de9bfe6e8f5a67366f4fcb6342162fadb7f9a13fe45a0699712f429e54f738e",
+  "source_sha256": "d92fa3732a7ed7bd2bc7abfb1fa6fac56996bccc25216d8d6308b71c8aaa3b11",
+  "protocol_sha256": "53842ebf65e7837688a765caf071d430f5aa451d6955a54fe307adc022f126fb"
+}

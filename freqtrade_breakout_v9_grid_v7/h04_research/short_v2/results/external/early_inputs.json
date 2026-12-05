@@ -1,0 +1,1132 @@
+{
+  "pairs": [
+    "ACH/USDT:USDT",
+    "ALGO/USDT:USDT",
+    "ALICE/USDT:USDT",
+    "API3/USDT:USDT",
+    "AR/USDT:USDT",
+    "ASTR/USDT:USDT",
+    "AXS/USDT:USDT",
+    "BAT/USDT:USDT",
+    "CELO/USDT:USDT",
+    "CHR/USDT:USDT",
+    "DUSK/USDT:USDT",
+    "EDU/USDT:USDT",
+    "EGLD/USDT:USDT",
+    "ENJ/USDT:USDT",
+    "FLOW/USDT:USDT",
+    "GMX/USDT:USDT",
+    "GRT/USDT:USDT",
+    "GTC/USDT:USDT",
+    "HOT/USDT:USDT",
+    "IOST/USDT:USDT",
+    "IOTA/USDT:USDT",
+    "JASMY/USDT:USDT",
+    "JOE/USDT:USDT",
+    "KAVA/USDT:USDT",
+    "KNC/USDT:USDT",
+    "MAGIC/USDT:USDT",
+    "MANA/USDT:USDT",
+    "MASK/USDT:USDT",
+    "MINA/USDT:USDT",
+    "MTL/USDT:USDT",
+    "ONE/USDT:USDT",
+    "PEOPLE/USDT:USDT",
+    "RUNE/USDT:USDT",
+    "SAND/USDT:USDT",
+    "SFP/USDT:USDT",
+    "SKL/USDT:USDT",
+    "SNX/USDT:USDT",
+    "SUSHI/USDT:USDT",
+    "VET/USDT:USDT",
+    "ZEN/USDT:USDT"
+  ],
+  "start": "2023-08-01 00:00:00+00:00",
+  "end_exclusive": "2026-08-01 00:00:00+00:00",
+  "minimum_daily_contracts": 40,
+  "maximum_daily_contracts": 40,
+  "rank_hash": "764771440e78948418cbe7893ea4b602e4fd74874d82f9edf14929272011e68c",
+  "quote_hash": "fe2cdf83af5f4f7e03da4235c992798847255199ed184ab7d64aa9cf9543457d",
+  "data": {
+    "ACH/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "091e149a60ab77c402e56a056250a2be562b93b375b9456e8b3a591476968615",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "eb5e5f97e583606f5c8d20dcd4d2c6cd0232805ebe056719a0cf36e429c8612c"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "a229943b43aec775bb6a0837f6267a6b12f6b00d84c8074ede43a5443968aa79"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "163badb082aa94abde0fdaef81cf3ca6215aba0ed26dc658dd2e58e699029050"
+      }
+    },
+    "ALGO/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "98ac8128cf4e80ac3501cc07b6f85735b15d4aaf848d6d9449a6fd0fc6d25b17",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "5f6e711b564058dd9b9eb7e8bad8d3127c0e0f48fd2c781c8583f6060bb45f77"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "b5970201f8fa892544606c307af09103a26065d2635bcefdbba03e688bc21645"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "91a4c778b5b9d43e9eaee0772c30eecea3d642067db0bc89d1b4a7a5c0a91227"
+      }
+    },
+    "ALICE/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "1817b548e8047f8bcc5d579633d13e2efd3146a6a7b82f4bf9c5b0ca871925a3",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "6fc4b432301c7bc4f903774f016488be7a6f0c8f1c61d65e2e0c00b020e31d04"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "4c6f17a1e5218c94b28abd65a62d5561f41ab668dac553b7a0c733de191cb106"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 20:00:00+00:00",
+        "rows": 3992,
+        "digest": "ecbd733eb16aa053d9437775583e69a272763e672f12e464a1f6c1512f976343"
+      }
+    },
+    "API3/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "a49199de86a7793e8ad9b3d2a59769230509fc11f5fd5bc0620dec6541b5ee35",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "b80bae2eabd15ffd645f7d945f4b36ca4150a77e735451fe3cd2488b031adccb"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "9e24dca77d3e85446a8855ab29fd9e273b9f83b2f28e95e834c565635008d476"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 20:00:00+00:00",
+        "rows": 7130,
+        "digest": "d5f77f5989fc83675ef2bc4a6c5ead7f9246279e799320774e6d069ff2b8f809"
+      }
+    },
+    "AR/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "6e21953695147102f11b9110fc9de5525ccd076a7f96eb74ab2c331662c7d758",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "539126c6babb78dc64529cd293032d728518129c73a771b539ba0c807a0deda9"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "6c8eaec6817143c58e00069dda1fd6d46fee4a052e28e6022f2325744e53af94"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "96f36946b326e9f001ead05a2ee4594a516b3cdc4d68047782bac9816691e459"
+      }
+    },
+    "ASTR/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "cddc7ba2b1a20d5b1cf7e98f44068ffc00659f1df7cf5b19ba40d600ecac853f",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "355c4957f82acfc05e237753108eecc0a37235182f98ff6b5cfde57f3845b19b"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "d2ec6e39b30728a6b9b31f6c12493a82a3fff0f281a8ae240c1558ca1a07456e"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "ac8f4bd65fdc610124558b00c6aedeff92c343fbdcd7eae89c00f6b8af305900"
+      }
+    },
+    "AXS/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "a16cdc31687c71ebd807a2332840038e0c76496436e65c9dd8536d05cbc51d51",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "00bcee96feb9ef3f13cc2c9a24b45cd6d741fdedb85e2cdc2cefbb2c0e6414c6"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "5aed0af82ca228cd9dd10e17e553f4b60fe24f72bcdd9084f8f6e1165dcd63cd"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 20:00:00+00:00",
+        "rows": 4212,
+        "digest": "1aceed08581bde9dc04dc2e4f56d846a0cb40f5b4e199a494a1264fe14144e13"
+      }
+    },
+    "BAT/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "2b3598f51932ddf636da87c5604ef29576f039fd9d823a3452dfeee5e2aad476",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "52be04a482196ce7e3ede5d3f3d40a9b9daaeb810ca7d7594193730a3c43341f"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "b2fef6c8f108ee9e096353daf13d89729a07343124dbb67e22c207e8f0245940"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "98b636d3df330b50386af8a9532a82e50eb0a54d9fff5705a5b9624d46619ef7"
+      }
+    },
+    "CELO/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "0bbfc2b5ac5f0c750f0b906f5ace5050d825ad3b705b098d58b7c5d6e959ad00",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "0e239b4b89dfceb31e73989806b3499cec2a85395ee217eb979362acbb0a356f"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "694a4cfc36d5948819092c40f4b2e264414aac55cdecbf48a184b9ce8bf20321"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "192bd271e8c772ca2616530db45f15162aeba8cd9fdb4f9ac8e95abd58143550"
+      }
+    },
+    "CHR/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "739202308e5cf561ea0bb754a5368f01deea68f014d74eb245efe49b43400fcb",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "8832863d4001dedc3ba85cc7c4495d912379e74cd22584b376bc7039e7e0c47a"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "ae85a3eab319e230e57612c9732630c089423877e21a96d7deea762309ff7d9e"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "9070df8628986aa0a6972fb71f40418f79f9a1ba43d6855cbd2422af013c4d54"
+      }
+    },
+    "DUSK/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "6260c2b1ecf39590db25b2511bb8ead1ffc1422e717f02cded0b9c1ba8ac9540",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "4b577b8bbd2261958e74904a7f592364c1de49ca37ffb97cd64dcc4d762461d2"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "19f39cb25430757c9c8306fee2e7214efe448d335964994cb09a15f38a6d80d4"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 20:00:00+00:00",
+        "rows": 4135,
+        "digest": "ff4ceac0107394cf6a37147d9b3d99329730e6c194d2267735613d537d3bddd6"
+      }
+    },
+    "EDU/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "139ce4bf4364ba30b2bcf1cf18551d573c92034e79add659848343064fba4a7b",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "4d00c22103a3a3f36b4bd8e679923144d4752c34298581c67e642e68bf2258e2"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "6407541832ac274b34e7d09bfbcf6a42a3fcf5034a97a1fa5370f51b27dd57e1"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "d82fd5822ba3e6f40b54742a47985668644ebe8ac679ef6b84bc563578062de4"
+      }
+    },
+    "EGLD/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "73e946b309feb58c3889c0f370864245494263e0495ba85c6279c556151db28e",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "adad42bee2c82533031ab375b92c087dfb96fb8ef0ec81aef9ea6308fe7526b4"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "5f2147ea9404a6c2f021312b44f790cf559a64d1d54213da8087aaf338d865c3"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "16273da31103b9bbb93323c5d1b9064d334ab41da4575688bbcb8c81bbe84878"
+      }
+    },
+    "ENJ/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "ed20f54004beb342b7784d7e0f77bd1b0bc2441a5eecd4dce2e4b9918194911e",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "b8c539a7b48499c4f854b906ae407bde04f93f9be53f3160d967a73b9e7bc9d6"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "db7ee5163d28bf4c539db2791122a3717d3c6253f2fa4dea0ebd102fd1c43576"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 20:00:00+00:00",
+        "rows": 4147,
+        "digest": "f02434263f1695aee5c33782413b56f8e3675ee10bca115906a28c8b4899af49"
+      }
+    },
+    "FLOW/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "54e16a2889d054fadb8ffbd98949feb0fb107da2b963c2a2fca368e6da0e7454",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "7771a562fd659d0d0a9c3d2303dd4e38979ae73d923f7d775ca02ac76ae37a38"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "24ca5e2e0236ed49d4fdf94554114373eda360754660adc4d7284972fad55f38"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 20:00:00+00:00",
+        "rows": 4490,
+        "digest": "73bede6e5516b481ae1cd8bde74c9b50304ad1ccc0e9b569d0a9da32811be99a"
+      }
+    },
+    "GMX/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "f2fc665fcdcb498daff31d52777e5c629cf4337c7c5c1758d5a5fc229e3254b3",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "0847eadb24e4711b1b723f9792a4d1cdf065acab9e027fefcfdb4fe3a051fa2c"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "2be1e7ed5419bf66d220759afbfb851643cf56ce11cb4b069af521c9b7184878"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "6e75bc206dd70eaa3e2540eab93eb5050f0d389e58043b111ce5a7924d4f2c3f"
+      }
+    },
+    "GRT/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "e5b42a1f88849690e9fb4e50730fb6f7485891f3af65d73e62007d4ea7118695",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "2c92a7c0bd5e385691eae9d55be0eae86d2f033d71dea92a3ca8ea227601bbd7"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "335cf3c1ca30d24dd01423989b6f873fbfb46187daa20f9ebecf8a015bdbcf65"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "6249f29259ab1f49a21ad61caa60ecc029a010513a54eb0dc674b74aa094ad8f"
+      }
+    },
+    "GTC/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "ea495253177e5fc2e53c1a3bbb09e6e7bb291dad76bda773977126bb226b0058",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "2c3617116fd34b5390026227bc3e686e485ff86adcd37b8aca0d6874ad83fa22"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "4691228761d7f5b80bbe1527ff870559f6420f34bdd4d3c5dee3c2c4cd33a4f3"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "059902307d3c56d35f7a248a52c53a489d06aae089025b50d014503923482391"
+      }
+    },
+    "HOT/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "2f0bcbccd7d8f652f00bddd322c1713c598251cce2a9d733cf4825cf7cd91c1c",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "2cdcca05b4ed2d211ec79ce77de3ab38858fb969768092f6d7a2cfbcd5795654"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "b1bf497ac18011c544924f84c57f182a6a573102cf841b9db14052cd939b26c3"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "acaeda83165623bcc0163a1a1c5aaf8485d70b3b40298cc71571610ff940f528"
+      }
+    },
+    "IOST/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "51e4c917b1d27648356c6b1b99bb1cf964be40070e9b14e62880257eb5e7cf35",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "6942153369c1bf6f38eadfe1fed744faa8315c76012b4ede94ea431f49cc5936"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "30329ab8809e8f2783d9a964f6d582f9389a90c7006990d7b7495bdccc4b89d7"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "84bfdeee758ca068105c4d7a0aa5abf4b1be9b7a168a9ecac9edc005c47eecdc"
+      }
+    },
+    "IOTA/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "fc5c8d7e3b111319d3d30ff1b8dc10406bdf6c6e1e7202ccee0d6ee278e5eeff",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "0edcc0899bb21303c86797a601f584396db26fe5e84c7f57fae3b30f0504ae1e"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "e4dc59c9dd2bd08e4b38048bbff24f00e54614bb9820f95b1ea4a05b095f40bd"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "b522385cd5bbf02e42a94716f41c80d4e8ba543204bbffc30048bf3fdb38b0bf"
+      }
+    },
+    "JASMY/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "0bf563d0be995cc9689d4bac21a9ab51cd9b581d43e3e4d7ac75700dd05fecef",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "b91a1af12f2bc295f88fde93c9366cfb3a57b6720ed5865e54c8dacda874d7be"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "48d30eb70e6addf74122f8061477a0f35233a8ae0b95e6fe5e621272d9e6facd"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "27628c62f21f6500064bc55188e5be361ebd846b55e0094fed340b7799c8574d"
+      }
+    },
+    "JOE/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "af0cea2e5999b32a83abc48c8befe303fdb0941648f68607dedc86ed276b51ec",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "f86735a2229567f039a587439a528267e4c3185e446d6db450335e7b5e9470fc"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "08f7245720a75eea83f765f078926be3a6a50eabbf081924721e009247d1caac"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "fb21fbfba57b592fe777f841042a2099300cb3e9bd694f044f73961dae3fe9cc"
+      }
+    },
+    "KAVA/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "4e4b13bb0714b86251f36626fd0db274b2865a7868c26cf559547889d318dde9",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "97a588d20920ea96cab1a20f63c13354b44bdd6c9d0171efb91c9d972778c6d3"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "72c089c9589ee8509108aa3a7d402b777478092ef5a9fd7275bdd6891b5c8631"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 20:00:00+00:00",
+        "rows": 5010,
+        "digest": "c9e5c1401c0199074c6221fe87bda9f86b9026d382bc3af439f57cb702731449"
+      }
+    },
+    "KNC/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "ea408f7e00b550232545a00badf380c7bf66b24a15f23a470456154c01f6a3c8",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "e6653936d78eb6ffd13ff5667185e06ba3fb7c8194b8d94fe2bff42fafa2ea58"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "b8c92bf6b7047a1231e89396a60a4cc948cb65422579fca913d80ea292ad1309"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "f92c65c9b53e346c2b1857310fdd72216ccad6e47ba5fc18559e64eee3493dec"
+      }
+    },
+    "MAGIC/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "52722271fecb448739613acf9d9781fc57e3d1e888b3df5ce391d69ff12d80d0",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "5409103645ee4f868b28dc91dfd39e0bdae528d37ee1f5c25fa51c5bc90c1c56"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "9d875c815433f8a0dcfbdf0542d7760f0812d9a404e1d25a34a15286fc9eb112"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 20:00:00+00:00",
+        "rows": 4869,
+        "digest": "ad4a44909e0e836b8bddf3e3c33b64f13e9462f3021c1295ffe2ef3cc5ef0ad0"
+      }
+    },
+    "MANA/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "71a2b466caed8b539d3a00c1b1991ebc826fc3b61f36e71f29cf5eae6f6c885a",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "c6a3fa6669421293c19a1970447aed5a185c58c253e797f467c1f805674553a4"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "a10b729e8fa7667d4ded97a2c1b1ce67639c17fb3e34897dd1a7a7b4e09acf22"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "c19612e5d2efcd239936f11c62008971d55a2a618d92ba7f833ac854f218c70c"
+      }
+    },
+    "MASK/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "ed02855a10820f2e9780cbd48f8c92df9b8f7ed9723859c93fb8402ef9c922d0",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "620374d178fc79b01c7e0b7b8ad2b3fedd10b1640fb097c9a6f32b29047cf2ba"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "70ea0d313946ce95b7ad25a8301297d989340df4d8b2a54eaea05a65a4f9ec1c"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 20:00:00+00:00",
+        "rows": 5480,
+        "digest": "47a76077709a45a51ac5460103f7c4b44c430de858d62c40d9c3179d2cb361c0"
+      }
+    },
+    "MINA/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "c249796ae0744da651baa38cbb2d26d70c5292dc8e688e652467a287d1296b0a",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "ced847dd49db72dbcbb4282c8f2c5f8f88ee170f8cece15480e6b96e9791af26"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "d9c46127731c6d9679a5e59cbac86c3068bf58c26617feff9476a6c484622bf4"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "bd96b7bd20a080aed5957f7342954754e62e6c72a4a807092c11a3bc5d39da1d"
+      }
+    },
+    "MTL/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "6566e50d062409133623637eacf6dc4e3f4c32f4cb23be0b6daaeee82461334a",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "4e22e4589d3dd9d678985dc6aca906a55655112981ade010f69f3bbc6e9b7355"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "847330600aac1b7a259391e794809f32fba061e94c1639a986eee80434b413f0"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3474,
+        "digest": "26e22e67c39033a8f7a4d7fe0b5255b5178664f657cc13aa9fa3123cadefd352"
+      }
+    },
+    "ONE/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "6a628af6bf515cebd578b5630dd0cb8c388aced1dfeeca73d3bfbf656738d9ba",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "fb9c57e8f3ec4dd814deddbd781ca2a939504b6d0f493eed059ab2f3d9a399d6"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "c0f1b650bbb8902e7eef049824eed55bf2a9a7f44de7b40236a0192974a374fb"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "1632f02616d460488d1f4b1590ebf50260139943a6e8c92bc4e8ea5224ab4be4"
+      }
+    },
+    "PEOPLE/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "0597e5883417be7c3b0be6410ff069c5a2fcca3df6a6b9102e68a91194773aa2",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "86f389f899d90d11fc5f3b8516fe29cf7673ee9ddb08f57f391fe9d2faaebd49"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "7632b48ccab0e7aef8b62034f89971f200b19e2893bfc3eac2992bf1105aaf73"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "18d0a12a07a3b6753508cb48363110691ace90eeb2a4c1b688cd3dd3de74888b"
+      }
+    },
+    "RUNE/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "7eece838c1c515608a72baa49cb5462a87112223832d2a782d355dea2d5e8e66",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "9e5fea39653d34349d7a7b90556c8f9833c676fddb1c4092d0c12356f4e1b1c9"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "9f13fa4955a5a58bff07047b4a98cb4e7985d0ad159dc0923445b60815d62298"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "0ed5a5981c8d982ec4b2c492365effe459ab40cde27922b86eb3e7e3cc8ba4f3"
+      }
+    },
+    "SAND/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "67208456d08c25b74aecd7233abe920743eb1c3ac222c88689c82df3f08170e4",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "c32e2f7873839a6a35be7f4195951b3ea48b6547ac4b5375f80b00cdc52953d1"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "b86634aca4eb403c7acc17a05480273c05286988e3cb5ecf4078663352f15a81"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "7fec602748ff5e05b0a18e6b273f7cf9547c33400316002baf76394bee875b83"
+      }
+    },
+    "SFP/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "4d86be541a55f76981b64fc96ffd7570fad78a060b54b183a1be405973638fb2",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "24c7f0255f08738beabc0b8116998e2e80a31d89a8c2efee5d424cb1353e88d8"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "2e3a46460a6626646ea4078819911595c53b1e3ad5bd6b475b04a3b002d12a4e"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "6a96803bf37b6dddfc47202dc171fb7428b7db87deffc53b33fca97107218592"
+      }
+    },
+    "SKL/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "ad7d73fe68c2c90a85a02902c14e59cd63f2384520307578794e7bb53224b1b8",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "479e35a0f361edb01410435d981ce17fa99160c6077b66a52d839207719f87c8"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "ff31c9baffd7db2ef2dd677dd27b8de5f0219348ddbad29910ca9b969205920c"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 20:00:00+00:00",
+        "rows": 4404,
+        "digest": "c856c8058616574f0acda409b82fd5f2c7a1d7bc3132e64c3092e574e2e6e23c"
+      }
+    },
+    "SNX/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "01731b08b4c8590385386da8ea72babd62f2b513da8808747a4c841148076558",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "92e824bf65a30edc126925efe614201f767b9c4c1579fd63ac0ffb6605793168"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "ae6c84e6e05e2c2af786e8303fed6679e465132593cb75963eae943b4d5aa41b"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "deb63fc874db2d95f8a5e93fd8151ac6a2290d8f7528a03c09479497db795a0b"
+      }
+    },
+    "SUSHI/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "68e5f7eb637bc0cbd15f08d23a52baa5096f7added81825b6777e0ed22327967",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "21b418934b672d4e8859c679b1ae5757b04725e15aec55e85d7d06eb13070a65"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "42fdabe003c7f256c7d4acd244618b2e9e1edbd00d0371f365587a4121264f40"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "c0f50b9ac32e72999440d6d573de2b8d0a4efed362c96399d52902af9c52a8d8"
+      }
+    },
+    "VET/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "073e7cf24c9ef9c882e655fe13af7122b8e5549869f43ae3a7b9b01bdf150caa",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "31f4013cace9a6694163dc06360391947f0e8d90b7d794b96093d2ad4ffb4596"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "41b564f90fe9fbf06f7f4f6a40e45de4a096563e09652b84d9144ecbd402e45d"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "6fdfa7ae5a2858516924fdc1fcbe38d5867faa4af2a849dab7cd3570a85ab3f9"
+      }
+    },
+    "ZEN/USDT:USDT": {
+      "1m-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:59:00+00:00",
+        "rows": 1666080,
+        "digest": "4d7e7def523c12d0c9601c8d17ae130ea2960924c2ee06546c7c91e8561b4041",
+        "interior_missing_minutes": 0
+      },
+      "1h-futures": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "f15c0122e1f2d3dfcba77ec2336b323e902de1973de79307cbfceb2d5930ab7d"
+      },
+      "1h-mark": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 23:00:00+00:00",
+        "rows": 27768,
+        "digest": "ac0641c5bb80147fd356e6d08fa04d56f3295a5beced76401a73db0471ca1568"
+      },
+      "1h-funding_rate": {
+        "first": "2023-06-01 00:00:00+00:00",
+        "last": "2026-07-31 16:00:00+00:00",
+        "rows": 3471,
+        "digest": "9fe8ddca684faf19b44b457980cacbb03d8aacb83590631affaf3be07be29227"
+      }
+    }
+  }
+}
