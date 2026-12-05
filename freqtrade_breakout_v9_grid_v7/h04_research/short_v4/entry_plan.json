@@ -1,0 +1,43 @@
+{
+  "origin": "Extension specified before reading post-2025-12 V4 results or any C/D strategy outcome. No change of C/D, original pass criteria, short-only budget, fee, sizing, open-slot limit, exit screen or long strategies.",
+  "hypothesis": "Quality's six-hour UTC clock samples a continuous market at an arbitrary phase. Evaluate earlier entry into persistent market-wide weakness, retaining the original per-trade risk. Additional profiles require either negative 24h return, multiple momentum horizons, or efficiency weighting. Use only resources observable at entry. All use the exit frozen by the first development campaign; frozen exit plus old six-hour entry is a candidate in its own right.",
+  "profiles": {
+    "base": {},
+    "clock3": {
+      "rebalance_hours": 3
+    },
+    "clock2": {
+      "rebalance_hours": 2
+    },
+    "clock3_confirm": {
+      "rebalance_hours": 3,
+      "fast_confirm": true
+    },
+    "clock3_blend": {
+      "rebalance_hours": 3,
+      "score_mode": "blend"
+    },
+    "clock3_wide": {
+      "rebalance_hours": 3,
+      "entry_rank_limit": 3,
+      "fast_confirm": true
+    },
+    "clock3_efficient": {
+      "rebalance_hours": 3,
+      "lookback": 72,
+      "score_mode": "efficient",
+      "fast_confirm": true
+    },
+    "hour_confirm": {
+      "rebalance_hours": 1,
+      "fast_confirm": true
+    },
+    "hour_blend": {
+      "rebalance_hours": 1,
+      "score_mode": "blend",
+      "fast_confirm": true
+    }
+  },
+  "development": "Native 13bp + capacity, 3000 USDT independent funded accounts on fixed50 and turnover30. Eight paired half-year blocks 2023-12..2025-11. Select two among all profiles by positive return AND drawdown no worse than incumbent count, then beats incumbent return count, worst and median return uplift. Retry no evaluation rules. For those two and the incumbent, check the three earlier full years on available original markets at the same costs. Select by number of those three years with positive uplift, then original dev ordering. Freeze before C/D. Their results are pass/fail only. Never choose a market, time period, budget or rule based on these final tests.",
+  "evidence": "Report all trial counts, time and selection bias; prescribed thresholds are maintained even on failure. Known December-2026 shock is descriptive only. An all-history winner cannot establish future real fills."
+}

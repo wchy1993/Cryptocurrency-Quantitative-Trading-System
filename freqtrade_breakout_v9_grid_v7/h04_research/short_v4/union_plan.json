@@ -1,0 +1,10 @@
+{
+  "hypothesis": "Use the incumbent's complete unchanged release-quality signal and risk/exit logic first. In hours without any published quality offer, allow the already-trained and frozen V2 rejection network to use the same empty short slot. Require native V2 lot sizing and exits, a measurable trailing liquidity floor, and the common cost/participation constraints. No retuning of model weights, risk, stop, take-profit, calendar or constituent coins.",
+  "profiles": {
+    "quality_plus_model": {
+      "median_daily_usdt": 20000000
+    }
+  },
+  "liquidity": "For model trades, the trailing median of 24h close-times-volume turnover sampled hourly over the last 7 days is at least 20m USDT (4 times V2's existing 5m last-day eligibility). Does not filter the original quality signals. Uses same actual previous-day turnover at selection on daily30/40. Exact quality offers take priority across the whole basket even when their lot may ultimately be rejected; raw offers known before first fill. One short and one budget. No flipping a held trade.",
+  "freeze": "Pre-registered before inspecting late returns for the new exits or clock candidates and before any C/D strategy run. Compare the sealed clock winner and this one independent variant using only their eight native funded six-month blocks on fixed50 and daily30 ending 2025-12-01. Rank by count of blocks improving both return and drawdown over incumbent, then count of gains, then worst and median absolute return improvement. If tie prefer clock. Each of the three older years is reported, including V2's training dates; do not treat them as a holdout. Open C/D exactly once for one final selected challenge. The two alternative implementations may both run on the previously examined original universe for attribution. Apply plan.json replacement gates unchanged. Off-line arbitration development does not authorize live trading."
+}

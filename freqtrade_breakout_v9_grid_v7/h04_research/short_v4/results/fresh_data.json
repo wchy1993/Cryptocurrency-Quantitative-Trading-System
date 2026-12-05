@@ -1,0 +1,1279 @@
+{
+  "markets": "78f3f19020de118fa03381be97d3b42e5bf46f0ab4ad09e1da721c2d5ddf682e",
+  "checks": {
+    "BTC/USDT:USDT": {
+      "pair": "BTC/USDT:USDT",
+      "coverage": {
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/BTC_USDT_USDT-1h-futures.feather": "b4744df132f64509ce667dff2f94e4b34fe3457378ab177bc2a4e2da3ea2be02",
+        "data/futures/BTC_USDT_USDT-1h-mark.feather": "01be633f1871166f8a06a708a172f9935dddd65e7c691ac33b5bd1ab2f4ebef1",
+        "data/futures/BTC_USDT_USDT-1h-funding_rate.feather": "3b338c810956c0ef515732b239194736e016a2df9a2b2c56accafcfeffd2397d"
+      }
+    },
+    "XTZ/USDT:USDT": {
+      "pair": "XTZ/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 5005,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/XTZ_USDT_USDT-1m-futures.feather": "5c2099440fe10d133598ceac0612c3d63277ebeba4ebb82dd1182ecc72e89ed5",
+        "minutes/XTZ_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/XTZ_USDT_USDT/ohlcv.npy": "6343bcaee65146da56150df9de80b4a7b198e70c404be820bbb5d29d00b153fe",
+        "data/futures/XTZ_USDT_USDT-1h-futures.feather": "9913f085e62ebbb8fafd9592b30e4b4df6834a29f4e161b3e456803cebf12979",
+        "data/futures/XTZ_USDT_USDT-1h-mark.feather": "0d99b2f5ac7ef5be6eedc553973418ad9fabe44963da17560adc10cb92e2a893",
+        "data/futures/XTZ_USDT_USDT-1h-funding_rate.feather": "a0da2a83c6fa8805311911d6ead1e28117a704e1ffec6c28fa55e89416e1efda"
+      }
+    },
+    "ONT/USDT:USDT": {
+      "pair": "ONT/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 4957,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/ONT_USDT_USDT-1m-futures.feather": "c1e1d1b1c6054a67d64c03ffb0732b3eb4f29fa46d13bb344a33661c665240bb",
+        "minutes/ONT_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/ONT_USDT_USDT/ohlcv.npy": "d4539f3b56da8671b155a6f821e7fd137d981cffe9125ea3b839d0493940763b",
+        "data/futures/ONT_USDT_USDT-1h-futures.feather": "8647a894c9737f29dae3cd2171d880d84e64396214f0a496c310c977344d067a",
+        "data/futures/ONT_USDT_USDT-1h-mark.feather": "63f81607a1774c5a8053e75155539a51dc1b7ad564f01dafd6843227f0afaf1d",
+        "data/futures/ONT_USDT_USDT-1h-funding_rate.feather": "7172fd645dee658cea85393821dde5ffeaaca135880f1a008d0d188e46dfc2a0"
+      }
+    },
+    "NEO/USDT:USDT": {
+      "pair": "NEO/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/NEO_USDT_USDT-1m-futures.feather": "7612e43c20ea93bab86bf0d638174ef62570a732115173fd4d2e6b5caeab4128",
+        "minutes/NEO_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/NEO_USDT_USDT/ohlcv.npy": "cd3f2bf5e02ca1c4a83e671341a45ba267a6096f5418129a955cfb23e5eeed39",
+        "data/futures/NEO_USDT_USDT-1h-futures.feather": "2d9838653c001c8ea2f499f1a320ec027c39e95662b122fda4874eb6f9de965c",
+        "data/futures/NEO_USDT_USDT-1h-mark.feather": "a4ac084b1b36e2864c98af3b078cc1130b1bd66b28ee253c5d2f08dbfdf4cc0e",
+        "data/futures/NEO_USDT_USDT-1h-funding_rate.feather": "a0f16b7b8fea3d3200e8440d69a3d10b036281124dcbd88ca733ec30aa642e44"
+      }
+    },
+    "QTUM/USDT:USDT": {
+      "pair": "QTUM/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/QTUM_USDT_USDT-1m-futures.feather": "621fbedc463b5de37d4950d8c0a0d96eace9cbbfdce4f4cb652632b5be6283ea",
+        "minutes/QTUM_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/QTUM_USDT_USDT/ohlcv.npy": "b65121f03141c9e049ed76c8b647d1338a4b24c3869c05685ec8d0162d18655e",
+        "data/futures/QTUM_USDT_USDT-1h-futures.feather": "b6ad99108039c21e453c2bcb965f6fcf7d3a36aa0d30523aee3772937b93eeb0",
+        "data/futures/QTUM_USDT_USDT-1h-mark.feather": "185fd46ed46d82ea9e4bf852723e7febf1469ea0d10b47886293975e92accf2c",
+        "data/futures/QTUM_USDT_USDT-1h-funding_rate.feather": "b966243165ebb139489aa666989c7c5b4769b0e5e22ea120c01a3af63ce4c9f8"
+      }
+    },
+    "THETA/USDT:USDT": {
+      "pair": "THETA/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/THETA_USDT_USDT-1m-futures.feather": "850837735b8d8f2e1e43b6ed83f3037bd4e7cf7749cfebc7eba5b7a5424ae9fa",
+        "minutes/THETA_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/THETA_USDT_USDT/ohlcv.npy": "869cfd2fc45df3dd894916933de8cc9a999a39994971e4b721f638584a20b4fe",
+        "data/futures/THETA_USDT_USDT-1h-futures.feather": "3299ec5e05ffac5a2a8bcee6487cbec373204f6a95e2a341a3cdb2a88969cff6",
+        "data/futures/THETA_USDT_USDT-1h-mark.feather": "e7fa0389818309887e7e168185272103c53fec4b5b1d9a8f91ca2a5cc31eb2a1",
+        "data/futures/THETA_USDT_USDT-1h-funding_rate.feather": "803700395fedc2e280aed19637d55e4006726e6cb334317f09ce218e9a0e2f23"
+      }
+    },
+    "ZIL/USDT:USDT": {
+      "pair": "ZIL/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 4542,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/ZIL_USDT_USDT-1m-futures.feather": "5bbae6d2556e71278ac2657da83fb1f3c7d8454f699f96adce46e5ee0daa244c",
+        "minutes/ZIL_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/ZIL_USDT_USDT/ohlcv.npy": "23323eaca166ea92d26100f14f8c03e4efb29df83ff772ecdfeb6f7312bb55f3",
+        "data/futures/ZIL_USDT_USDT-1h-futures.feather": "5d988e54e799aa8d3805887d52c39beb4612e32966627c4e46c8ce72fb4a3104",
+        "data/futures/ZIL_USDT_USDT-1h-mark.feather": "26c3cfb52dd3c6a237d8e8c08b5b8000b350aca431ca34dabaabcae72a6103a0",
+        "data/futures/ZIL_USDT_USDT-1h-funding_rate.feather": "47907cea123db3a8b1582d2f30d2e80e0c825de5050b96e0431a28a7aba0c039"
+      }
+    },
+    "ZRX/USDT:USDT": {
+      "pair": "ZRX/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 4609,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/ZRX_USDT_USDT-1m-futures.feather": "5b37dc0e685332e965327edc8ddd66f8ff8a351ddafe87f63a7a5c0f0fd18f42",
+        "minutes/ZRX_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/ZRX_USDT_USDT/ohlcv.npy": "d411e716a9f0dfc4de81984e7a0c44b4811127f005715025e29d129a609c693c",
+        "data/futures/ZRX_USDT_USDT-1h-futures.feather": "ead57389c710152e0079c6b66b534fa5962df0516a164e024349eda269e150ac",
+        "data/futures/ZRX_USDT_USDT-1h-mark.feather": "2bb4b5e7d9ba4e6cf740c1953f481c489aedad413401d7b4f23b23c6f7bb59e6",
+        "data/futures/ZRX_USDT_USDT-1h-funding_rate.feather": "717db36c31371e58b4f30fcc7d399b15b356438489aca33de53729489894fb47"
+      }
+    },
+    "COMP/USDT:USDT": {
+      "pair": "COMP/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/COMP_USDT_USDT-1m-futures.feather": "0b60198895a844137ab511c8e74ef38fffd9ce0e2b3378c530e5e17259912c3b",
+        "minutes/COMP_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/COMP_USDT_USDT/ohlcv.npy": "cc80f9a3590c18e324f4fe331c911b9ef0de8bb38aa5d8dccd97fad706b38f10",
+        "data/futures/COMP_USDT_USDT-1h-futures.feather": "492b8994ac62f29e3d5927f807eeb44c3e8728b92edf736a2fa597850a211f23",
+        "data/futures/COMP_USDT_USDT-1h-mark.feather": "5533e8a8fb912673641d4e2c95d13c05a834c1d0f7561f86241efd252c812e50",
+        "data/futures/COMP_USDT_USDT-1h-funding_rate.feather": "c50932beda82a81ea922f1b95517686b85844134c4cda329d3c3f95ce7ac6ece"
+      }
+    },
+    "BAND/USDT:USDT": {
+      "pair": "BAND/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/BAND_USDT_USDT-1m-futures.feather": "c47cc2c35434af0a3782338352e796ff4e92c6e28af2a90a7528aef8aa2fd43b",
+        "minutes/BAND_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/BAND_USDT_USDT/ohlcv.npy": "0d02e6e9d8f1ffb46275e598bab819451fcff8377ef424d2e413669eebf6b884",
+        "data/futures/BAND_USDT_USDT-1h-futures.feather": "440134c0dc7f35c9db9952a6374ab9ead63281eecefc2cddeb6f8471cff147cb",
+        "data/futures/BAND_USDT_USDT-1h-mark.feather": "d1cef0512b52292981c3210b7107029a6d1524a42c9a780d35ab407c7793db71",
+        "data/futures/BAND_USDT_USDT-1h-funding_rate.feather": "286e64fb82376362c8cfaabe8c3a2eb0b4a885b645704aa5ea2ba7aca38e7df7"
+      }
+    },
+    "RLC/USDT:USDT": {
+      "pair": "RLC/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3700,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/RLC_USDT_USDT-1m-futures.feather": "33ae30e0b95e4a9e0ca32e35ea2a8cffee4dd268c783af2cb073092d79f6b75a",
+        "minutes/RLC_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/RLC_USDT_USDT/ohlcv.npy": "cb0133e2cfd3c461451d3ac17a362ddc6121fbef10778656291ffd86b88c4745",
+        "data/futures/RLC_USDT_USDT-1h-futures.feather": "ad465f11299d1d0219cb46cdc48479391267271c3b397133c857a7856baddb27",
+        "data/futures/RLC_USDT_USDT-1h-mark.feather": "70ed06293cce52c891ef7c4fe516595bcbda71f46c40b9a8a597bff1cf369bf9",
+        "data/futures/RLC_USDT_USDT-1h-funding_rate.feather": "fe660a7c1d9c7f81ebd96dcd59d8ef75e78c88db3a2bd976847c8b3b3810f756"
+      }
+    },
+    "YFI/USDT:USDT": {
+      "pair": "YFI/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/YFI_USDT_USDT-1m-futures.feather": "a080da2b8776b598f08e7cf340d03d26b33b069a4779147e52400746a52adb77",
+        "minutes/YFI_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/YFI_USDT_USDT/ohlcv.npy": "cc7ffeccf5b3a0b2cf9a35e699b0021eddc4361e1afee8104b34c9ec393b1f63",
+        "data/futures/YFI_USDT_USDT-1h-futures.feather": "812be78fe1a07db62413d30b5a428c5ce1474e6de2155e6b9ea037a848da6a53",
+        "data/futures/YFI_USDT_USDT-1h-mark.feather": "de15ed8060fa139b661eac9ac918dcb8cedd360b4e25801d9fee670f247046d9",
+        "data/futures/YFI_USDT_USDT-1h-funding_rate.feather": "2b8bc54beed28a4505969b2a60122117c41bcfe7fe4a05c593507c5202b29bb8"
+      }
+    },
+    "TRB/USDT:USDT": {
+      "pair": "TRB/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 6907,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/TRB_USDT_USDT-1m-futures.feather": "54e9662f28f89359c20f5660e8a493618772e72e8fb73224a0c141380391fe95",
+        "minutes/TRB_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/TRB_USDT_USDT/ohlcv.npy": "89c26d7e549f3b094a5f2a5de2ac26f045991d2734c76cd65ca651894d6083f0",
+        "data/futures/TRB_USDT_USDT-1h-futures.feather": "6ad7da796ec484d44fac77ba6d288818a0d8f5092c0369462b95a339c90642de",
+        "data/futures/TRB_USDT_USDT-1h-mark.feather": "9389934fce136dde1fc6b08cdccd86029295e9bc1c8a706c4ea94843d06c2a79",
+        "data/futures/TRB_USDT_USDT-1h-funding_rate.feather": "31f0c27f051ba627666a751667afc38af7768d040019028b6404938126f4eaf6"
+      }
+    },
+    "KSM/USDT:USDT": {
+      "pair": "KSM/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/KSM_USDT_USDT-1m-futures.feather": "97a135ef5afa5f5ba04335ae4189f28bbef103e792b75757a528775096d39336",
+        "minutes/KSM_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/KSM_USDT_USDT/ohlcv.npy": "db4a5a149ffe85685033eac808901e782a45508f69dd460b4df3d95d008bd06d",
+        "data/futures/KSM_USDT_USDT-1h-futures.feather": "524d7767431d7515365751735c341d77d01e82a326ab0d4b335d58fcae4088ee",
+        "data/futures/KSM_USDT_USDT-1h-mark.feather": "92b9a20f83685d90ecb5049e696951fbafd039123c5564f9703c09e4b0d41a6a",
+        "data/futures/KSM_USDT_USDT-1h-funding_rate.feather": "cb385c65418cb136f0356d47a7b15e2e916a901467e22b48601a8cd439a77830"
+      }
+    },
+    "RSR/USDT:USDT": {
+      "pair": "RSR/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/RSR_USDT_USDT-1m-futures.feather": "e5ec4c9d1fa1dce9c35211e567deaa379d5ffa116800b48ee8fac3ae47ff6706",
+        "minutes/RSR_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/RSR_USDT_USDT/ohlcv.npy": "112d29a01eac349d7844ad495163c3ce4104f4d3f6e4af2196892144dc1fb33b",
+        "data/futures/RSR_USDT_USDT-1h-futures.feather": "faaf85701be0ed2aad5246b7e7fb5814fe7ed48328af36909eb36e662865ae55",
+        "data/futures/RSR_USDT_USDT-1h-mark.feather": "6da0d95f2667117545cc495c498c461dfed2c73e325c85b120423630723e3975",
+        "data/futures/RSR_USDT_USDT-1h-funding_rate.feather": "3152dafd17ae15078af677c3a3dc16d730b689d8ea220b075a7c59e6beb8c0d2"
+      }
+    },
+    "1INCH/USDT:USDT": {
+      "pair": "1INCH/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/1INCH_USDT_USDT-1m-futures.feather": "f97d76304f75938f31eb8a6e3e7dfa64bf949eb06bd4bdb4c900ec0a21bb6241",
+        "minutes/1INCH_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/1INCH_USDT_USDT/ohlcv.npy": "5b1be020fb012512bc8c76aa91545234651a94cca3a4de74aee3434570e3b70f",
+        "data/futures/1INCH_USDT_USDT-1h-futures.feather": "ebcae6a98ec5af2fb7ad53ecccb4de29e2df3adf4c35208c6e11c405e6a7d136",
+        "data/futures/1INCH_USDT_USDT-1h-mark.feather": "fb0654757276be50857ba557875c1c26dec403ac87b04f80b864e8f7145ac4ea",
+        "data/futures/1INCH_USDT_USDT-1h-funding_rate.feather": "e6f59a90ff3d15e268075542ab9a3a73e277c20eb3158483816bf0299f305423"
+      }
+    },
+    "ANKR/USDT:USDT": {
+      "pair": "ANKR/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 4275,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/ANKR_USDT_USDT-1m-futures.feather": "86a551c879faf6f581f7958f89a77012e9c6812b4fc436a05b5cd7adec88c97c",
+        "minutes/ANKR_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/ANKR_USDT_USDT/ohlcv.npy": "5c7390c2e27c25e9055f12c6e8e701bdf48b0411b4a22aa33e7346275e51839a",
+        "data/futures/ANKR_USDT_USDT-1h-futures.feather": "5f6eac3c8fc85085fc336df068884db41c7a7abf4aebcaa68a14beb0a1248bf6",
+        "data/futures/ANKR_USDT_USDT-1h-mark.feather": "5fc5fa7a3605f59f52abad302f92d62e89aa6614170b9d21565f6ab9e96a2354",
+        "data/futures/ANKR_USDT_USDT-1h-funding_rate.feather": "854c60f65444797d5c5dd4f636bc3ddcfbf938450078395bcd85f0f76e49c790"
+      }
+    },
+    "RVN/USDT:USDT": {
+      "pair": "RVN/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 5874,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/RVN_USDT_USDT-1m-futures.feather": "6045b93e4fb4a47318c76ce37bcbedc0dbfdf8b0433eefbd1c6aee8ffb6cca35",
+        "minutes/RVN_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/RVN_USDT_USDT/ohlcv.npy": "69e7c6fdd1dc487ea3ed316b07dfd874cf01ce741ef17cda9233033f704f82c6",
+        "data/futures/RVN_USDT_USDT-1h-futures.feather": "c546da33b4f4bf55009d68521eb16ad8c52c56e45d96c31b67f07521ac3c2d63",
+        "data/futures/RVN_USDT_USDT-1h-mark.feather": "48551cdaba6c6dee08817cf79a15faa3058d836fd979f2e8bf5f7215183cf8e0",
+        "data/futures/RVN_USDT_USDT-1h-funding_rate.feather": "b2e101a8b80766fcb69523a953b917da185ce0c54e164b4b4f870c71cb01fd6e"
+      }
+    },
+    "COTI/USDT:USDT": {
+      "pair": "COTI/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 4476,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/COTI_USDT_USDT-1m-futures.feather": "3b46c5e1ff9744cf66326a34ec71f8cccd6df1f2dcd1a93c7eb5ccdbd94485e4",
+        "minutes/COTI_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/COTI_USDT_USDT/ohlcv.npy": "c3796c48d7b176068989b6e00aa108c45e432a8e97a49d60f8a1c4f510e054b0",
+        "data/futures/COTI_USDT_USDT-1h-futures.feather": "13d34e76f7dc0cfe249d509903d95272cb6e4cc9005ff30032ab072db2276da7",
+        "data/futures/COTI_USDT_USDT-1h-mark.feather": "52b05669f8325ee40013192b29a8f405753de6191d16ef862ee97bf35be69a5f",
+        "data/futures/COTI_USDT_USDT-1h-funding_rate.feather": "8961575ba11e93e17064abca48d488a8b0195716d28720b2398ced624ddea4e0"
+      }
+    },
+    "CELR/USDT:USDT": {
+      "pair": "CELR/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/CELR_USDT_USDT-1m-futures.feather": "84bbea1fa4aec5b3cac28360f0cdce895b3d07f89bd33673c2602313cbd74a50",
+        "minutes/CELR_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/CELR_USDT_USDT/ohlcv.npy": "d80f0c361d29c31adb87cf20c53818fc32909285ac1c7c2929d61df28f4c7c35",
+        "data/futures/CELR_USDT_USDT-1h-futures.feather": "ad49611c91a0faae0d652d1cc6c2e25f4a56356e8f8a7b2057c5e989dca2cf48",
+        "data/futures/CELR_USDT_USDT-1h-mark.feather": "43c012586156ac9ced5ecee4f2ef93f21478a6ab28e00abe87b541961fec285b",
+        "data/futures/CELR_USDT_USDT-1h-funding_rate.feather": "e7fa25c4957f902908ebf9a6557a6843574ac6db32b79d46e22367bfaaee34ee"
+      }
+    },
+    "OGN/USDT:USDT": {
+      "pair": "OGN/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 4307,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/OGN_USDT_USDT-1m-futures.feather": "72ef3f4f9e6274d0a880fb7d3a7f48c3ca3043a8a93bb9cb6fa32e291047a621",
+        "minutes/OGN_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/OGN_USDT_USDT/ohlcv.npy": "0e3db948b1e3f2dc0de4e8dba597d025d58c77245d600c2d1959beb9040f8cc1",
+        "data/futures/OGN_USDT_USDT-1h-futures.feather": "6af7e6edb9e93cafc8f472e6e59c2b150a52f7c46371042a6b077f3f1c73f33e",
+        "data/futures/OGN_USDT_USDT-1h-mark.feather": "5e2382b529c995ab7b8632b042928c04c0ece6cb25d8c6278c4767fcb89810f4",
+        "data/futures/OGN_USDT_USDT-1h-funding_rate.feather": "15da20110f5d722efc2bad0016698efd6288ec95c65e63f452b3ac87b2396648"
+      }
+    },
+    "IOTX/USDT:USDT": {
+      "pair": "IOTX/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/IOTX_USDT_USDT-1m-futures.feather": "39291c7fda5c0ac2805e14a6a4c44d056391840530e5ce98c1ea1d09df7ae11e",
+        "minutes/IOTX_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/IOTX_USDT_USDT/ohlcv.npy": "466da10cf320b22967053208a945682438a7ceb8929b11f4b9653ef5d1168f3c",
+        "data/futures/IOTX_USDT_USDT-1h-futures.feather": "e086858dfdd7b4ee33eb982f4d765b2f35422036d44798d62a6ffd1f7e6aabc2",
+        "data/futures/IOTX_USDT_USDT-1h-mark.feather": "415307fe77c5433644526fd8eb75568ae01696e3d14463aea88d1a9e34d68cae",
+        "data/futures/IOTX_USDT_USDT-1h-funding_rate.feather": "5a507fb4d8987c786deedb4c296761a1e7d2b6c6684e2ce2d88742fe18cd3fb1"
+      }
+    },
+    "C98/USDT:USDT": {
+      "pair": "C98/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/C98_USDT_USDT-1m-futures.feather": "352e83acf51fa212d22309ed9db487e991f991398dbb3439b78396bcfd67ef56",
+        "minutes/C98_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/C98_USDT_USDT/ohlcv.npy": "ee35cf6d8dae99cc59e49bb56af5a8fa2192d25b2c2f427e39f2e454e19235a3",
+        "data/futures/C98_USDT_USDT-1h-futures.feather": "17b1c1ef4e148f8e9571f68b8282b98d8a33ea4bfea473e1c46e58f7c1a1cedf",
+        "data/futures/C98_USDT_USDT-1h-mark.feather": "6813963ce33dd85c670bed0d128d33d13460d3625765de6877fe92d251fb317f",
+        "data/futures/C98_USDT_USDT-1h-funding_rate.feather": "c389ad8ec240d09a5966b976fc82dfccfac19c1eee1c2e4af335ab962a9559a8"
+      }
+    },
+    "CTSI/USDT:USDT": {
+      "pair": "CTSI/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/CTSI_USDT_USDT-1m-futures.feather": "115746848235da58e85b5170f9c1f22c75b1955eb0a1453ce6fff9fb07ba6974",
+        "minutes/CTSI_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/CTSI_USDT_USDT/ohlcv.npy": "1e133864f07a1f648bad8ada8a5260a27131b8f029f00728aae6cfd8ffd29723",
+        "data/futures/CTSI_USDT_USDT-1h-futures.feather": "8cdc8813aa5ba845b976e0df323fbc20212693be88949be4d89dc24a96968bbe",
+        "data/futures/CTSI_USDT_USDT-1h-mark.feather": "38242e38c0848ed570dd4a97338cbfbd1759cbfa14a90a74008787f194022f56",
+        "data/futures/CTSI_USDT_USDT-1h-funding_rate.feather": "cf37ed7a7c535594b7b05d8ebda8f96a1c3f8719a3d6d165d9e59b32c1669c32"
+      }
+    },
+    "LPT/USDT:USDT": {
+      "pair": "LPT/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 7795,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/LPT_USDT_USDT-1m-futures.feather": "08b8ccdc4b731ee5755b2e892ff34669234e9417f7eaf473de52338549717230",
+        "minutes/LPT_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/LPT_USDT_USDT/ohlcv.npy": "cb390cb2c19bff8e4da73e6e352791118f0e4f6f27f6277e932615faffde8d04",
+        "data/futures/LPT_USDT_USDT-1h-futures.feather": "f1247efc7aca1cc4c7f07fc61a3f44c8cfd6e9b0e9849b7e837849139badcee1",
+        "data/futures/LPT_USDT_USDT-1h-mark.feather": "1db9ccce26fcc7cd8d20dbf2ea9dba80d151f1bae136fe693eb2099930aef0bc",
+        "data/futures/LPT_USDT_USDT-1h-funding_rate.feather": "e048d34bc67ef073517e27e1ba6728e50df43cd5699529400cdb8be58f964930"
+      }
+    },
+    "ENS/USDT:USDT": {
+      "pair": "ENS/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/ENS_USDT_USDT-1m-futures.feather": "97dfb78123094d57ab81e1c4c1e21a83c9a86402cce3053ac741b6994c11880f",
+        "minutes/ENS_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/ENS_USDT_USDT/ohlcv.npy": "6fe9835e2c5746bf0a07bbca4822af68c4cb1fac42a916f097970b6d9e0f8cf8",
+        "data/futures/ENS_USDT_USDT-1h-futures.feather": "58f46c2c8b1abbefcf50791d7fc493ed7f583861a3394536ab0c2e0ca22f737c",
+        "data/futures/ENS_USDT_USDT-1h-mark.feather": "fc2f003dce707bae767dfce8c1435e168bd63a61b2edd4ae1475720e72745bc1",
+        "data/futures/ENS_USDT_USDT-1h-funding_rate.feather": "78b8e025e36ebeadbbefd37c3f7a14506ae689060cc6ecebe979aef12cdd6fb0"
+      }
+    },
+    "ROSE/USDT:USDT": {
+      "pair": "ROSE/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/ROSE_USDT_USDT-1m-futures.feather": "6faa506e71e761a3e584a929aacc3d76f0c5b0f10e29a4b0a5b84676b3316cb9",
+        "minutes/ROSE_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/ROSE_USDT_USDT/ohlcv.npy": "8648e0b41bb48084e21aa43a0d49b99a1232b2953a5176f48b6989dcf3000f19",
+        "data/futures/ROSE_USDT_USDT-1h-futures.feather": "fa509ba788d0edde2e7ca4a084a18f64359a060bc516da4162e080f420444b79",
+        "data/futures/ROSE_USDT_USDT-1h-mark.feather": "b2298287514b06a1c951a086033bb4d92cea1b3773e439b43460486ae6e3d85e",
+        "data/futures/ROSE_USDT_USDT-1h-funding_rate.feather": "f867253112e2a78ae9b9cbd0ed157cb454eea04e72114c1807b110b10341a789"
+      }
+    },
+    "IMX/USDT:USDT": {
+      "pair": "IMX/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 6907,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/IMX_USDT_USDT-1m-futures.feather": "0fb515843af7d1a913906464d78ff119fb39a9dcb8c1993d7dd68d94d818b55f",
+        "minutes/IMX_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/IMX_USDT_USDT/ohlcv.npy": "b7d003be15471325b0d0948ed61fb9b6e6aa9ced98b35465dadca8c7e4362699",
+        "data/futures/IMX_USDT_USDT-1h-futures.feather": "9d8dd9e7d31d96eee8246fefcffb0dfa0635533eee6c4a7ac4df37e44891025b",
+        "data/futures/IMX_USDT_USDT-1h-mark.feather": "136df93455a529fe4f6a25675e470020f4e83b29aa3426c0b9eb58f0e0f6d408",
+        "data/futures/IMX_USDT_USDT-1h-funding_rate.feather": "7c0e632edba4038d2ccd7eb48904347f351b68f89b838bda522c58648b888fd1"
+      }
+    },
+    "GMT/USDT:USDT": {
+      "pair": "GMT/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 4536,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/GMT_USDT_USDT-1m-futures.feather": "abce36970a4272fe51a624b120eeb2a5b2633cdc9c8f559db0736d2b51e1ee01",
+        "minutes/GMT_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/GMT_USDT_USDT/ohlcv.npy": "fc6a1115e4b530bcd5b9651be3c08b3a168fcfd00e1647efc071d07c7ac49e0c",
+        "data/futures/GMT_USDT_USDT-1h-futures.feather": "36344eb448a5b8ef75fa4be45ab07b1d8040f19b17596c3c3934dd9069ec6f7b",
+        "data/futures/GMT_USDT_USDT-1h-mark.feather": "2fe81fe7c6cfd397b4fa2c2f0bd1ce583ed48cd85ee2ffd9ed493e2394d651a1",
+        "data/futures/GMT_USDT_USDT-1h-funding_rate.feather": "b54c13399f3923d6518d0a2aabe5646c637777960e326cdc8fa13e8442d9596d"
+      }
+    },
+    "WOO/USDT:USDT": {
+      "pair": "WOO/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/WOO_USDT_USDT-1m-futures.feather": "51e102b049163f343801baae16756310b427b799b8c6c1a7218f0f508f93e5cd",
+        "minutes/WOO_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/WOO_USDT_USDT/ohlcv.npy": "d6833d167d4bbd34b513274b01ef18ddc24810eb1aff36bcd4272d811cfcc75e",
+        "data/futures/WOO_USDT_USDT-1h-futures.feather": "794ff69878b0a962e44c8a5bb77a8baddde1af324fc85641ae53b18ecd71ef62",
+        "data/futures/WOO_USDT_USDT-1h-mark.feather": "d2db5daf199d0d3137bb7e87448a98e3d8acc5ff0af654400374879ef7a7692d",
+        "data/futures/WOO_USDT_USDT-1h-funding_rate.feather": "3198107726c5024bd8d52dc9f3c02c5c8d52ef5db37741cf4bfc719817d26df9"
+      }
+    },
+    "1000LUNC/USDT:USDT": {
+      "pair": "1000LUNC/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/1000LUNC_USDT_USDT-1m-futures.feather": "d781b7e36a559b016012dd7798cf6228be3d24cc251525d5f69618998b721898",
+        "minutes/1000LUNC_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/1000LUNC_USDT_USDT/ohlcv.npy": "1fb5a950eeaaa067d7ff91e59ca82ebef5cb581cb981477bf0dee713a10a6268",
+        "data/futures/1000LUNC_USDT_USDT-1h-futures.feather": "370c154c9721e062d18aadeb7651cf984f561a5ef717b0aa45f48996773dd3ce",
+        "data/futures/1000LUNC_USDT_USDT-1h-mark.feather": "c7d03b75ab979f18991731c4c81d130df61682be3a31bd69cdab6a33db85e405",
+        "data/futures/1000LUNC_USDT_USDT-1h-funding_rate.feather": "af04f161e283b6cbd49e3c1b624b54577fdfaddeb95ea5451856d4ff9a9d2716"
+      }
+    },
+    "QNT/USDT:USDT": {
+      "pair": "QNT/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/QNT_USDT_USDT-1m-futures.feather": "5ce6e45d7685b59542d38b90d796dcfda5b8e9656899914b1ccac295ed291312",
+        "minutes/QNT_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/QNT_USDT_USDT/ohlcv.npy": "562f8ddc1a77e0978229239aacb6f97564e57d33815281c7f523b97e2d4296ff",
+        "data/futures/QNT_USDT_USDT-1h-futures.feather": "868c4948afc33d3af8f9bdbba514836c178ff1ebb2b64cf7ee0f6fa837cf73c7",
+        "data/futures/QNT_USDT_USDT-1h-mark.feather": "df5c9e439d5d17008dd0dfa1656b5609682c4acfc483633236fb52e5ada648b1",
+        "data/futures/QNT_USDT_USDT-1h-funding_rate.feather": "95e86ff5168f4547190190d95eeceed91352f15482f71786d3a0bc715e8edf0b"
+      }
+    },
+    "T/USDT:USDT": {
+      "pair": "T/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 5844,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/T_USDT_USDT-1m-futures.feather": "bc53523826441e625538e7be152841d3dcf8c38f792d095cffb30ae1192b5d45",
+        "minutes/T_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/T_USDT_USDT/ohlcv.npy": "445981d43850f2faf0a71195bccb0bd4c93a773801be8efc6137ea977645d349",
+        "data/futures/T_USDT_USDT-1h-futures.feather": "704ac5c9242cd26a076c1696aa8f5f031aff3beba4171a688a14d1127772213b",
+        "data/futures/T_USDT_USDT-1h-mark.feather": "3abc4fdced198436047b4e6076f7160f8e18e61dd5f6c64223296c5d1c6e63c4",
+        "data/futures/T_USDT_USDT-1h-funding_rate.feather": "45a72ba0ee29d7063741a9c48549c16203f71d5494343a7c50f5ca11f4bac337"
+      }
+    },
+    "CFX/USDT:USDT": {
+      "pair": "CFX/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/CFX_USDT_USDT-1m-futures.feather": "fe5214dbe68ccf9b9d2288d8ffa14c9a83e6f098ff1ade5825b8f86dcd14cd6c",
+        "minutes/CFX_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/CFX_USDT_USDT/ohlcv.npy": "1a6671693feefabbec0adab6892f90fc410621616458ce55ed5c2c018f9f6788",
+        "data/futures/CFX_USDT_USDT-1h-futures.feather": "4146876aa507a7ae49a6e323815e87655d61475ea7273820fa7e41a653ac7a51",
+        "data/futures/CFX_USDT_USDT-1h-mark.feather": "4647a5b4dd6afc93985b0ea8f134890f59df01bc5f8fc5efde6594ca772cbb0e",
+        "data/futures/CFX_USDT_USDT-1h-funding_rate.feather": "c09d66fc23dbfdbbe8ae19f628e6bc059ca7fb47c67689ece4f4af7e9c0d5c9c"
+      }
+    },
+    "STX/USDT:USDT": {
+      "pair": "STX/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/STX_USDT_USDT-1m-futures.feather": "aa0854222a0ebef6657ab56fb6d30a8c512685164e708f1f955431cbda08f5ac",
+        "minutes/STX_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/STX_USDT_USDT/ohlcv.npy": "54e1650cdd720f7f724c8f25e493492fef3e5ac022a874e571e3ebd6506005df",
+        "data/futures/STX_USDT_USDT-1h-futures.feather": "42baaf1b9d6c55c79aaa38ba549e49ff8e076231b41c1079fa4979bf2aaba67b",
+        "data/futures/STX_USDT_USDT-1h-mark.feather": "bf424be4ea9d1c23a41a897969829e919eb6e31933f38c9d8452d49fdfafdee7",
+        "data/futures/STX_USDT_USDT-1h-funding_rate.feather": "c405af27bb3a2b938d0540190e98dc39accc33b62993b3c3f6251648b72fa820"
+      }
+    },
+    "SSV/USDT:USDT": {
+      "pair": "SSV/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/SSV_USDT_USDT-1m-futures.feather": "873435dbef36023a3f7d26a73145eb748c7be777b5b78fb9dcb25ec0a3809c2b",
+        "minutes/SSV_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/SSV_USDT_USDT/ohlcv.npy": "ac8f40e41e6a0d3283c39e43a4941280e7f9dc6f865fa2abf1667be798b6ba6e",
+        "data/futures/SSV_USDT_USDT-1h-futures.feather": "e86d243f8552dc0ec980d1ff6fa25c1ff3b67ed6b02089e1b7e5802d0bd22cb9",
+        "data/futures/SSV_USDT_USDT-1h-mark.feather": "24578986ce335b74278614eae909104e9b4ba91a7f0c0342de42a6a62cbab888",
+        "data/futures/SSV_USDT_USDT-1h-funding_rate.feather": "e67c85c6f7ceb54edf351bd53c37d24b0972dd1b90bda10b0cf7044c2f07423b"
+      }
+    },
+    "LQTY/USDT:USDT": {
+      "pair": "LQTY/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/LQTY_USDT_USDT-1m-futures.feather": "572011e9ed6f373551aab617ca475b1573688e45d7c01c941331739226a43afa",
+        "minutes/LQTY_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/LQTY_USDT_USDT/ohlcv.npy": "1833c0ecae1c2b35d06026273fad1c2a0f6310be9a7cd4f0273f6254b961f760",
+        "data/futures/LQTY_USDT_USDT-1h-futures.feather": "7118f2c0399a1dff4f5b4782319d49ec86c44b2501bc64a1f23a2959ac7c809c",
+        "data/futures/LQTY_USDT_USDT-1h-mark.feather": "ab1eba49852b06bbadb34635379987293373210c1996e61ccbb73ac57bed3e73",
+        "data/futures/LQTY_USDT_USDT-1h-funding_rate.feather": "ecb1099bb4cbe3bc655cb9059122d5cf1f6b530a14abe77daf1155056530b813"
+      }
+    },
+    "ID/USDT:USDT": {
+      "pair": "ID/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 4098,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/ID_USDT_USDT-1m-futures.feather": "0a2d47b61b75d1b38ed830b8a5ce22afa9ee78e80da329017db520ad2f9d6969",
+        "minutes/ID_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/ID_USDT_USDT/ohlcv.npy": "2a12b3bf55779f4bed2caec286a2e80c05302ec15e8e884e1ce061fff987b32c",
+        "data/futures/ID_USDT_USDT-1h-futures.feather": "5faf8862faa2b97596fb8854ed8e2395c30e45c53a28c9325de4a48390595465",
+        "data/futures/ID_USDT_USDT-1h-mark.feather": "32abe921c9d10d91c20cd97daab25148484349f074497ebb6d02cd9f2f791de8",
+        "data/futures/ID_USDT_USDT-1h-funding_rate.feather": "52e6b9e4a3c81b9f2c7cce5218a433c8edd34aef93b4e873533e076f8f5ffe27"
+      }
+    },
+    "BLUR/USDT:USDT": {
+      "pair": "BLUR/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 4301,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/BLUR_USDT_USDT-1m-futures.feather": "8bcec79eb86d332ba08380b82ffd3ffe4c605b8b3801766164ebcf2731b2dcdd",
+        "minutes/BLUR_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/BLUR_USDT_USDT/ohlcv.npy": "46bed7ba99fd2504f867dd04be1c74d4db244fa14ad4a0da7c1d154fb5ad8b5d",
+        "data/futures/BLUR_USDT_USDT-1h-futures.feather": "4ba5afeed9f443bb8cdd1b427dbf87b79a015047be36552bcd17fae374decd38",
+        "data/futures/BLUR_USDT_USDT-1h-mark.feather": "965189370463f898cfe2ac618c547a4d5fad798a79b2d01afbf89792cc36e747",
+        "data/futures/BLUR_USDT_USDT-1h-funding_rate.feather": "6d783d35db4cf134bfaeccf287f4b3eaa653a6161cf322035adac4f5d14e2b5f"
+      }
+    },
+    "1000FLOKI/USDT:USDT": {
+      "pair": "1000FLOKI/USDT:USDT",
+      "coverage": {
+        "1m-futures": {
+          "rows": 1666080,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-futures": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-mark": {
+          "rows": 27768,
+          "missing": 0,
+          "first_gap": null
+        },
+        "1h-funding_rate": {
+          "rows": 3471,
+          "max_hours": 8.0
+        }
+      },
+      "files": {
+        "data/futures/1000FLOKI_USDT_USDT-1m-futures.feather": "4d1cce26dca2aefbc577d49b65daf79749220d5d0e64fe62320d5e0eb7997e4f",
+        "minutes/1000FLOKI_USDT_USDT/time.npy": "3c3cb6d5b5cf9c49bd96bd94f555eee7deb7ddbacfb45aaa382cd8bc36f6ad6a",
+        "minutes/1000FLOKI_USDT_USDT/ohlcv.npy": "f1b108bd1f28bdc7c0ad39c050c062999eefc0d6d71d4540f94082cef1c1b10f",
+        "data/futures/1000FLOKI_USDT_USDT-1h-futures.feather": "4ca0ac006e41e758082beb2c0ce79624ca20da0122dfd28acc3672f50749cd17",
+        "data/futures/1000FLOKI_USDT_USDT-1h-mark.feather": "d56d31228eeca668b5b6b020a060cca22d2e5c598b341c860e9d65752741f4c7",
+        "data/futures/1000FLOKI_USDT_USDT-1h-funding_rate.feather": "639dfe9feb870309a1f9bf541dfb1ace198663a7d0f31233b8bab5acaad9057e"
+      }
+    }
+  },
+  "membership_sha256": "5670045c9727756a8d511dace03df517b4a07772ca275558d9697c7e3f9607ed",
+  "source": "Binance USD-M checksum-verified monthly archives; REST for absent intervals"
+}

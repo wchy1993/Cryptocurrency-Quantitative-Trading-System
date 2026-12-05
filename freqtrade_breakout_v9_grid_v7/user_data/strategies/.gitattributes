@@ -1,3 +1,5 @@
 weakness_short_model.json text eol=crlf
 weakness_short_v2_rule.json text eol=crlf
 regime_short_v3.json text eol=crlf
+rotation_short_v4_rule.json text eol=crlf
+short_rotation_entry_rule.json text eol=crlf

@@ -1,0 +1,200 @@
+[
+  {
+    "name": "lock5_slow",
+    "minutes": 5,
+    "activate": 1.5,
+    "keep": 0.25,
+    "target": 0,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "lock5_medium",
+    "minutes": 5,
+    "activate": 1.5,
+    "keep": 0.5,
+    "target": 0,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "lock15_medium",
+    "minutes": 15,
+    "activate": 1.5,
+    "keep": 0.5,
+    "target": 0,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "lock5_early",
+    "minutes": 5,
+    "activate": 1,
+    "keep": 0.35,
+    "target": 0,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "lock15_early",
+    "minutes": 15,
+    "activate": 1,
+    "keep": 0.35,
+    "target": 0,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "lock15_late",
+    "minutes": 15,
+    "activate": 2,
+    "keep": 0.5,
+    "target": 0,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "step5",
+    "minutes": 5,
+    "activate": 1.5,
+    "keep": 0.25,
+    "target": 0,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 3,
+    "step_keep": 0.65
+  },
+  {
+    "name": "step15",
+    "minutes": 15,
+    "activate": 1,
+    "keep": 0.25,
+    "target": 0,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 3,
+    "step_keep": 0.65
+  },
+  {
+    "name": "cap2",
+    "minutes": 5,
+    "activate": 0,
+    "keep": 0,
+    "target": 2,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "cap3",
+    "minutes": 5,
+    "activate": 0,
+    "keep": 0,
+    "target": 3,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "cap5",
+    "minutes": 5,
+    "activate": 0,
+    "keep": 0,
+    "target": 5,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "failure6",
+    "minutes": 15,
+    "activate": 0,
+    "keep": 0,
+    "target": 0,
+    "fail_hours": 6,
+    "fail_atr": 0.75,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "failure12",
+    "minutes": 15,
+    "activate": 0,
+    "keep": 0,
+    "target": 0,
+    "fail_hours": 12,
+    "fail_atr": 0.5,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "failure24",
+    "minutes": 15,
+    "activate": 0,
+    "keep": 0,
+    "target": 0,
+    "fail_hours": 24,
+    "fail_atr": 0.5,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "step_failure",
+    "minutes": 15,
+    "activate": 1,
+    "keep": 0.25,
+    "target": 0,
+    "fail_hours": 12,
+    "fail_atr": 0.5,
+    "step_atr": 3,
+    "step_keep": 0.65
+  },
+  {
+    "name": "lock_cap",
+    "minutes": 5,
+    "activate": 1.5,
+    "keep": 0.5,
+    "target": 4,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "cap_failure",
+    "minutes": 5,
+    "activate": 0,
+    "keep": 0,
+    "target": 3,
+    "fail_hours": 12,
+    "fail_atr": 0.5,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  {
+    "name": "lock_failure",
+    "minutes": 5,
+    "activate": 1,
+    "keep": 0.35,
+    "target": 0,
+    "fail_hours": 12,
+    "fail_atr": 0.5,
+    "step_atr": 0,
+    "step_keep": 0
+  }
+]

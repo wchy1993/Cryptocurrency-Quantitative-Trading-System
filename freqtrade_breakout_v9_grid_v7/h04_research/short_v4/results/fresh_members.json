@@ -1,0 +1,51 @@
+{
+  "pools": {
+    "fresh_c": [
+      "ZRX/USDT:USDT",
+      "LQTY/USDT:USDT",
+      "TRB/USDT:USDT",
+      "ANKR/USDT:USDT",
+      "CFX/USDT:USDT",
+      "IMX/USDT:USDT",
+      "RLC/USDT:USDT",
+      "ONT/USDT:USDT",
+      "STX/USDT:USDT",
+      "YFI/USDT:USDT",
+      "COMP/USDT:USDT",
+      "QNT/USDT:USDT",
+      "ID/USDT:USDT",
+      "THETA/USDT:USDT",
+      "RSR/USDT:USDT",
+      "ZIL/USDT:USDT",
+      "LPT/USDT:USDT",
+      "CTSI/USDT:USDT",
+      "IOTX/USDT:USDT",
+      "T/USDT:USDT"
+    ],
+    "fresh_d": [
+      "COTI/USDT:USDT",
+      "NEO/USDT:USDT",
+      "1000FLOKI/USDT:USDT",
+      "SSV/USDT:USDT",
+      "ROSE/USDT:USDT",
+      "QTUM/USDT:USDT",
+      "GMT/USDT:USDT",
+      "BAND/USDT:USDT",
+      "1INCH/USDT:USDT",
+      "1000LUNC/USDT:USDT",
+      "CELR/USDT:USDT",
+      "RVN/USDT:USDT",
+      "BLUR/USDT:USDT",
+      "WOO/USDT:USDT",
+      "XTZ/USDT:USDT",
+      "ENS/USDT:USDT",
+      "OGN/USDT:USDT",
+      "C98/USDT:USDT",
+      "KSM/USDT:USDT"
+    ]
+  },
+  "selection_source": "1adb831635062429d0f1d7baa0e2e42821a49e1b1cf307ca0193a7e6615cd5ad",
+  "source": "Existing June 2023 liquidity screen, previously unused ranks 41-79.",
+  "start": "2023-12-01",
+  "end": "2026-12-01"
+}
