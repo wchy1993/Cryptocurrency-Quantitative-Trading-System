@@ -1,0 +1,7 @@
+{
+  "markets": 40,
+  "audited_minutes": 66643200,
+  "data_sha256": "6db400c285dff3a31558788d2c57958beb9c4b40df8da9491910cf619b4422cf",
+  "btc_funding_sha256": "f9c735669f3ff0153f6c1714330291bd7b14ddf9a6b6aa285547bc9af6c18249",
+  "market_limits_sha256": "310325daad52205c93f6d13b5fbba04ccc706b58f695e5ce7a39fb7176a3212e"
+}

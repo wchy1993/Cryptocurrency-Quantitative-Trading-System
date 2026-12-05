@@ -105,7 +105,19 @@ def complete_marks(futures,pair,symbol):
 def membership():
     key=RESULTS/'external_members.json'
     if key.exists():
-        return read_json(key)
+        members=read_json(key)
+        pinned=RESULTS/'external'/'market_limits.json'
+        if pinned.exists():
+            records=read_json(pinned)
+            required={p for group in members['baskets'].values() for p in group}|{'BTC/USDT:USDT'}
+            if set(records)!=required:
+                raise ValueError('Market snapshot differs from the registered baskets')
+            cached=HOLD/'markets.json'
+            if cached.is_file() and digest(cached)!=digest(pinned):
+                raise ValueError('Local contract metadata differs from the sealed snapshot')
+            if not cached.is_file():
+                save_json(cached,records)
+        return members
     snapshot=HOLD/'exchange_info.json'
     if not snapshot.exists():
         reply=requests.get('https://fapi.binance.com/fapi/v1/exchangeInfo',timeout=30)
@@ -140,6 +152,18 @@ def membership():
     return result
 
 
+def benchmark_funding():
+    """Also provision the BTC settlement series read by the legacy rotation context."""
+    target=HOLD/'data'/'futures'/'BTC_USDT_USDT-1h-funding_rate.feather'
+    with patch.object(prepare_early,'EARLY',HOLD):
+        frame=funding_history('BTCUSDT')
+    dates=pd.date_range(utc('2023-06-01'),utc(WINDOWS['data_coverage'][1]),freq='8h',inclusive='left')
+    if not pd.DatetimeIndex(frame.date).equals(dates.as_unit('ms')) or not np.isfinite(frame.open).all():
+        raise ValueError('Incomplete archived BTC funding settlements')
+    frame.to_feather(target)
+    save_json(RESULTS/'external'/'benchmark_funding.json',dict(pair='BTC/USDT:USDT',rows=len(frame),sha256=digest(target)))
+
+
 def build():
     groups=membership()['baskets']
     pairs=sorted(groups['outside_a']+groups['outside_b'])
@@ -148,6 +172,11 @@ def build():
     metadata=read_json(HOLD/'markets.json')
     metadata['BTC/USDT:USDT']=read_json(MARKETS)['BTC/USDT:USDT']
     save_json(HOLD/'markets.json',metadata)
+    pinned=RESULTS/'external'/'market_limits.json'
+    if not pinned.exists():
+        save_json(pinned,metadata)
+    if digest(pinned)!=digest(HOLD/'markets.json'):
+        raise ValueError('External replay would use different market limits')
     start,end=map(utc,WINDOWS['data_coverage'])
     with patch.multiple(prepare_early,EARLY=HOLD,RESULTS=RESULTS/'external',MARKETS=HOLD/'markets.json',
                         REFERENCE=pairs,FIRST=utc('2023-06-01'),START=start,END=end,
@@ -165,6 +194,7 @@ def build():
         raise ValueError('Incomplete BTC informative tape')
     raw.reset_index(drop=True).to_feather(target)
     save_json(RESULTS/'external'/'benchmark.json',dict(pair='BTC/USDT:USDT',sha256=digest(target)))
+    benchmark_funding()
 
 
 if __name__=='__main__':

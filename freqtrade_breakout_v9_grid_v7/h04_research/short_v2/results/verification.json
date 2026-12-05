@@ -1,0 +1,89 @@
+{
+  "main": {
+    "prefix_tests": 112,
+    "pools": {
+      "fixed30": {
+        "verified": 289,
+        "quick": 104,
+        "wide": 185,
+        "max_risk_pct": 1.4849838487024793
+      },
+      "daily30": {
+        "verified": 278,
+        "quick": 108,
+        "wide": 170,
+        "max_risk_pct": 1.4849939952332114
+      },
+      "fixed40": {
+        "verified": 316,
+        "quick": 113,
+        "wide": 203,
+        "max_risk_pct": 1.484991904460811
+      },
+      "daily40": {
+        "verified": 319,
+        "quick": 117,
+        "wide": 202,
+        "max_risk_pct": 1.4849785840106664
+      },
+      "fixed50": {
+        "verified": 349,
+        "quick": 118,
+        "wide": 231,
+        "max_risk_pct": 1.4849792450908077
+      },
+      "daily50": {
+        "verified": 349,
+        "quick": 118,
+        "wide": 231,
+        "max_risk_pct": 1.4849792450908077
+      },
+      "fixed60": {
+        "verified": 383,
+        "quick": 133,
+        "wide": 250,
+        "max_risk_pct": 1.4849879953948217
+      },
+      "daily60": {
+        "verified": 383,
+        "quick": 133,
+        "wide": 250,
+        "max_risk_pct": 1.4849879953948217
+      }
+    }
+  },
+  "external": {
+    "prefix_tests": 80,
+    "pools": {
+      "outside_a": {
+        "verified": 170,
+        "quick": 48,
+        "wide": 122,
+        "max_risk_pct": 1.4849986619987245
+      },
+      "outside_b": {
+        "verified": 207,
+        "quick": 52,
+        "wide": 155,
+        "max_risk_pct": 1.484977130722216
+      }
+    }
+  },
+  "forward": {
+    "prefix_tests": 80,
+    "pools": {
+      "outside_a": {
+        "verified": 30,
+        "quick": 5,
+        "wide": 25,
+        "max_risk_pct": 1.4843897914642612
+      },
+      "outside_b": {
+        "verified": 37,
+        "quick": 6,
+        "wide": 31,
+        "max_risk_pct": 1.484484063970008
+      }
+    }
+  }
+}

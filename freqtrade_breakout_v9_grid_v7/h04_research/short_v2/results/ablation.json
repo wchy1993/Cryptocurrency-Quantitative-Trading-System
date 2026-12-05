@@ -1,0 +1,61 @@
+{
+  "scope": "rejection",
+  "chosen": "model_selective",
+  "control": "rule_quick",
+  "pools": {
+    "daily30": {
+      "trades": 331,
+      "wins": 190,
+      "win_pct": 57.40181268882175,
+      "return_pct": -3.7801868575366218,
+      "stressed_pct": -17.590743220734954,
+      "stress10_pct": -31.401299583933287,
+      "dd_pct": 29.53128841528757,
+      "start_equity": 3000.0,
+      "end_equity": 2886.5943942739013,
+      "turnover": 828633.3817918999,
+      "mean_R": -0.0034147548297621625,
+      "mean_stress_R": -0.03178316814958748,
+      "without_five_best_R": -4.934013935521847,
+      "funding": 10.701901007422721,
+      "carry_in": 0,
+      "carry_out": 0
+    },
+    "daily40": {
+      "trades": 354,
+      "wins": 193,
+      "win_pct": 54.51977401129944,
+      "return_pct": -19.38177750713453,
+      "stressed_pct": -32.6063835208212,
+      "stress10_pct": -45.830989534507864,
+      "dd_pct": 32.391914021305915,
+      "start_equity": 3000.0,
+      "end_equity": 2418.546674785964,
+      "turnover": 793476.3608212001,
+      "mean_R": -0.04357119033626163,
+      "mean_stress_R": -0.07158353574524431,
+      "without_five_best_R": -19.221933813157516,
+      "funding": 12.690290042917399,
+      "carry_in": 0,
+      "carry_out": 0
+    },
+    "daily50": {
+      "trades": 375,
+      "wins": 208,
+      "win_pct": 55.46666666666666,
+      "return_pct": -16.41538244300626,
+      "stressed_pct": -29.428243813352925,
+      "stress10_pct": -42.44110518369959,
+      "dd_pct": 32.48599229350339,
+      "start_equity": 3000.0,
+      "end_equity": 2507.5385267098122,
+      "turnover": 780771.6822208,
+      "mean_R": -0.029088132282746072,
+      "mean_stress_R": -0.057100212796694576,
+      "without_five_best_R": -14.72390520992843,
+      "funding": 16.063541486453502,
+      "carry_in": 0,
+      "carry_out": 0
+    }
+  }
+}
