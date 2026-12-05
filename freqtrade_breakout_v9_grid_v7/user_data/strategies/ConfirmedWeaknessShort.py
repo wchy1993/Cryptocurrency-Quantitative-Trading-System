@@ -10,7 +10,7 @@ import pandas as pd
 import requests
 from freqtrade.enums import CandleType
 from freqtrade.data.history import load_pair_history
-from freqtrade.strategy import IStrategy
+from freqtrade.strategy import IStrategy, stoploss_from_absolute
 
 BTC = 'BTC/USDT:USDT'
 MARKET_SETUPS = {'down_break', 'bear_retest', 'impulse_break'}
@@ -91,6 +91,7 @@ class ConfirmedWeaknessShort(IStrategy):
     startup_candle_count = 720
     process_only_new_candles = True
     stoploss = -.65
+    use_custom_stoploss = True
     minimal_roi = {}
     use_custom_roi = True
     use_exit_signal = True
@@ -230,13 +231,14 @@ class ConfirmedWeaknessShort(IStrategy):
         _,close,atr,_ = order_plan
         return abs(rate-close)<=.5*atr and amount*rate<=self._notional(order_plan)*(1+1e-8)
 
-    def order_filled(self, pair, trade, order, current_time, **kwargs):
-        if order.ft_order_side != trade.entry_side:
-            return
+    def custom_stoploss(self, pair, trade, current_time, current_rate, current_profit, after_fill, **kwargs):
+        if not after_fill:
+            return None
         info=plan(trade.enter_tag)
         if info is None:
             raise ValueError('Filled short lacks its risk plan')
-        trade.adjust_stop_loss(float(trade.open_rate),float(trade.leverage)*info[0],allow_refresh=True)
+        stop_price=trade.open_rate*(1+info[0])
+        return stoploss_from_absolute(stop_price,current_rate,is_short=True,leverage=trade.leverage)
 
     def custom_roi(self, pair, trade, current_time, trade_duration, entry_tag, side, **kwargs):
         info=plan(entry_tag)

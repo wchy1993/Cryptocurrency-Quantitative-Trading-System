@@ -2,7 +2,7 @@
 import numpy as np
 import pandas as pd
 
-from common import read_json
+from common import MARKETS, read_json
 from analyze import load_trades
 from audit import hourly_equity
 
@@ -48,12 +48,15 @@ def account(folder, data_dir, start, end, control):
     else:
         if not trades.is_short.all() or not trades.fee_open.eq(.0008).all() or not trades.fee_close.eq(.0008).all():
             raise ValueError('Unexpected side or fee')
-        ordered=trades.sort_values('open_date')
+        # Native fills have minute precision. An immediate round trip can free
+        # the one slot for a second trade stamped with the same entry minute.
+        ordered=trades.sort_values(['open_date','close_date'],kind='stable')
         if (ordered.open_date.iloc[1:].to_numpy()<ordered.close_date.iloc[:-1].to_numpy()).any():
             raise ValueError('Positions overlap')
         if control:
             trades=load_trades(folder)
         else:
+            markets=read_json(MARKETS)
             risks,notionals=[],[]
             for t in trades.itertuples():
                 if not t.enter_tag.startswith('cs1|') or len(t.orders)!=2:
@@ -64,6 +67,9 @@ def account(folder, data_dir, start, end, control):
                 distance=float(t.enter_tag.split('|')[1])
                 if not np.isclose(size,exit_['amount']) or not t.stop_loss_abs>price:
                     raise ValueError('Missing executable stop or unbalanced quantity')
+                tick=markets[t.pair]['precision']['price']
+                if abs(t.stop_loss_abs-price*(1+distance))>tick*1.00001:
+                    raise ValueError(f'Native stop differs from planned absolute stop for {t.pair} at {t.open_date}')
                 risks.append(size*price*(distance+t.fee_open+(1+distance)*t.fee_close))
                 notionals.append(size*price+exit_['amount']*exit_['safe_price'])
             trades['risk_usdt']=risks

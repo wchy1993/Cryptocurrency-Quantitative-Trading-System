@@ -2,6 +2,8 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from itertools import product
+from pathlib import Path
+import re
 import subprocess
 import sys
 
@@ -63,9 +65,16 @@ def develop(workers):
               dev1_sha256=digest(RESULTS/'development_1.json'),
               ledgers={r['directory']:r['ledger_sha256'] for r in [*book,*result]})
     decision=RESULTS/'selection.json'
-    if decision.exists() and read_json(decision)!=lock:
-        raise ValueError('The frozen decision differs from this development run')
-    save_json(decision,lock)
+    if decision.exists():
+        def fingerprint(record):
+            # An independently repeated run has a new temporary directory but
+            # must reproduce every logical wallet and its complete trade file.
+            return dict(record,ledgers={re.sub(r'_[a-z0-9_]{8}$','',Path(k).name):v
+                                        for k,v in record['ledgers'].items()})
+        if fingerprint(read_json(decision))!=fingerprint(lock):
+            raise ValueError('The frozen decision differs from this development run')
+    else:
+        save_json(decision,lock)
     save_json(STRATEGY.with_name('confirmed_short_rule.json'),chosen)
     print('Frozen',chosen,flush=True)
 

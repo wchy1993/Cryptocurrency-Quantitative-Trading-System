@@ -16,6 +16,68 @@ from inputs import OHLCV, read_month
 FIRST, START, END = map(utc, ('2021-10-01', '2021-12-01', '2023-12-01'))
 
 
+def exchange_day(symbol, interval, day):
+    record=EARLY/'kline_repairs'/symbol/interval/(day.strftime('%Y-%m-%d')+'.json')
+    start=int(day.timestamp()*1000)
+    if not record.exists():
+        response=requests.get('https://fapi.binance.com/fapi/v1/klines',params=dict(
+            symbol=symbol,interval=interval,startTime=start,endTime=start+86400000-1,
+            limit={'1d':1,'1h':24,'1m':1440}[interval]),timeout=30)
+        response.raise_for_status()
+        save_json(record,response.json())
+    rows=read_json(record)
+    stamps=[int(r[0]) for r in rows]
+    if any(t<start or t>=start+86400000 for t in stamps) or stamps!=sorted(set(stamps)):
+        raise ValueError(f'Unordered or out-of-range exchange response: {symbol} {interval} {day}')
+    return rows
+
+
+def daily_quotes(symbol, archived, after):
+    dates=pd.date_range(after,END,freq='D',inclusive='left')
+    missing=dates.difference(archived.index)
+    def quote(day):
+        rows=exchange_day(symbol,'1d',day)
+        if rows and (rows[0][0]!=int(day.timestamp()*1000) or rows[0][6]!=int((day+pd.Timedelta(days=1)).timestamp()*1000)-1):
+            raise ValueError(f'Partial daily quote for {symbol}')
+        return day,float(rows[0][7]) if rows else np.nan
+    if len(missing):
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            archived=pd.concat([archived,pd.Series(dict(pool.map(quote,missing)))])
+    return archived[(archived.index>=after)&(archived>0)].sort_index()
+
+
+def restore_traded_days(path, pair, symbol, kind, active_days):
+    times=pd.read_feather(path,columns=['date']).date
+    per_day=1440 if kind=='1m-futures' else 24
+    counts=times.dt.floor('D').value_counts().reindex(active_days,fill_value=0)
+    days=counts[counts<per_day].index
+    if days.empty:
+        return
+    # Confirm every incomplete active day against the exchange, including the
+    # partial session on the day a suspended contract resumed trading.
+    interval=kind.split('-')[0]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        batches=list(pool.map(lambda day: exchange_day(symbol,interval,day),days))
+    official=pd.DataFrame([r[:6] for batch in batches for r in batch],columns=OHLCV)
+    official['date']=pd.to_datetime(official.date,unit='ms',utc=True)
+    official[OHLCV[1:]]=official[OHLCV[1:]].astype(float)
+    if not set(days)<=set(official.date.dt.floor('D')) or official.date.duplicated().any():
+        raise ValueError(f'Positive daily turnover without matching official {kind}: {pair}')
+    existing=pd.read_feather(path)
+    joined=existing.merge(official,on='date',suffixes=('_local','_exchange'))
+    for col in OHLCV[1:]:
+        np.testing.assert_allclose(joined[col+'_local'],joined[col+'_exchange'],rtol=1e-7,atol=1e-10)
+    missing=official[~official.date.isin(times)]
+    if not missing.empty:
+        merged=pd.concat([existing,missing],ignore_index=True).sort_values('date').reset_index(drop=True)
+        merged['date']=merged.date.dt.as_unit('ms')
+        with TemporaryDirectory(dir=EARLY) as temp:
+            tmp=Path(temp)/path.name
+            merged.to_feather(tmp)
+            tmp.replace(path)
+        print('Restored exchange bars',pair,kind,len(missing),flush=True)
+
+
 def official_funding(symbol):
     path=EARLY/'funding'/f'{symbol}.json'
     if path.is_file():
@@ -43,6 +105,40 @@ def official_funding(symbol):
     return frame[OHLCV]
 
 
+def complete_marks(futures,pair,symbol):
+    name=stem(pair)
+    prices=pd.DatetimeIndex(pd.read_feather(futures/(name+'-1h-futures.feather'),columns=['date']).date)
+    path=futures/(name+'-1h-mark.feather')
+    marks=pd.read_feather(path)
+    missing=prices.difference(pd.DatetimeIndex(marks.date))
+    if not len(missing):
+        return
+    additions=[]
+    for day in missing.floor('D').unique():
+        record=EARLY/'mark_repairs'/symbol/(day.strftime('%Y-%m-%d')+'.json')
+        if not record.exists():
+            begin=int(day.timestamp()*1000)
+            response=requests.get('https://fapi.binance.com/fapi/v1/markPriceKlines',params=dict(symbol=symbol,
+                interval='1h',startTime=begin,endTime=begin+86400000-1,limit=24),timeout=25)
+            response.raise_for_status()
+            save_json(record,response.json())
+        raw=read_json(record)
+        if not raw:
+            continue
+        df=pd.DataFrame(raw).iloc[:,:6].copy()
+        df.columns=OHLCV
+        df['date']=pd.to_datetime(df.date,unit='ms',utc=True)
+        df[OHLCV[1:]]=df[OHLCV[1:]].astype(float)
+        additions.append(df[df.date.isin(missing)])
+    combined=pd.concat([marks,*additions],ignore_index=True).sort_values('date').reset_index(drop=True)
+    if len(prices.difference(pd.DatetimeIndex(combined.date))) or combined.date.duplicated().any():
+        raise ValueError(f'Official mark candles incomplete for {pair}')
+    with TemporaryDirectory(dir=EARLY) as temp:
+        tmp=Path(temp)/path.name
+        combined.to_feather(tmp)
+        tmp.replace(path)
+
+
 def prepare(source):
     futures = EARLY / 'data' / 'futures'
     futures.mkdir(parents=True, exist_ok=True)
@@ -55,7 +151,7 @@ def prepare(source):
     jobs = {}
     for pair in pairs:
         listing = pd.Timestamp(markets[pair]['info']['onboardDate'],unit='ms',tz='UTC')
-        months = pd.period_range(max(FIRST, listing).strftime('%Y-%m'), '2023-11', freq='M')
+        months = pd.period_range(max(FIRST, listing).strftime('%Y-%m'), (END-pd.Timedelta(days=1)).strftime('%Y-%m'), freq='M')
         months_by_pair[pair] = months
         for month in months:
             key = f"klines/{markets[pair]['id']}/1d/{markets[pair]['id']}-1d-{month}.zip"
@@ -81,7 +177,7 @@ def prepare(source):
         symbol = markets[pair]['id']
         listing = pd.Timestamp(markets[pair]['info']['onboardDate'], unit='ms', tz='UTC')
         q = pd.concat([read_quote(archive / f'klines/{symbol}/1d/{symbol}-1d-{m}.zip') for m in months])
-        quotes[pair] = q[(q.index >= max(FIRST, listing.ceil('D'))) & (q > 0)]
+        quotes[pair] = daily_quotes(symbol,q,max(FIRST,listing.ceil('D')))
         facts = {}
         for kind in ('1m-futures','1h-futures','1h-mark','1h-funding_rate'):
             name = f'{stem(pair)}-{kind}.feather'
@@ -106,22 +202,31 @@ def prepare(source):
                     tmp = Path(temp) / name
                     frame.to_feather(tmp)
                     tmp.replace(target)
+            if kind in ('1m-futures','1h-futures'):
+                restore_traded_days(target,pair,symbol,kind,quotes[pair].index)
             times = pd.read_feather(target, columns=['date']).date
             facts[kind] = dict(first=str(times.iloc[0]), last=str(times.iloc[-1]), rows=len(times), digest=digest(target))
             if kind == '1m-futures':
                 gap = times.diff().dt.total_seconds().dropna()
                 facts[kind]['interior_missing_minutes'] = int((gap/60-1).sum())
                 dest = EARLY / 'minutes' / stem(pair)
-                if not dest.exists():
+                seconds=pd.DatetimeIndex(times).as_unit('s').asi8
+                if not (dest/'time.npy').exists() or not np.array_equal(np.load(dest/'time.npy'),seconds):
                     dest.parent.mkdir(parents=True, exist_ok=True)
                     bars = pd.read_feather(target)
                     with TemporaryDirectory(dir=dest.parent) as tmpdir:
                         bundle=Path(tmpdir)/'bundle'
                         bundle.mkdir()
-                        np.save(bundle/'time.npy',pd.DatetimeIndex(bars.date).as_unit('s').asi8)
+                        np.save(bundle/'time.npy',seconds)
                         np.save(bundle/'ohlcv.npy',np.ascontiguousarray(bars[OHLCV[1:]].to_numpy(dtype=float)))
-                        bundle.rename(dest)
+                        dest.mkdir(exist_ok=True)
+                        (bundle/'ohlcv.npy').replace(dest/'ohlcv.npy')
+                        (bundle/'time.npy').replace(dest/'time.npy')
         # Require mark and funding coverage when futures can be traded.
+        complete_marks(futures,pair,symbol)
+        mark_file=futures/(stem(pair)+'-1h-mark.feather')
+        mark_dates=pd.read_feather(mark_file,columns=['date']).date
+        facts['1h-mark'].update(first=str(mark_dates.iloc[0]),last=str(mark_dates.iloc[-1]),rows=len(mark_dates),digest=digest(mark_file))
         fut = facts['1h-futures']
         for kind in ('1h-mark','1h-funding_rate'):
             if (pd.Timestamp(facts[kind]['last']) < pd.Timestamp(fut['last'])-pd.Timedelta(days=1)
