@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseline": "0ffbeb3",
+  "training": [
+    "2020-12-01",
+    "2023-06-01"
+  ],
+  "calibration": [
+    "2023-06-01",
+    "2023-12-01"
+  ],
+  "develop1": [
+    "2023-12-01",
+    "2024-12-01"
+  ],
+  "develop2": [
+    "2024-12-01",
+    "2025-12-01"
+  ],
+  "main": [
+    "2023-12-01",
+    "2026-12-01"
+  ],
+  "recent": [
+    "2025-12-01",
+    "2026-12-01"
+  ],
+  "external": [
+    "2023-08-01",
+    "2026-08-01"
+  ],
+  "external_rule": "Local Binance USD-M USDT perpetual history, excluding all previous 60 contracts. At least 28 June 2023 days with hourly bars, median daily close-times-base-volume proxy >=5m USDT in June 2023, Binance public metadata and onboarding before June 2023. Sort by SHA256('weakness-short-v2-20261205|'+pair), retain first 40 and alternate into two disjoint baskets of 20. No strategy returns or subsequent asset performance for choosing members. Shared BTC benchmark and common dates, present-day contract availability bias.",
+  "signals": [
+    "break",
+    "retest",
+    "rejection",
+    "union"
+  ],
+  "profiles": [
+    "rule_quick",
+    "model_balanced",
+    "model_selective"
+  ],
+  "exits": {
+    "quick": {
+      "target_R": 0.8,
+      "hours": 36
+    },
+    "wide": {
+      "target_R": 1.5,
+      "hours": 48
+    }
+  },
+  "model": "Single fixed set of three small 16-8 tanh networks, trained on both contract targets from strict minute outcomes net of both fees and recorded funding. No coin identity, no pair-specific threshold, no later fitting. One vote per common timestamp weighted by inverse square root of number of simultaneous signals. Median feature normalization and 1-99% clipping fit on training only. 72h purges before both June and December 2023. Calibration only sets the 65th and 85th score percentiles within each entry family; never calibrate on primary or unseen markets. Model profiles choose the higher predicted expected R of the two exits; score must also be positive.",
+  "development": "12 variants including three semantic entry families and their union. Year 1 native original50: >=24 closed trades, strongest worst 6mo fixed-quantity extra-5bps cash return then annual stressed return minus half hourly drawdown. Carry top four different realized wallets. Year 2 native daily30/40/50 fresh accounts: >=15 trades per pool, rank by worst (stressed net return minus hourly maximum drawdown), then worst stressed return, then mean win rate. Freeze one production profile. Never select by any test results. Do not relax risk limits.",
+  "account": "3000 USDT, one short only, same 1h/real 1m engine, native funding and both 0.08% fees, no position stacking. Same entry gap guard, capacity and initial budget as V1. Additional 0.05% per filled leg on observed path. Reuse exact same baseline ledgers for each main pool. Last year and three-year original pools already examined previously.",
+  "acceptance": "Improvement over V1 requires higher three-year net return and lower/equal max hourly drawdown on each of daily30, daily40 and original50, with >=30 trades and positive extra-5bps performance on each in latest year. Compare full and latest cash, win rates and drawdowns to quality rotation. Promotion over quality requires higher full and latest returns without higher latest DD on each of those three, plus in BOTH unseen pools at least 30 trades, positive extra-5bps net, higher net than V1 and quality and no worse drawdown than quality. Report descriptive paired quarterly block intervals, ablation, cost and market participation. Four smaller static/dynamic and 60 extension reports supplementary."
+}

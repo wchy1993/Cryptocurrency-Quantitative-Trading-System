@@ -1,0 +1,26 @@
+{
+  "control": "Published short consensus_capacity. Independent 3000 USDT wallets, identical fee, funding, hourly signals, actual 1m execution, one short slot, same timerange 20231201-20261201.",
+  "pools": "p30 and p40 are the first 30/40 of the published GUI order. p50 is the exact released list. p60 appends the ten documented replacements from V17's 2026-08-22 sensitivity report. mix30 takes the first 30 of p60 sorted by SHA256('rotation-pools-v1|'+pair). No selection by profitability.",
+  "extra_symbols": [
+    "PORTAL",
+    "ACE",
+    "COW",
+    "BICO",
+    "TUT",
+    "ATOM",
+    "LDO",
+    "TIA",
+    "GALA",
+    "DYDX"
+  ],
+  "reference": "Use all published 50 as observable reference markets regardless of tradable universe. Recompute reference breadth and qualify each tradable asset against the second strongest eligible reference asset. Apply the same convention for the 72h consensus size. No reference-only pair may trade. Fixed reference remains a retrospectively chosen universe.",
+  "variants": [
+    "anchor",
+    "anchor_rebound"
+  ],
+  "rebound": "Second preregistered candidate additionally skips new shorts when both BTC and ETH have closed above their individual 21h EMAs. Native stop/target/sizing cost denominator unchanged.",
+  "development": "Use only trades closed strictly before 2025-12-01 (24 months), p30/p40/p50 only. Choose candidate maximizing the minimum of the three mean net R after an extra 5 bps per fill, with at least 30 closed trades in each development pool. Exact tie goes to anchor. Report both candidates in development and freeze one before reading candidate holdout or p60/mix30 performance.",
+  "holdout": "2025-12-01 to 2026-12-01, 12 months. Show all five pools under original and chosen candidate, actual count/wins/net return, equal-risk expectancy, hourly MTM drawdown, half-years, cost stress and volume. Pools overlap. Baseline p50 full return was known from earlier audit; new variants were not. Do not retune to these results.",
+  "acceptance": "For a robust upgrade require positive stressed mean R and positive net account return in every evaluation pool in the last year, at least 15 test trades per pool and increased worst-pool stressed expectancy versus original without higher worst hourly drawdown. Otherwise report tradeoffs and keep the release default.",
+  "source": "Extra 10 from breakout_v17_grid_v16_universe_sensitivity_vs_v16_grid_v15_20260822.md, groups B and C. Exact user's alternative pool constituents/order not supplied."
+}

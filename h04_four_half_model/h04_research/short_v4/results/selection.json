@@ -1,0 +1,197 @@
+{
+  "rule": {
+    "name": "lock_cap",
+    "minutes": 5,
+    "activate": 1.5,
+    "keep": 0.5,
+    "target": 4,
+    "fail_hours": 0,
+    "fail_atr": 0,
+    "step_atr": 0,
+    "step_keep": 0
+  },
+  "development": [
+    {
+      "name": "lock_cap",
+      "wins_risk": 2,
+      "wins": 2,
+      "worst": -10.549994751979664,
+      "median": -2.544852676928565,
+      "comparisons": [
+        {
+          "pool": "fixed50",
+          "from_utc": "2023-12-01 00:00:00+00:00",
+          "return_difference": -1.8850738974524717,
+          "dd_difference": 0.15710380569516857
+        },
+        {
+          "pool": "fixed50",
+          "from_utc": "2024-06-01 00:00:00+00:00",
+          "return_difference": -2.9794002677133724,
+          "dd_difference": -0.85362040517587
+        },
+        {
+          "pool": "fixed50",
+          "from_utc": "2024-12-01 00:00:00+00:00",
+          "return_difference": -2.1103050861437573,
+          "dd_difference": -0.9330142218165749
+        },
+        {
+          "pool": "fixed50",
+          "from_utc": "2025-06-01 00:00:00+00:00",
+          "return_difference": -10.549994751979664,
+          "dd_difference": 2.071933941986936
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2023-12-01 00:00:00+00:00",
+          "return_difference": 1.2018832012899558,
+          "dd_difference": -1.4994196760683804
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2024-06-01 00:00:00+00:00",
+          "return_difference": 5.505965544420388,
+          "dd_difference": -2.0157382925893748
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2024-12-01 00:00:00+00:00",
+          "return_difference": -8.947487721738078,
+          "dd_difference": -0.035681126218800596
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2025-06-01 00:00:00+00:00",
+          "return_difference": -6.819754927005527,
+          "dd_difference": 2.749649035064749
+        }
+      ]
+    },
+    {
+      "name": "cap_failure",
+      "wins_risk": 2,
+      "wins": 2,
+      "worst": -15.058375339828434,
+      "median": -4.281394135945277,
+      "comparisons": [
+        {
+          "pool": "fixed50",
+          "from_utc": "2023-12-01 00:00:00+00:00",
+          "return_difference": 2.3956323681646463,
+          "dd_difference": -1.142017030794174
+        },
+        {
+          "pool": "fixed50",
+          "from_utc": "2024-06-01 00:00:00+00:00",
+          "return_difference": -1.2969064044700662,
+          "dd_difference": -0.5624263214149545
+        },
+        {
+          "pool": "fixed50",
+          "from_utc": "2024-12-01 00:00:00+00:00",
+          "return_difference": -13.029617609454556,
+          "dd_difference": -0.6255270433430771
+        },
+        {
+          "pool": "fixed50",
+          "from_utc": "2025-06-01 00:00:00+00:00",
+          "return_difference": -8.316136614215687,
+          "dd_difference": 0.8599697198197758
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2023-12-01 00:00:00+00:00",
+          "return_difference": -2.7480598262748845,
+          "dd_difference": -1.2015775607536412
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2024-06-01 00:00:00+00:00",
+          "return_difference": 2.697806273651737,
+          "dd_difference": -2.9495278595331964
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2024-12-01 00:00:00+00:00",
+          "return_difference": -15.058375339828434,
+          "dd_difference": 0.0235844891340653
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2025-06-01 00:00:00+00:00",
+          "return_difference": -5.8147284456156685,
+          "dd_difference": 2.070053842577856
+        }
+      ]
+    },
+    {
+      "name": "cap5",
+      "wins_risk": 1,
+      "wins": 2,
+      "worst": -7.46763122953109,
+      "median": -3.1203027856084473,
+      "comparisons": [
+        {
+          "pool": "fixed50",
+          "from_utc": "2023-12-01 00:00:00+00:00",
+          "return_difference": -3.0066921706918714,
+          "dd_difference": 0.07307237693078239
+        },
+        {
+          "pool": "fixed50",
+          "from_utc": "2024-06-01 00:00:00+00:00",
+          "return_difference": 0.49359314058379233,
+          "dd_difference": 0.2909377043621264
+        },
+        {
+          "pool": "fixed50",
+          "from_utc": "2024-12-01 00:00:00+00:00",
+          "return_difference": -5.239740881492125,
+          "dd_difference": -0.10748162247201654
+        },
+        {
+          "pool": "fixed50",
+          "from_utc": "2025-06-01 00:00:00+00:00",
+          "return_difference": -3.6386770576973704,
+          "dd_difference": 0.09936920725306386
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2023-12-01 00:00:00+00:00",
+          "return_difference": -2.148995719961233,
+          "dd_difference": 0.054772038875961826
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2024-06-01 00:00:00+00:00",
+          "return_difference": 4.808148982976245,
+          "dd_difference": -1.0123943721511814
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2024-12-01 00:00:00+00:00",
+          "return_difference": -7.46763122953109,
+          "dd_difference": -0.08363312402307477
+        },
+        {
+          "pool": "daily30",
+          "from_utc": "2025-06-01 00:00:00+00:00",
+          "return_difference": -3.233913400525023,
+          "dd_difference": -0.0041416798427391655
+        }
+      ]
+    }
+  ],
+  "engine": {
+    "rotation_short_exit_v4.py": "186970d1cc997d2482a593726f346c221a97f6bef216a6d4d8f6f4e177cc9d71",
+    "plan.json": "0bebd161397f9cb2ba1d388853d6f12686602b66efcca9662f71d33e22de7ad8",
+    "menu.json": "4928171db50447e1a3c1dd51733a30502fa522827fc741a63834266b8cb9bef9",
+    "RotationV4Research.py": "d409328d0831bdb83085c99ed807fc0f21d7e7f0b9a52cda6b621a03afdc6a53",
+    "RotationV4Portfolio.py": "cac07cf9163452135cfdf0f7f5e0ff7beff77e47717dd39373a9fd74e3cbbaf3",
+    "execution.py": "490334a1afb960299f213ace910fcd5c68111d8c59c7453551a2a70dbeeb6797",
+    "wallet4.py": "f2836ef445cf47aad9171c375a7ad9199b0ab94076b80a6f9ccb3553ceb007aa"
+  },
+  "screen_sha256": "37e201ac6c685b44493c4ed192125f32cee03a9191a414eab4a6c36c2e9a4385",
+  "selection_code": "ff662d3057f5b89b781e70b34c1ef25be41fff12aab1a66ae7d2e4a721dce246"
+}

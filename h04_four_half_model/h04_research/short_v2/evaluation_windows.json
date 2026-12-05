@@ -1,0 +1,16 @@
+{
+  "data_coverage": [
+    "2023-08-01",
+    "2026-08-01"
+  ],
+  "external": [
+    "2023-12-01",
+    "2026-08-01"
+  ],
+  "forward": [
+    "2025-12-01",
+    "2026-08-01"
+  ],
+  "reason": "Set before opening any external-wallet outcome. August–November 2023 predates completion of model-score calibration. Begin the external transfer test only in December 2023 with 3000 USDT. The earlier portion overlaps final policy selection on other coins. Also fund fresh wallets separately after the December 2025 selection boundary. Report both disjoint pools in both periods, with 30 trades required for the original 32-month transfer tests. Treat the shorter windows descriptively and require a positive extra-5bps result in each for promotion.",
+  "ablation": "On the same second development year and daily 30/40/50 pools, replay the chosen signal with learned filtering and adaptive targets switched off (quick exit). If the pure-rule profile wins, use the balanced learned alternative as the comparator. Never feed these additional comparisons back into the frozen choice."
+}

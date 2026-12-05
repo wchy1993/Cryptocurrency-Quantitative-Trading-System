@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "development_1": [
+    "2023-12-01",
+    "2024-12-01"
+  ],
+  "development_2": [
+    "2024-12-01",
+    "2025-12-01"
+  ],
+  "recent_test": [
+    "2025-12-01",
+    "2026-12-01"
+  ],
+  "external_time": [
+    "2021-12-01",
+    "2023-12-01"
+  ],
+  "main_history": [
+    "2023-12-01",
+    "2026-12-01"
+  ],
+  "setups": [
+    "failed_high",
+    "pump_unwind",
+    "crowded_unwind",
+    "bear_retest",
+    "down_break",
+    "compression",
+    "impulse_break"
+  ],
+  "exits": [
+    "bracket",
+    "channel"
+  ],
+  "rules": {
+    "failed_high": "A new 72h high that closes back below the previous high, as a red candle in the bottom 40% of its range, after a four-prior-ATR rise from the previous 24h low.",
+    "pump_unwind": "Following a rise of at least 12% from the prior 72h low to the prior 12h high, close breaks the previous 6h low for the first hour of the break.",
+    "crowded_unwind": "Latest settled funding at least +0.05% per fixing and no more than 12h old, followed by the same fresh 6h breakdown.",
+    "bear_retest": "BTC below its 168h mean, coin's 48h mean below its 168h mean, rebound touching the 48h mean during the prior eight hours, followed by a fresh break below the previous 3h low.",
+    "down_break": "BTC and coin each close below their own 168h means, and the coin freshly closes below its previous 24h low.",
+    "compression": "Previous 24h high-low width at most 80% of its seven-day rolling median, 48h mean below 168h mean, fresh 24h breakdown with base volume at least 1.25x its prior 24h median.",
+    "impulse_break": "Fresh close below the previous 168h low, volume 2x its prior 24h median, close in bottom quarter of range, and weaker 24h return than BTC.",
+    "bracket": "Gross price target 1.5 times the entry stop distance. After 48h close any remaining position.",
+    "channel": "Close at the next hourly open after a close above its prior 24h high, or after 72h. No fixed profit target."
+  },
+  "common": "One short only, no averaging or pyramiding. At least 720 observed hourly candles, trailing 24h dollar-turnover proxy >=5m, 1h signals. Stop distance 2.5 times trailing Wilder ATR24 / signal close clamped to 1.2%-6%. Risk 1.5% of tradable equity inclusive of both 8bps fees at stop, gross notional <=1x tradable equity, <=5% of trailing 24h average minute quote turnover and <=2.5% of previous completed hour average minute turnover. Same max leverage 10, 3000 USDT, 1m fills, historical funding. Max execution gap 0.5 ATR. No symbol-specific parameters. Standard engine whitelist order for coincident signals. No increase to original budgets to beat the control.",
+  "selection": "14 strategies in development year 1, fixed original 50. Rank by worst 6mo extra-5bps/fill fixed-quantity cash return, then annual stressed return, at least 25 closed trades/year. Keep the best three distinct entry families (one exit each). On development year 2 run those three on daily 30/40/50 independently. Choose a single system maximizing minimum cash return after the same cost stress, then mean across pools, candidates with at least 15 trades in each first. If none adequately sampled, mark exploratory and carry the leader only for diagnosis. All comparisons use the native minute engine. No selection using the last year, fixed small pools, 60, or the earlier two years.",
+  "acceptance": "Require higher 3y net return than quality rotation on release 50, positive net cash and positive fixed-path extra-5bps returns on each core pool (fixed and daily 30/40/50) in the last year, higher net return than baseline on every core pool, at least 20 closed test trades per core pool and no greater worst core hourly drawdown. On the separate 2021-12..2023-11 two-year history, higher net return vs original and positive stressed return on available 50-reserve and daily top30, with at least 20 trades each. Report win rates, 60 expansion, paired 3-month block uncertainty, costs, concentration and observed execution capacity separately. Even a pass cannot prove future profitability. The recent baseline and its universe were previously seen. The older test is backwards in calendar time and the reserve still has survivor bias."
+}

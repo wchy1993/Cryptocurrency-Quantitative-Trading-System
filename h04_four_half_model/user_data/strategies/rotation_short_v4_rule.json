@@ -1,0 +1,11 @@
+{
+  "name": "lock_cap",
+  "minutes": 5,
+  "activate": 1.5,
+  "keep": 0.5,
+  "target": 4,
+  "fail_hours": 0,
+  "fail_atr": 0,
+  "step_atr": 0,
+  "step_keep": 0
+}

@@ -1,0 +1,4 @@
+{
+  "setup": "impulse_break",
+  "exit": "bracket"
+}

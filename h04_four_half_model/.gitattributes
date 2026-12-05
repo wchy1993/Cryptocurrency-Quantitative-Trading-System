@@ -1,0 +1,4 @@
+* -text
+*.feather binary
+*.parquet binary
+*.png binary
