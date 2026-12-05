@@ -1,0 +1,134 @@
+{
+  "all": [
+    {
+      "scope": "break",
+      "profile": "rule_quick",
+      "trades": 174,
+      "worst_half": 8.88775130744786,
+      "annual_score": 13.162782962422787,
+      "ledger": "d97c109991fcfc5f9cde58d39c6a2fdf6eabf7ae8ef1a2f137f157b9b83186c2"
+    },
+    {
+      "scope": "rejection",
+      "profile": "model_selective",
+      "trades": 121,
+      "worst_half": 8.67490873174018,
+      "annual_score": 22.27536028108685,
+      "ledger": "8c1cb96c0ffe569cf9d60453d80d63d1ecaf80fa47540b6255146271eecd8157"
+    },
+    {
+      "scope": "union",
+      "profile": "model_selective",
+      "trades": 160,
+      "worst_half": 7.109667210758419,
+      "annual_score": 15.911850750032903,
+      "ledger": "e2c6887409d610f91b36e2bd30676fe895fed5763b7587952c078bdb02019119"
+    },
+    {
+      "scope": "retest",
+      "profile": "model_selective",
+      "trades": 139,
+      "worst_half": 4.003411529822527,
+      "annual_score": 12.82020408644713,
+      "ledger": "c45060689f70defd40092d14fd4adf31a97baac79e808b2cc8a8883c82d24b33"
+    },
+    {
+      "scope": "rejection",
+      "profile": "model_balanced",
+      "trades": 220,
+      "worst_half": 2.574945389774777,
+      "annual_score": 16.874553348199917,
+      "ledger": "ab8d91da216523963211bbc7846691d0e95a466f8475d10058608a3f8759d951"
+    },
+    {
+      "scope": "break",
+      "profile": "model_balanced",
+      "trades": 47,
+      "worst_half": -1.1960134704965344,
+      "annual_score": -2.349653226312622,
+      "ledger": "1142f3b08ef59550a6a2e46f3e54861ec73ca603e0dccee7dc8b6f5263319834"
+    },
+    {
+      "scope": "break",
+      "profile": "model_selective",
+      "trades": 25,
+      "worst_half": -2.160450336101558,
+      "annual_score": -0.7865418637441011,
+      "ledger": "89e56bf486696b5f3b7477e1ac643fd2e30bd1ae06a336d76ccfa5a100eb1cf2"
+    },
+    {
+      "scope": "retest",
+      "profile": "model_balanced",
+      "trades": 210,
+      "worst_half": -7.10083152081518,
+      "annual_score": 0.1611970808846248,
+      "ledger": "2eed9457267545fc03ffa7e1451be2350e9680d12ad7439233be1d0846749a24"
+    },
+    {
+      "scope": "retest",
+      "profile": "rule_quick",
+      "trades": 468,
+      "worst_half": -15.26978551642762,
+      "annual_score": -35.53101652025787,
+      "ledger": "93ce1c85ed7298ae09d6ef71687d5fa105ee26f0fd8ac5fc1f7bac50011bd6fe"
+    },
+    {
+      "scope": "union",
+      "profile": "model_balanced",
+      "trades": 249,
+      "worst_half": -18.346740214677247,
+      "annual_score": 0.5603828393876107,
+      "ledger": "d72cb63522db6376f215505d913e4b58e5d40e4fb570cedb3b12d8bc7e7d82dc"
+    },
+    {
+      "scope": "union",
+      "profile": "rule_quick",
+      "trades": 595,
+      "worst_half": -31.459334164080797,
+      "annual_score": -71.13371246571742,
+      "ledger": "612165059dfeaf1eb503631c4b6da2cbaa55486e418c9f2d441878835c919608"
+    },
+    {
+      "scope": "rejection",
+      "profile": "rule_quick",
+      "trades": 425,
+      "worst_half": -35.36602492522447,
+      "annual_score": -59.820249699223325,
+      "ledger": "7d4306b7538d93a0526cf9e64e84eda61dd5eedcbad94ebc881c7cf2b5742807"
+    }
+  ],
+  "finalists": [
+    {
+      "scope": "break",
+      "profile": "rule_quick",
+      "trades": 174,
+      "worst_half": 8.88775130744786,
+      "annual_score": 13.162782962422787,
+      "ledger": "d97c109991fcfc5f9cde58d39c6a2fdf6eabf7ae8ef1a2f137f157b9b83186c2"
+    },
+    {
+      "scope": "rejection",
+      "profile": "model_selective",
+      "trades": 121,
+      "worst_half": 8.67490873174018,
+      "annual_score": 22.27536028108685,
+      "ledger": "8c1cb96c0ffe569cf9d60453d80d63d1ecaf80fa47540b6255146271eecd8157"
+    },
+    {
+      "scope": "union",
+      "profile": "model_selective",
+      "trades": 160,
+      "worst_half": 7.109667210758419,
+      "annual_score": 15.911850750032903,
+      "ledger": "e2c6887409d610f91b36e2bd30676fe895fed5763b7587952c078bdb02019119"
+    },
+    {
+      "scope": "retest",
+      "profile": "model_selective",
+      "trades": 139,
+      "worst_half": 4.003411529822527,
+      "annual_score": 12.82020408644713,
+      "ledger": "c45060689f70defd40092d14fd4adf31a97baac79e808b2cc8a8883c82d24b33"
+    }
+  ]
+}

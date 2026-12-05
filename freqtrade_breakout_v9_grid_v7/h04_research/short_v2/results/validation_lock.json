@@ -1,0 +1,16 @@
+{
+  "chosen": {
+    "scope": "rejection",
+    "profile": "model_selective"
+  },
+  "choice": "9b54b0c7a141905d69798c6c4576b8db33c9891b77fb98d3ff6e7bd8add45e31",
+  "selection": "db3527cb8cf733fc9455f2feded5d612efac0da56ec38e1414b85e0741c198fd",
+  "model": "6de9bfe6e8f5a67366f4fcb6342162fadb7f9a13fe45a0699712f429e54f738e",
+  "v1_source": "bef1cbe39bad9b127b4bad39e824dab0ff386ded80138ac2ff4be0de2d7ff6bf",
+  "source": "d92fa3732a7ed7bd2bc7abfb1fa6fac56996bccc25216d8d6308b71c8aaa3b11",
+  "wallet": "bd5214d44f60f13bb61724175b9c8331736b26503cdb57432bde114707db1fdb",
+  "window_addendum": "24713cd8a32d438cff47980848d4d4425958f16d1d1ed27a2b196f581408e31a",
+  "external_manifest": "6db400c285dff3a31558788d2c57958beb9c4b40df8da9491910cf619b4422cf",
+  "benchmark": "6718a7ae3bef275d19aa85044d43419f772b39a0b0b40fa9b2180fee4c3fd4b2",
+  "membership": "1adb831635062429d0f1d7baa0e2e42821a49e1b1cf307ca0193a7e6615cd5ad"
+}

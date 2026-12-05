@@ -1,0 +1,7 @@
+{
+  "same_model_sha256": "6de9bfe6e8f5a67366f4fcb6342162fadb7f9a13fe45a0699712f429e54f738e",
+  "seconds_fit_only": 7.78,
+  "training_events_sha256": "8d41df0c3339008ef082ec717a66619a1f7b8b09f792eb2ff968832cb8d558e3",
+  "device": "CPU",
+  "torch": "2.11.0+cu130"
+}
