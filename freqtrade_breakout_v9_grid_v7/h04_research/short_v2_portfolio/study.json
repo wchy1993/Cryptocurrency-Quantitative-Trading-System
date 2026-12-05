@@ -1,0 +1,14 @@
+{
+  "control_release": "a42ce2828c591af5333a871fa4d7e1f44b09d01f",
+  "short_revision": "76c14e2",
+  "shared_helpers_at_short_revision": {
+    "archives.py": "5bdf50c3ccd3c21d4681a76907b159c192e60b2b744ab47a606484cc30b12a52",
+    "audit.py": "f6cbdb8622af5a203368099ca40e6786f5e936b602cdc3467878d4eb33dfc94c"
+  },
+  "period_utc": ["2023-12-01", "2026-12-01"],
+  "annual_boundaries_utc": ["2023-12-01", "2024-12-01", "2025-12-01", "2026-12-01"],
+  "basket": "Original published fixed 50, native shared portfolio pair ordering",
+  "account": "Each portfolio starts at 3000 USDT, compounds continuously, four concurrent trades maximum, one short-sleeve slot, 1h signals and real 1m execution, 0.0008 fee per fill, native funding",
+  "change": "Replace the short rotation signal, sizing, stop, target and timeout with the frozen rejection/model_selective V2. Retain the portfolio collision order, available margin, actual-market-quantity and liquidation checks, H04 handoffs and Recovery watchlist timing. The watchlist reads V2 signals. Simultaneous V2 offers follow the native portfolio pair order.",
+  "comparison": "Compare net ending equity, hourly max drawdown, after-cost win rate, profit factor and each nonoverlapping 12-month period. Attribute shared-wallet cash by sleeve. Verify the released control against its archived fills, portfolio limits, V2 stops and raw signals. Count fills above actual minute volume. All three years are historical, with V2 profile selection on the first two years."
+}
