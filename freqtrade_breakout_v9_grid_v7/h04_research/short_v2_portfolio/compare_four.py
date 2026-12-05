@@ -1,4 +1,6 @@
 """Settle the two wallets from fills, measure shared-account interactions and compare execution capacity."""
+import sys
+
 import numpy as np
 import pandas as pd
 
@@ -6,6 +8,10 @@ from replay_four import CONTROL, HERE, ORIGINAL, PERIOD, RESULTS, ROOT, STORE, d
 from verify_four import BEGIN, END, check_configuration, check_control, check_market_files, check_mapped_minutes, check_positions, check_short_trades, check_signals, load_ledger
 from audit import hourly_equity, period_metrics
 from compare import volume_participation
+from mapped_minutes import MappedMinutes, prepare_cache
+
+sys.path.append(str(HERE.parent / 'standalone_short'))
+from accounting import observed_capacity
 
 
 def order_notionals(trades):
@@ -91,6 +97,15 @@ def execution_capacity(original, replacement):
         for i,bucket in enumerate(buckets):
             books[f'{side}_year_{i+1}'] = pd.DataFrame(bucket.items(),columns=['pair','orders'])
     stats = volume_participation(books)
+    tape = MappedMinutes(prepare_cache())
+    for label in ('original','v2','quality_short','v2_short'):
+        individual = observed_capacity(books[label],tape)
+        current = stats[label]
+        if (individual['minutes'],individual['above100'],individual['zero_volume']) != (
+                current['filled_market_minutes'],current['above_100pct'],current['zero_volume']):
+            raise ValueError('Per-trade capacity check and portfolio volume audit disagree')
+        current.update(affected_trades=individual['affected_trades'],
+                       affected_trade_net_usdt=individual['affected_trade_net_usdt'])
     for side in ('original','v2'):
         for metric in ('filled_market_minutes','above_100pct','zero_volume'):
             if sum(stats[f'{side}_year_{i}'][metric] for i in (1,2,3)) != stats[side][metric]:

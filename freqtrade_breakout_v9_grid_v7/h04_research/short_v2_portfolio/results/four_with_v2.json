@@ -1,0 +1,20 @@
+{
+  "initial": 3000.0,
+  "final": 2423525.7628816804,
+  "timerange": "20231201-20261201",
+  "trades": 2117,
+  "trades_sha256": "45fc6ff1d05b83b75904f9069132c6c3cd48056193280e8519395851c344cf53",
+  "signatures": {
+    "short_model": "6de9bfe6e8f5a67366f4fcb6342162fadb7f9a13fe45a0699712f429e54f738e",
+    "short_rule": "9b54b0c7a141905d69798c6c4576b8db33c9891b77fb98d3ff6e7bd8add45e31",
+    "short_code": "d92fa3732a7ed7bd2bc7abfb1fa6fac56996bccc25216d8d6308b71c8aaa3b11",
+    "short_parent": "bef1cbe39bad9b127b4bad39e824dab0ff386ded80138ac2ff4be0de2d7ff6bf",
+    "shared_inputs": "e44e8d086657a15c390bd91c9c8dee804321a8bd9f422193e7732c1368e2547d",
+    "economics": "752530076928067029d10b311a1ad0cda2283d96b62a727c5f2d617c5aec1cc8",
+    "integration": "88c66c3de4ea953d419fa5befd15f66f79c840b19019ffb42b1f9dd80219089a",
+    "engine": "44410d1326f7647144973a3cc94946cfed1a2e178df7cb7e091d6845f5737197",
+    "parent": "2842a9d4bbb6683907cfc63f10af83dee265c24293859ad4271cac3a4931a64e",
+    "cache_adapter": "baa507e7616c58672ae1c6b78319c13772fb8caf50389e10925ad8a5b847e553"
+  },
+  "directory": "research/h04_deep/short_v2_portfolio/four_with_v2_eswn7skr"
+}

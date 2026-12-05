@@ -76,6 +76,10 @@ def render():
     write = paragraphs.append
     write(f'**按这三年的净收益，{winner}领先。** 从相同的 3,000 USDT 起步，原组合收于 {A["end_equity"]:,.2f} USDT，替换组合收于 {B["end_equity"]:,.2f} USDT。'
           f'替换后期末资金相对原版变化 {pct(rel["relative_growth_pct"],True)}，小时最大回撤变化 {diff_dd:+.2f} 个百分点，胜率变化 {diff_hit:+.2f} 个百分点。')
+    if diff_dd > 0 and diff_hit < 0 and b['annual'][-1]['return_pct'] < a['annual'][-1]['return_pct']:
+        write(f'**以稳定性和胜率为标准，保留原四策略作为基线。** 替换版在 36 个月中跑赢 {rel["outperforming_months"]} 个月，'
+              f'最后一年的净收益为 {pct(b["annual"][-1]["return_pct"],True)}，原版为 {pct(a["annual"][-1]["return_pct"],True)}。'
+              'V2 的做空成交更符合市场容量，两套组合的三年复投金额都受到模拟超量成交影响。')
     write('回测从 2023-12-01 至 2026-11-30，均为 UTC。双方使用发布版原 50 币，四个模块共享钱包，连续复投，最多同时持有四笔逐仓仓位。使用 1 小时收盘信号及真实 1 分钟行情撮合，每个成交方向收 0.08% 手续费并计入历史资金费。原组合的 H04、回踩 V2 和 Recovery 在双方沿用同一套代码。质量轮动原有的做空名额交给冲高回落 V2。')
     write('## 组合整体结果')
     write(table(('指标','原四策略 · 质量轮动','四策略 · 做空 V2'),[
@@ -128,6 +132,11 @@ def render():
         (label,caps[s]['filled_market_minutes'],caps[s]['above_100pct'],caps[s]['zero_volume'])
         for label,s in [('原组合全部成交','original'),('替换组合全部成交','v2'),('原组合内的质量轮动','quality_short'),('替换组合内的做空 V2','v2_short')]]))
     write('逐币逐分钟合并该账户所有成交后，与币安同一分钟实际成交量对照。超过整分钟市场总量的订单无法按回放中的数量在该分钟全部成交。这个问题在连续复投的大账户阶段尤其重要。')
+    old_cap, new_cap = caps['quality_short'], caps['v2_short']
+    marked = old_cap['affected_trade_net_usdt']
+    write(f'质量轮动共有 {old_cap["affected_trades"]} 笔交易的开仓或平仓涉及超量分钟，这批交易贡献 {marked:+,.2f} USDT。'
+          f'其余 {a["sleeves"]["Short rotation"]["trades"]-old_cap["affected_trades"]} 笔在原账本中合计 {a["sleeves"]["Short rotation"]["pnl"]-marked:+,.2f} USDT。'
+          f'替换后的 V2 做空有 {new_cap["affected_trades"]} 笔涉及超量分钟。以上按原账本归因，真实限量成交会改变资金和后续开仓。')
     capacity_years = []
     for i in range(1,4):
         pair = [caps[f'{s}_year_{i}'] for s in ('original','v2')]
@@ -145,6 +154,7 @@ def render():
     if u['fills_above_budget_after_price_rounding']:
         write(f'止损价取至合约最小价格单位后，{u["fills_above_budget_after_price_rounding"]} 笔的初始风险略高于 1.5%。')
     write('本次使用上轮冻结的 V2 权重和原发布的 50 币名单，两个账户均为历史重建回测。这三年包含 V2 用于筛选入场规则的前两年，发布名单本身也带有事后选币影响。')
+    write('与策略和研究框架有关的 125 项 Windows 兼容测试通过。原发行版有五个运行测试模块依赖 POSIX 文件锁，本机 Windows 无法加载。')
     write(f'[替换版研究策略]({study}/H04ShortV2Portfolio.py) · [复跑脚本]({study}/replay_four.py) · [完整比较数据]({evidence}/comparison.json) · '
           f'[原组合逐笔账本]({old_path.relative_to(report.parent).as_posix()}) · [替换组合逐笔账本]({new_path.relative_to(report.parent).as_posix()})')
     report.write_text('\n\n'.join(paragraphs)+'\n',encoding='utf-8')
