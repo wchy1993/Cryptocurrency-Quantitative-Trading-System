@@ -12,6 +12,7 @@ from freqtrade.resolvers import StrategyResolver
 from ccxt import TICK_SIZE
 
 from common import PROJECT, REFERENCE, STRATEGY, read_json
+from accounting import confirm_native_stop
 import sys
 sys.path.insert(0,str(STRATEGY.parent))
 from ConfirmedWeaknessShort import ConfirmedWeaknessShort, entry_signal, plan
@@ -108,3 +109,11 @@ def test_native_engine_persists_the_exact_post_fill_stop(monkeypatch):
     assert trade.stop_loss==103.
     actual.ft_stoploss_adjust(98.,trade,now+timedelta(minutes=1),.19,0)
     assert trade.stop_loss==103.
+
+
+def test_ledger_stop_rounding_and_fallback_rejection():
+    ledger=SimpleNamespace(pair='SOL/USDT:USDT',open_date='2024-08-07',open_rate=153.17,stop_loss_abs=162.35)
+    confirm_native_stop(ledger,153.173,.06,.01)
+    ledger.stop_loss_abs=163.12
+    with pytest.raises(ValueError,match='Native stop differs'):
+        confirm_native_stop(ledger,153.173,.06,.01)

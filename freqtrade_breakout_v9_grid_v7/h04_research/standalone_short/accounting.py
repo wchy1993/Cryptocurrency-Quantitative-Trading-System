@@ -39,6 +39,16 @@ def observed_capacity(trades, minutes):
                 affected_trade_net_usdt=float(trades.loc[list(over),'profit_abs'].sum()) if over else 0.)
 
 
+def confirm_native_stop(trade,entry_price,distance,tick):
+    # The exchange snapshot can have a coarser tick than historical fills.
+    # Native LocalTrade rounds its average entry, floors a short stop, and
+    # can reapply the after-fill stop ratio once to the rounded open rate.
+    target=trade.open_rate*(1+distance)
+    recalculated=target*trade.open_rate/entry_price
+    if not any(-1e-5<=(value-trade.stop_loss_abs)/tick<=1.00001 for value in (target,recalculated)):
+        raise ValueError(f'Native stop differs from planned absolute stop for {trade.pair} at {trade.open_date}')
+
+
 def account(folder, data_dir, start, end, control):
     trades=pd.read_parquet(folder/'trades.parquet')
     if trades.empty:
@@ -68,8 +78,7 @@ def account(folder, data_dir, start, end, control):
                 if not np.isclose(size,exit_['amount']) or not t.stop_loss_abs>price:
                     raise ValueError('Missing executable stop or unbalanced quantity')
                 tick=markets[t.pair]['precision']['price']
-                if abs(t.stop_loss_abs-price*(1+distance))>tick*1.00001:
-                    raise ValueError(f'Native stop differs from planned absolute stop for {t.pair} at {t.open_date}')
+                confirm_native_stop(t,price,distance,tick)
                 risks.append(size*price*(distance+t.fee_open+(1+distance)*t.fee_close))
                 notionals.append(size*price+exit_['amount']*exit_['safe_price'])
             trades['risk_usdt']=risks

@@ -1,5 +1,6 @@
 """Paths and shared backtest inputs for the independent short system."""
 from pathlib import Path
+import json
 import sys
 
 import pandas as pd
@@ -8,7 +9,7 @@ HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[1]
 POOL = HERE.parent / 'rotation_pools'
 sys.path[:0] = [str(POOL / 'turnover'), str(POOL)]
-from turnover_inputs import ALL, BASE, CANDLES, MARKETS, REFERENCE, ROOT as POOL_DATA, digest, read_json, save_json
+from turnover_inputs import ALL, BASE, CANDLES, MARKETS, REFERENCE, ROOT as POOL_DATA, digest, read_json
 from inputs import WORK as POOL_WORK, stem
 from mapped_minutes import MappedMinutes
 
@@ -17,6 +18,13 @@ RESULTS = HERE / 'results'
 EARLY = WORK / 'early'
 STRATEGY = PROJECT / 'user_data' / 'strategies' / 'ConfirmedWeaknessShort.py'
 PROTOCOL = read_json(HERE / 'protocol.json')
+
+
+def save_json(path, value):
+    # Preserve the byte hashes of the original Windows study on every platform.
+    path.parent.mkdir(parents=True,exist_ok=True)
+    body=json.dumps(value,indent=2,ensure_ascii=False,allow_nan=False)+'\n'
+    path.write_text(body,encoding='utf-8',newline='\r\n')
 
 
 def utc(date):
