@@ -1,0 +1,13 @@
+{
+  "threshold": 0.003,
+  "hours": 3,
+  "train_end_exclusive": "2026-01-01",
+  "validation": "987ac521c06def9cb073fc93610e5d893acf9847a82951a89fc95eade3bc9449",
+  "sources": {
+    "BasisOnly.py": "0bd45708c195caa9e8bceab7071c304e50ed62b32f8b3323594b450114d4903b",
+    "basis.py": "21b36494bd93f592486d3959aa7038fd68c82fbff546dc740a5eb21dae005a36",
+    "basis_plan.json": "99ebf2dd00067a73234498096250acb450edcea29c6094f74777b3849ba77ff5",
+    "basis_development.py": "933a1b8d88378ec21405d381f4a1e1dd4ce5eb7b716418385219e8bfc021d171",
+    "development.py": "4a8c6cd974c1c9b03c21c8ee909caf01aa8dbe7dddad141b65a8cb8e66c2a373"
+  }
+}
