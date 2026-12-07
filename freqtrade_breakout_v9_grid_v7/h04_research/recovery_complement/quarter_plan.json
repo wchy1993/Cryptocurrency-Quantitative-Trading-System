@@ -1,0 +1,6 @@
+{
+  "reason": "The hourly development nominee traded 249 and 102 times in 2024 and 2025; the retained Recovery made roughly 350 trades a year. Check whether observing the same structural edge more frequently improves coverage. Registered before inspecting either candidate's 2026 result.",
+  "data": "Published Binance USD-M 15m mark kline monthly archives with official SHA-256, matched on identical UTC open timestamps with 15m perpetual candles. No realized next funding as an input.",
+  "fixed_rule": "Same 0.30% closed-bar absolute disparity; require at least 0.26% still available at the tradable entry price. One slot, biggest discrepancy first, same risk and hourly ATR as incumbent comparison. Exit at a 15m close whose signed gap to the mark is <=0.05%, at a two-hourly-ATR stop or target, or after 3 hours. No new threshold search.",
+  "confirmation": "First replay 2024 and 2025; publish 2026 only after the rule is frozen. Compare both official costs and apply the same shadow-quiet gate to the old sleeve and nominated candidate. Explicitly check one-minute entry latency at the next actual quote."
+}
