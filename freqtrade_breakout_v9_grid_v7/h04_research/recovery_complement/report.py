@@ -30,12 +30,17 @@ def chart(models):
     plt.rcParams['axes.unicode_minus'] = False
     fig, axes = plt.subplots(2,1,figsize=(11.5,7.7),sharex=True,layout='constrained')
     colors=['#596579','#126b80','#a35219','#46783e']
-    for ax, quiet, title in zip(axes, ('','_quiet'), ('独立账户，可以在任一合格时点入场','独立账户，只在另外三策略空闲时入场'),strict=True):
+    for ax, quiet, title in zip(axes, ('','_quiet'), ('独立账户，可以在任一合格时点入场','严格补位账户，主策略重新持仓后让仓'),strict=True):
         for model, color in zip(models, colors):
             frame = pd.read_parquet(RESULTS/'wallets'/(model+'_5bp'+quiet)/'hourly_equity.parquet')
             line = frame.equity.resample('D').last()
             ax.plot(line.index,line.values,label=NAMES[model],linewidth=1.65,color=color)
         ax.axhline(3000,color='#667085',alpha=.5,linewidth=.9,linestyle='--')
+        split=pd.Timestamp('2026-01-01',tz='UTC')
+        ax.axvline(split,color='#777',alpha=.65,linewidth=.9,linestyle=':')
+        ax.annotate('留出期开始',(split,.97),xycoords=('data','axes fraction'),xytext=(4,0),
+                    textcoords='offset points',ha='left',va='top',fontsize=8,color='#525b65')
+        ax.set_xlim(pd.Timestamp('2024-01-01',tz='UTC'),pd.Timestamp('2026-12-01',tz='UTC'))
         ax.grid(axis='y',color='#d6dce0',linewidth=.7,alpha=.8)
         ax.spines[['right','top']].set_visible(False)
         ax.set_ylabel('权益（USDT）')
@@ -121,6 +126,9 @@ def main():
          pc(wallets[m+'_5bp']['return_pct']),f"{wallets[m+'_5bp']['concentration']['profitable_pairs']}/{wallets[m+'_5bp']['concentration']['traded_pairs']}",
          f"{wallets[m+'_5bp']['concentration']['ledger_profit_ex_top1']:+,.2f}"] for m in models])
     lines += ['剔除最大贡献币是已成交账本的归因；改币池后仓位会重新分配，真实路径需要另跑。']
+    if 'dual' in models:
+        q=wallets['dual_5bp_quiet']
+        lines += ['',f"严格补位的双信号账户净赚 {q['end_equity']-3000:,.2f} U。按已成交币种归因，扣除盈利贡献最大的三个币后，余下合计 {q['concentration']['ledger_profit_ex_top3']:+,.2f} U。"]
     lines += ['','按三个月连续区块对同月收益差重采样 10,000 次。区间为相对原版的年化复利差，35 个月包含开发期，样本量较小。']
     add_table(lines,['候选','压力账户','跑赢原版的月份','相对年化差','区块重采样95%区间'],[
         [NAMES[m],label,str(audit['paired'][m+s]['months_beating'])+'/35',pc(audit['paired'][m+s]['annual_relative_pct']),
@@ -144,6 +152,9 @@ def main():
     add_table(lines,['一分钟额外入场延迟','压力净收益','胜率','笔数','留出期净收益'],[
         [NAMES[m],pc(w['return_pct']),f"{w['win_rate_pct']:.2f}%",w['trades'],pc(w['years'][-1]['return_pct'])]
         for m in delay_models for w in [wallets[m+'_5bp_delay60']]])
+    if 'dual' in delay_models:
+        dx,ox=wallets['dual_5bp_delay60'],wallets['old_5bp_delay60']
+        lines += [f"双信号相对原版的累计收益差从常规压力情形的 {wallets['dual_5bp']['return_pct']-base['return_pct']:+.2f} 个百分点，变为延迟一分钟后的 {dx['return_pct']-ox['return_pct']:+.2f} 个百分点。延迟情形在 2026 年留出段的差为 {dx['years'][-1]['return_pct']-ox['years'][-1]['return_pct']:+.2f} 个百分点。"]
     early=read_json(RESULTS/'earlier_continuation.json')
     past=read_json(RESULTS/'basis_development.json')[0]['folds']
     es=early['windows']

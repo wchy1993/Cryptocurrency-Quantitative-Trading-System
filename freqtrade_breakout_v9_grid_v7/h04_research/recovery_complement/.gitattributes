@@ -1,4 +1,4 @@
 # Preserve the exact manifests and receipts identified by SHA-256 on every checkout.
-*.json -text
-*.csv -text
+*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+*.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
 *.parquet binary

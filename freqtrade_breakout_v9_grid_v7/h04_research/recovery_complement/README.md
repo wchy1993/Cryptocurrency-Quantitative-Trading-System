@@ -37,4 +37,4 @@ py -3.12 "$study/results_audit.py"
 py -3.12 "$study/report.py"
 ```
 
-每个账户的运行回执保留了成交哈希和本机计算缓存位置。重新生成主策略时钟可在独立结果目录先执行 `wallet.py primary 5`。严格补位在主策略重新开仓后退出；只限制入场的版本用 `entry_idle_wallet.py` 复算，允许一段时间的共同持仓。报告中的回撤按分钟收盘权益衡量。
+每个账户的运行回执保留了成交哈希和本机计算缓存位置。`make_clock.py` 可以从附带的 `wallets/primary_shadow/trades.parquet` 验证并重建时钟。若要从行情重跑主策略，可在独立结果目录先执行 `wallet.py primary 5`，再比较成交哈希。严格补位在主策略重新开仓后退出；只限制入场的版本用 `entry_idle_wallet.py` 复算，允许一段时间的共同持仓。报告中的回撤按分钟收盘权益衡量。

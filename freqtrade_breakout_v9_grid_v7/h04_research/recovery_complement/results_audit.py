@@ -25,6 +25,15 @@ def pairs_bootstrap(candidate, base):
 
 def audit(book, name, tape, clock, calendar):
     folder = PROJECT/book['directory']
+    runtime = read_json(folder/'config.json')
+    model = name.split('_')[0]
+    classes = {'old':('RecoveryOnly','IdleEntryOld','DelayedOld'),
+               'basis':('BasisOnly','IdleEntryBasis','DelayedBasis'),
+               'dual':('DualOnly','IdleEntryDual','DelayedDual')}
+    expected = classes.get(model,('ProtectedContinuation','IdleEntryProtected',None))[
+        1 if name.endswith('entryidle') else 2 if name.endswith('delay60') else 0]
+    if runtime['strategy'] != expected or len(runtime['exchange']['pair_whitelist']) != 50:
+        raise ValueError(f'Incorrect entry point or universe for {name}')
     if digest(folder/'trades.parquet') != book['trades_sha256']:
         raise ValueError(f'Ledger digest mismatch: {name}')
     df = pd.read_parquet(folder/'trades.parquet').sort_values(['open_date','close_date']).reset_index(drop=True)
@@ -76,6 +85,13 @@ def audit(book, name, tape, clock, calendar):
     out['holdout_frequency'] = book['years'][-1]['trades']/11
     target = RESULTS/'wallets'/name
     target.mkdir(exist_ok=True,parents=True)
+    setup = dict(strategy_class=runtime['strategy'], start_utc=out['start'], end_exclusive_utc=out['end_exclusive'],
+                 timeframe=runtime['timeframe'], detail_timeframe=runtime['timeframe_detail'], capital_usdt=3000.,
+                 realized_cost_per_side=fee, market_minutes_volume_limit_pct=5 if book['extra_bps'] else None,
+                 single_position=True, risk_fraction=runtime['recovery_risk'], pairs=runtime['exchange']['pair_whitelist'],
+                 source_native_config_sha256=digest(folder/'config.json'))
+    out['strategy_class'] = setup['strategy_class']
+    (target/'execution.json').write_text(json.dumps(setup,indent=2)+'\n',encoding='utf8')
     for file in ('trades.parquet', 'hourly_equity.parquet'):
         shutil.copyfile(folder/file,target/file)
     if name.startswith('dual_'):
