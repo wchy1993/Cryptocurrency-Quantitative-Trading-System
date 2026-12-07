@@ -25,7 +25,7 @@ class RecoveryOnly(H04RankingResearch):
         for side, label in ((1, 'long'), (-1, 'short')):
             eligible = local['fb_' + label].eq(True).to_numpy()
             if self.quiet_clock is not None:
-                eligible &= self.quiet_clock.allowed(dates.as_unit('s').asi8 + 3600)
+                eligible = eligible & self.quiet_clock.allowed(dates.as_unit('s').asi8 + 3600)
             frame['enter_' + label] = eligible.astype(int)
             frame.loc[eligible, 'enter_tag'] = 'recovery_' + label
             for i in np.flatnonzero(eligible):
