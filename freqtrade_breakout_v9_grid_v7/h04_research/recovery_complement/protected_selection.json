@@ -1,0 +1,72 @@
+{
+  "distance": 1,
+  "stall": false,
+  "returns": [
+    6.8714374685657775,
+    7.149284950319168
+  ],
+  "eligible": false,
+  "expectancy": 0.00020137081825420997,
+  "payoff": 0.49092412708837285,
+  "trades": 686,
+  "development": [
+    {
+      "distance": 1,
+      "stall": false,
+      "returns": [
+        6.8714374685657775,
+        7.149284950319168
+      ],
+      "eligible": false,
+      "expectancy": 0.00020137081825420997,
+      "payoff": 0.49092412708837285,
+      "trades": 686
+    },
+    {
+      "distance": 1,
+      "stall": true,
+      "returns": [
+        1.919979429218155,
+        0.3869819466102431
+      ],
+      "eligible": false,
+      "expectancy": 2.7158140906619743e-05,
+      "payoff": 0.8879753450021335,
+      "trades": 939
+    },
+    {
+      "distance": 2,
+      "stall": false,
+      "returns": [
+        6.462051485592513,
+        6.906879318491321
+      ],
+      "eligible": false,
+      "expectancy": 0.00020042879963137205,
+      "payoff": 0.5004878095348988,
+      "trades": 661
+    },
+    {
+      "distance": 2,
+      "stall": true,
+      "returns": [
+        0.6385031332359015,
+        -0.2769615539127246
+      ],
+      "eligible": false,
+      "expectancy": 7.3239730058712165e-06,
+      "payoff": 0.8916929941731212,
+      "trades": 901
+    }
+  ],
+  "baseline": [
+    12.329019193928303,
+    5.692003088347275
+  ],
+  "end_exclusive": "2026-01-01",
+  "sources": {
+    "protected_wallet.py": "9cf3aacf04785e17cce67d1423a1d55bd1f785584eb3147e14950ddb75f273c8",
+    "ProtectedContinuation.py": "4e92b1e909fecab06e5dab18506058319e3d6b36951f1449242c0b3673db65c8",
+    "continuation_plan.json": "65b2c0829dc8a10f0c811978182292fe15e2efb9a4de6502dd761b4e8466bb90"
+  }
+}
