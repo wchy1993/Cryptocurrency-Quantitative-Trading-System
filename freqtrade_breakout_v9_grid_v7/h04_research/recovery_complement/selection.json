@@ -1,0 +1,12 @@
+{
+  "family": "crowding_squeeze",
+  "exit": "short_target",
+  "development_end_exclusive": "2026-01-01",
+  "files": {
+    "signals.py": "7e78154cc07b49f8ee92b8b0413a5d8057d69ab8ec921edc6d03fa9a74ebc849",
+    "development.py": "4a8c6cd974c1c9b03c21c8ee909caf01aa8dbe7dddad141b65a8cb8e66c2a373",
+    "protocol.json": "f2177ecc58c877e2642cb8ccfcd1566a01bb7d5c05a91aca82828913877e0302",
+    "ComplementOnly.py": "b4eb713c14c64bb76404d8a02e2c15ba69b3819baee4b0ffe7968123152cab29"
+  },
+  "development_sha256": "08a78a4961a1ebc22e8501a3fea176945c0f95f7026a5db8f92a7db4d0648bb4"
+}

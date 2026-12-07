@@ -1,0 +1,7 @@
+{
+  "first_screen": "Rejected all 16 candidates before inspecting their 2026 returns: none profitable in both 2024 and 2025 after costs.",
+  "mechanism": "Fade extreme deviations of a perpetual's traded price from its public mark, comparing the two closes of the same already-completed hour. Enter at the next tradable minute only if the executable price still deviates. No price from a later mark bar is used.",
+  "development_diagnostic": "Used 2021-12 through 2023-11 and 2024-01 through 2025-12 only to inspect directions of subsequent 1h, 4h, 12h and 24h raw moves at absolute spreads of 0.25%, 0.5%, 1% and 2%. The 2026 candidate tests were unopened.",
+  "variants": "Absolute signal spreads 0.30% and 0.50%, holding 1h and 3h. Two-sided hourly deviation, prioritize the largest, one position, 3h symbol cooldown. Trade still needs at least 0.26% or half the signal threshold of executable dislocation, whichever is larger. Stop and target both two ATR. No coin-specific fitting.",
+  "selection": "At 0.13% per side require positive development in both calendar 2024 and 2025; aim for >=96 trades in each recent full year, then maximize positive fold count and median normalized expectancy. Require median trade payoff >=0.65 or mark the qualification failure. Evaluate the frozen nominee on full native runs and in the strict three-strategy quiet overlay. No retuning on the 2026 result."
+}
