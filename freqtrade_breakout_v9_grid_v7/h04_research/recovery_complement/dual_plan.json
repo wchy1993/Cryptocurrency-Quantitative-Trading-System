@@ -1,0 +1,6 @@
+{
+  "cut": "2026-01-01",
+  "justification": "The standalone hourly spread and the incumbent enter different market conditions. Test them as one ranked, single-slot policy. This is the last architecture in this study, specified before examining any challenger's 2026 return.",
+  "rule": "On the hour offer all original Recovery setups first in their exact original order. If none is executable, offer the previously frozen 0.30% hourly mark-deviation setup, ranked by absolute spread. Original positions keep their original exits. Spread trades keep their original two-ATR barriers, 3-hour expiry and 0.26% live-price gate. No preemption, no add-on, no simultaneous holdings. Use the same account and cooldown. Do not combine with the four trailing alternatives.",
+  "eligibility": "Compare against the original Recovery on both native 2024 and 2025 returns after stress. Only run a new 35-month evaluation if both development years improve. Do not rank or change the rules using the final eleven months."
+}
