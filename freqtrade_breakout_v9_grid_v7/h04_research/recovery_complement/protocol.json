@@ -1,0 +1,10 @@
+{
+  "start_utc": "2024-01-01", "end_exclusive_utc": "2026-12-01", "holdout_utc": "2026-01-01",
+  "capital": 3000, "universe": "unchanged frozen 50", "risk_fraction": 0.005,
+  "main_execution": "0.08% per side; identical native futures account, next candle, actual 1m settlement and funding",
+  "stress_execution": "0.13% per side; 5% combined market participation per traded minute, delayed exits and adverse gap stops",
+  "quiet": "Use an independent H04 + Pullback V2 + half-model-short wallet with no Recovery. Strictly earlier fills only. At hourly entry, flat and no new primary entry in the previous 6 hours. Yield at next tradable minute after a new primary position becomes observable. Report both unrestricted and quiet accounts.",
+  "development": "Mechanism and selection use only closed markets through 2025-12-31. Compare 2022-23 when available, calendar 2024 and 2025. Use a small declared menu of relative-price reversal, trend resumption and crowded funding setups; score actual minute paths after costs. Freeze the selected rule before opening any 2026 candidate return. The incumbent and market period were previously studied.",
+  "nomination": "Prefer a positive fee-stressed return across development windows, acceptable frequency, larger average win relative to loss and higher win rate. Fund the single selected candidate and incumbent identically. No grid search on the last eleven months.",
+  "replacement": "Require higher net return, higher net expectancy per trade, higher realized payoff ratio, positive fee/volume-stressed profit, positive 2026 result, and positive incremental standalone profit in the strict quiet account. Target at least 8 trades/month unrestricted and 4/month quiet; also report incumbent frequency, drawdown and win rate."
+}
