@@ -90,6 +90,11 @@ def main():
     lines += ['## 空闲时段的独立策略','',
               f"用单独的 H04、Pullback V2、半仓补单做空三策略账户产生 {audit['primary_trades']} 笔交易。每个整点只读取严格早于该时点的成交。三套都空仓且距离最近一次开仓至少六小时，才允许第四仓开单；符合该条件的整点占 {audit['quiet_fraction']:.2%}。三策略一旦重新持仓，第四仓在下一个可成交分钟退出。各策略都从 3,000 U 重新运行。"]
     table_account('_5bp_quiet')
+    if 'dual' in models:
+        add_table(lines,['双信号补位的实际来源','独立笔数','独立净 U','严格补位笔数','严格补位净 U'],[
+            [label, a['trades'],f"{a['net']:+,.2f}",q['trades'],f"{q['net']:+,.2f}"]
+            for key,label in (('long','原 Recovery 多头'),('short','原 Recovery 空头'),('dislocation','新增标记价回归'))
+            for a,q in [(wallets['dual_5bp']['by_signal'][key],wallets['dual_5bp_quiet']['by_signal'][key])]])
     lines += ['各账户使用相同的主策略时钟。共享资金、组合优先级和同一分钟订单争用对真实四策略的影响，需要完整四策略钱包才能计量。']
     handoff=[]
     for m in models:
@@ -106,9 +111,10 @@ def main():
         for suffix, label in (('_5bp','全年机会'),('_5bp_quiet','仅空闲')):
             w=wallets[m+suffix]
             rows.append([NAMES[m],label,*[pc(y['return_pct']) for y in w['years']],f"{w['years'][-1]['trades']}",
-                         f"{w['profitable_months']}/35",f"{w['mean_hold_hours']:.1f}",f"{w['net_per_held_hour']:+.3f}"])
+                         f"{w['profitable_months']}/35",f"{w['mean_hold_hours']:.1f}",f"{w['net_per_held_hour']:+.3f}",
+                         f"{w['exp_equity_bps']:+.2f}"])
     lines += ['','## 分年验证与持仓效率','', '表中收益按各段起始权益计算，连续复利。最后一段为固定规则的 2026 年 1–11 月。']
-    add_table(lines,['策略','账户','2024','2025','2026年1–11月','留出期笔数','盈利月','平均持仓小时','每持仓小时净 U'],rows)
+    add_table(lines,['策略','账户','2024','2025','2026年1–11月','留出期笔数','盈利月','平均持仓小时','每持仓小时净 U','每笔占开仓前权益的净基点'],rows)
     lines += ['## 原费率对照与稳健性','', '标准回测成本为单边 0.08%，执行沿用重建分钟撮合。两种成本的结果分别重新运行。']
     add_table(lines,['策略','标准期末 U','标准净收益','标准胜率','压力净收益','压力盈利币种 / 交易币种','扣除贡献最大的币后账面净 U'],[
         [NAMES[m],f"{wallets[m+'_0bp']['end_equity']:,.2f}",pc(wallets[m+'_0bp']['return_pct']),f"{wallets[m+'_0bp']['win_rate_pct']:.2f}%",
@@ -122,7 +128,7 @@ def main():
         for m in models[1:] for s,label in (('_5bp','全部'),('_5bp_quiet','仅空闲'))])
     lines += ['## 固定规则与淘汰记录','',
               '- 原 Recovery 为多空双向，发布参数初始止损分别为 3.5 和 4 倍 ATR，目标均为 1.5 倍 ATR。按真实净平仓流水衡量盈亏。',
-              '- 全新小时标记价回归在整点观察 50 个候选，合约成交价较同期标记价折价至少 0.30% 做多，溢价至少 0.30% 做空。按偏离幅度排序，入场时须仍有 0.26% 的有利偏离。两倍小时 ATR 止盈和止损，最长三小时。',
+              '- 全新小时标记价回归在整点观察 50 个候选，合约成交价较同期标记价折价至少 0.30% 做多，溢价至少 0.30% 做空。按偏离幅度排序，入场时须仍有 0.26% 的有利偏离。标记价提供参照，进出场均按合约实际分钟行情撮合。两倍小时 ATR 止盈和止损，最长三小时。',
               '- 双信号补位优先采用原 Recovery 信号；没有可执行的原信号时才使用小时标记价回归。两种信号共用一个持仓名额、风险预算和冷却时钟。价差仓尚未平仓时，随后出现的原信号可能错过。',
               '- 分段锁盈延续沿用原入场，在已收盘的分钟价格走出 1.5 ATR 后锁定至少 1.1 ATR，放弃原固定止盈。开发期事先限定了 1 或 2 ATR 的跟踪距离以及是否启用 12 小时停滞退出。']
     rows=[]

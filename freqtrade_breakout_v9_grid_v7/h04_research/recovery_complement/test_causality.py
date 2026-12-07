@@ -2,8 +2,10 @@ import numpy as np
 import pandas as pd
 
 from wallet import native  # Load the frozen strategy package and native research paths.
+from DualOnly import DualOnly
 from ProtectedContinuation import protected_stop
 from basis import still_dislocated
+from h04_priority_four.legacy.recovery_math import Parameters
 from quarter import features
 from quiet import QuietClock
 
@@ -25,6 +27,21 @@ def test_protection_waits_for_a_real_close_and_never_loosens():
     assert protected_stop(100,2,96,-1,100.5,2)==96
     assert not still_dislocated(99.85,100,1,.003)
     assert still_dislocated(99.6,100,1,.003) and still_dislocated(100.4,100,-1,.003)
+
+
+def test_dual_risk_depends_on_funded_signal_and_entry_quote():
+    original=Parameters(stop_atr=3.5,target_atr=1.5,direction_overrides={'short':{'stop_atr':4.}})
+    setup=pd.Series(dict(fb_tier='dislocation',close=99.6,basis_mark=100.,basis_valid=True,
+                         basis_atr=1.,fb_valid=True,recovery_atr=.5))
+    spread=DualOnly._parameters(original,'dislocation')
+    assert spread.hold_hours==3 and spread.stop_atr==spread.target_atr==2.
+    assert DualOnly._entry_plan(setup,99.8,1,spread) is None
+    assert np.isclose(DualOnly._entry_plan(setup,99.6,1,spread)['stop'],97.6)
+    assert setup.recovery_atr==.5
+    setup['fb_tier']='short'
+    original_short=DualOnly._parameters(original,'short')
+    plan=DualOnly._entry_plan(setup,99.6,-1,original_short)
+    assert np.isclose(plan['stop'],101.6) and np.isclose(plan['target'],98.85)
 
 
 def test_quarter_uses_only_synchronized_closed_mark_and_hour(tmp_path):

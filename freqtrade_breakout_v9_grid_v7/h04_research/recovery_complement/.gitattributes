@@ -1,0 +1,4 @@
+# Preserve the exact manifests and receipts identified by SHA-256 on every checkout.
+*.json -text
+*.csv -text
+*.parquet binary
