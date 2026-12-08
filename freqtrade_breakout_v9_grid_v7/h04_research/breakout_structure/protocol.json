@@ -1,0 +1,15 @@
+{
+  "release": "2af846c",
+  "timezone": "UTC",
+  "screen": ["2024-01-01", "2026-01-01"],
+  "confirmation": ["2026-01-01", "2026-12-01"],
+  "primary": "An isolated 3000 USDT native H04 wallet, published impulse and structural continuation in one slot, 50 released contracts, hourly decisions, real minute matches, historical funding. Pressure uses 8 bp fee plus 5 bp friction per side and a 5 percent minute volume cap.",
+  "profiles": ["probe", "retest", "failure", "probe_failure", "retest_failure"],
+  "hypotheses": {
+    "probe": "Keep weak or indecisive structural continuations eligible but reduce the first leg continuously with directional efficiency and bar acceptance. The original sizing ceiling, hard stop and later +1R confirmation still govern the overall position.",
+    "retest": "For fragile continuations only, give a failed or unconvincing break one complete hourly bar to hold and reclaim the signal zone. Preserve existing simultaneous signals, original hard invalidation and current membership.",
+    "failure": "For an open H04 position, a return through a previously broken range boundary combined with opposing confirmed close or repeated failure can close an underwater trade. A wick alone cannot trigger an exit."
+  },
+  "selection": "Before inspecting 2026 candidate scores, compare development 2024 and 2025. Favor positive net growth, win rate and PF deltas, with no worse minute drawdown, at least 85% of the incumbent trade count, and retaining the opportunities of at least 80% of the incumbent's top-decile normalized winners. Rank by the number of improved years and metrics, then geometric return and simpler rule. If no candidate meets every condition the best remains exploratory. Freeze at most one candidate before final native confirmation. Do not use the final eleven months for another round of tuning.",
+  "robustness": "Show the continuous 35 months and a January 2026 cash reset, calendar/quarter dispersion, monthly paired blocks, matched baseline opportunity capture, adverse costs, a causal smaller tradable pool or all-50 readiness. A superiority claim needs win rate, profit factor and return to improve out of sample with acceptable drawdown and preserved opportunity coverage. The archive and the parent release were previously examined, so true prospective success remains untested."
+}
