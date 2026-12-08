@@ -119,6 +119,7 @@ def capture(baseline, candidate):
     top = a.loc[a.profit_abs.gt(0)].nlargest(math.ceil(.1 * len(a)), 'normalized_pnl').index
     top_matched = [i for i in top if i in matches]
     retained_positive = sum(b.at[matches[i][0], 'profit_abs'] > 0 for i in top_matched)
+    kept_return = sum(b.at[matches[i][0], 'normalized_pnl'] for i in top_matched)
     details = []
     for i in top:
         t = a.loc[i]
@@ -129,6 +130,7 @@ def capture(baseline, candidate):
                             matched_return_on_first_notional_pct=None if j is None else 100*b.at[j,'normalized_pnl']))
     baseline_winners = a.index[a.profit_abs > 0]
     return dict(top=len(top), top_matched=len(top_matched), top_matched_profitable=int(retained_positive),
+                top_normalized_pnl_retention_pct=100*float(kept_return/a.loc[top, 'normalized_pnl'].sum()),
                 top_capture_pct=100*len(top_matched)/len(top), all_baseline_winners=len(baseline_winners),
                 matched_baseline_winners=sum(i in matches for i in baseline_winners), exact=sum(v[1]==0 for v in matches.values()),
                 plus_one_hour=len(matches)-sum(v[1]==0 for v in matches.values()), baseline_unmatched=len(a)-len(matches),
