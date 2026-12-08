@@ -9,6 +9,7 @@ import pandas as pd
 
 from funded import HERE, PROJECT, RESULTS, RULES, digest, model_hashes, native, read_json, save_json
 from minute_risk import fixings
+from extended import PROFILES, hashes_for
 from portfolio_minute import minute_equity
 
 
@@ -143,7 +144,7 @@ def select():
     control = Wallet('original', 'dev')
     base = control.audit()
     summaries = {}
-    for name in RULES['profiles']:
+    for name in PROFILES:
         candidate = Wallet(name, 'dev')
         audit = candidate.audit()
         opportunity = capture(control, candidate)
@@ -154,11 +155,11 @@ def select():
         years_won = sum(all(s) for s in annual)
         eligible = all(flags) and dd and floor
         rank = [int(eligible), int(floor), years_won, sum(sum(s) for s in annual), sum(flags)+int(dd),
-                audit['full']['return_pct'], -int('_' in name), -RULES['profiles'].index(name)]
+                audit['full']['return_pct'], -int(name in ('probe_failure', 'retest_failure')), -PROFILES.index(name)]
         summaries[name] = dict(eligible=eligible, rank=rank, audit=audit, opportunity=opportunity,
                                development_metrics_improved=flags, both_opportunity_floors_met=floor, drawdown_pass=dd)
     nominee = max(summaries, key=lambda k: summaries[k]['rank'])
-    seal = dict(profile=nominee, eligible=summaries[nominee]['eligible'], files=model_hashes(),
+    seal = dict(profile=nominee, eligible=summaries[nominee]['eligible'], files=hashes_for(nominee),
                 development_baseline=base, development=summaries,
                 ranking='eligible, opportunity floors, years improving all 3 metrics, improved year/metric cells, '
                         'number of full-period improvements including drawdown, total growth, fewer modules, registry order')

@@ -1,0 +1,6 @@
+{
+  "name": "accepted_floor",
+  "basis": "Development only. Among 139 baseline structural continuations in 2024-25, 67 closed a minute at +1 initial risk or more before exit; 22 of these still finished at a net loss. This is an opportunity count, not a projected gain.",
+  "policy": "Preserve native entries, initial risk and sizing. On a long structural continuation only, arm after three consecutive completed one-minute closes at or above first fill plus one original risk unit. Ratchet protection to cover round-trip fees on the current weighted entry plus 0.15 of the original risk. Never lower an existing stop or credit a crossed stop at a past price.",
+  "evaluation": "One additional development hypothesis, using the same frozen ranking and holdout. All seven trials are disclosed. Only the development nominee receives a 2026 candidate evaluation."
+}

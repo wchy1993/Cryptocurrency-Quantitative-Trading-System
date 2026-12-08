@@ -19,7 +19,7 @@ def run_one(case):
     environment = dict(os.environ, OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1', MKL_NUM_THREADS='1')
     print('Starting', profile, window, flush=True)
     with log.open('w', encoding='utf-8') as stream:
-        result = subprocess.run([sys.executable, '-X', 'utf8', '-u', str(HERE/'funded.py'), profile, window],
+        result = subprocess.run([sys.executable, '-X', 'utf8', '-u', str(HERE/'extended.py'), profile, window],
                                 cwd=PROJECT, env=environment, stdout=stream, stderr=subprocess.STDOUT)
     if result.returncode:
         raise RuntimeError(f'{profile} {window} failed. See {log}.')
@@ -33,7 +33,7 @@ def main():
     parser.add_argument('--jobs', type=int, default=1, choices=(1, 2, 3))
     args = parser.parse_args()
     cases = [tuple(case.split('/')) for case in args.cases]
-    profiles = json.loads((HERE/'protocol.json').read_text())['profiles']
+    profiles = [*json.loads((HERE/'protocol.json').read_text())['profiles'], json.loads((HERE/'extension.json').read_text())['name']]
     if len(set(cases)) != len(cases) or any(len(c) != 2 or c[0] not in ['original', *profiles] for c in cases):
         parser.error('Expected unique profile/window pairs')
     WORK.mkdir(parents=True, exist_ok=True)
