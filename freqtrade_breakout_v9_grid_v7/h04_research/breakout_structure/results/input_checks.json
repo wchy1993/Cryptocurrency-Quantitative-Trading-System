@@ -1,0 +1,32 @@
+{
+  "causal": {
+    "development": {
+      "pairs": 50,
+      "impulses": 246,
+      "continuations": 1168,
+      "weak": 116,
+      "recovered_after_hour": 32,
+      "new_expansion": 2415
+    },
+    "compared_prefix_and_live_window_rows": 234,
+    "compared_pairs": [
+      "BTC_USDT_USDT",
+      "DOGE_USDT_USDT",
+      "ETH_USDT_USDT",
+      "LINK_USDT_USDT",
+      "SOL_USDT_USDT",
+      "XMR_USDT_USDT"
+    ]
+  },
+  "failure_directional_cases": 16,
+  "accepted_floor_clock_cases": 5,
+  "recorded_fixings": {
+    "pairs": 50,
+    "observed_interval_hours": {
+      "1.0": 625,
+      "3.0": 1,
+      "4.0": 64942,
+      "8.0": 118196
+    }
+  }
+}

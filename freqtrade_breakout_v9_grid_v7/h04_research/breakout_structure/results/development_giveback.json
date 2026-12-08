@@ -1,0 +1,14 @@
+{
+  "native_continuations": 139,
+  "one_completed_close": {
+    "ever": 67,
+    "ended_flat_or_negative": 22,
+    "ended_profitable": 45
+  },
+  "three_consecutive_completed_closes": {
+    "ever": 64,
+    "ended_flat_or_negative": 21,
+    "ended_profitable": 43
+  },
+  "baseline_trade_sha256": "9e8be7493baf48b996edc1ee4f593a43f36cf6985bb1df2d6cdefeaeee5d9687"
+}
