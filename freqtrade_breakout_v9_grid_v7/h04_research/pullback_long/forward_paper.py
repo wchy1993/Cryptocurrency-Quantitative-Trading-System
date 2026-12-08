@@ -23,6 +23,13 @@ CONFIGS = {'v2': 'config.pullback-v2-control.paper.json',
 
 
 def paper_environment():
+    if os.name == 'nt':
+        from aiohttp import connector
+        from aiohttp.resolver import ThreadedResolver
+
+        # CCXT constructs its own TCPConnector. Use Windows DNS for its concurrent market lookups.
+        connector.DefaultResolver = ThreadedResolver
+
     # Personal Freqtrade environment overrides would invalidate the matched experiment.
     # These changes only apply inside this launcher process.
     for key in list(os.environ):

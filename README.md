@@ -1,4 +1,10 @@
-# H04 GUI 发布分支
+# H04 回踩做多普通档保护版
+
+本分支用于对照测试回踩做多策略。`floor` 在普通档持仓达到 0.75 倍初始止损距离的浮盈后，按已收盘分钟线收紧止损。`v2` 运行原回踩规则。两个独立模拟账户各从 3,000 USDT 起步，使用相同的 50 个合约。
+
+首次测试按指南安装依赖并启动两个账户。2024 年 1 月至 2026 年 11 月的单策略结果可按场景和币种复核。[安装、启动和验收说明](freqtrade_breakout_v9_grid_v7/h04_research/pullback_long/FORWARD.md) · [历史回测对照](freqtrade_breakout_v9_grid_v7/h04_research/pullback_long/README.md) · [逐笔账本](freqtrade_breakout_v9_grid_v7/h04_research/pullback_long/results/ledgers/individual_trades.csv)
+
+## H04 GUI 发布版本
 
 当前 GUI 使用的 H04 四策略代码、初始化数据及测试位于 [freqtrade_breakout_v9_grid_v7](freqtrade_breakout_v9_grid_v7/README.md)。该目录包含 H04＋原回踩 V2＋空头质量轮动＋Recovery，默认打开 DRY-RUN，不自动启动交易。
 

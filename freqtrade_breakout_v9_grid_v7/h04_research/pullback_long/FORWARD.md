@@ -16,6 +16,26 @@
 
 按合约、开仓时刻配对的 84 笔，开仓价也全部相同。保护版有 24 笔提前退出，以相同开仓名义金额比较净收益，13 笔改善、11 笔变差，其中 4 笔由亏转盈。另外 40 个合约上，两版分别亏损 10.22% 和 10.19%。这批历史已经参与过策略比较，正式验收使用规则冻结以后新产生的行情。[历史对照与口径](README.md) · [逐笔账本](results/ledgers/individual_trades.csv)
 
+## 下载与安装
+
+在 Windows PowerShell 中运行以下命令。已检出本分支时，直接进入 `freqtrade_breakout_v9_grid_v7` 目录执行创建虚拟环境的步骤。首次安装需要 Python 3.12。[模拟运行依赖](requirements-paper.txt)
+
+```powershell
+git clone --single-branch --branch codex/pullback-forward-verification https://github.com/wchy1993/Cryptocurrency-Quantitative-Trading-System.git H04-Pullback-Forward
+cd H04-Pullback-Forward/freqtrade_breakout_v9_grid_v7
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r h04_research/pullback_long/requirements-paper.txt
+```
+
+历史结果可以直接打开，重新跑完整历史回测还需要补齐研究行情归档。实时模拟从仓库内的 50 币初始化行情启动，并从交易所更新已收盘行情。Windows 启动器通过系统 DNS 解析交易所域名。
+
+| 查找内容 | 仓库位置 |
+|---|---|
+| 普通档保护的触发条件及止损价 | [规则](../../user_data/strategies/pullback_refinement.py) · [保护价计算](../../user_data/strategies/pullback_policy.py) |
+| 小时信号、下单时效、仓位和成交量约束 | [单策略执行](../../user_data/strategies/pullback_solo_runtime.py) · [继承的冻结风控](../../user_data/strategies/h04_priority_four/legacy/) |
+| 两个模拟账户及小时信号记录 | [原版 V2 配置](../../config.pullback-v2-control.paper.json) · [普通档保护版配置](../../config.pullback-floor-forward.paper.json) · [记录入口](../../user_data/strategies/H04PullbackForward.py) |
+| 已完成的单策略回测 | [回测报告](README.md) · [逐笔成交](results/ledgers/individual_trades.csv) · [逐月收益](results/ledgers/monthly.csv) · [逐小时权益](results/ledgers/hourly_equity.parquet) |
+
 ## 启动两个独立模拟账户
 
 在项目目录用两个终端分别启动 `v2` 和 `floor`。同一台机器能减少网络和时钟差异。启动器会检查 Freqtrade 最终读取的交易设置。每个账户的交易库、状态、策略日志和终端日志分别保存。启动器在当前进程内忽略个人 `FREQTRADE__` 环境覆盖，固定使用模拟模式，关闭 API 服务，并为配置校验生成一次性随机值。
@@ -23,20 +43,20 @@
 先检查配置，再单次联通交易所核对同一决策小时的候选与分数。`snapshot` 使用临时账户，退出时正式模拟账本仍为空或保持原有记录。
 
 ```powershell
-py -3.12 h04_research/pullback_long/forward_paper.py check
-py -3.12 h04_research/pullback_long/forward_paper.py snapshot
+.\.venv\Scripts\python.exe h04_research/pullback_long/forward_paper.py check
+.\.venv\Scripts\python.exe h04_research/pullback_long/forward_paper.py snapshot
 ```
 
 开始正式观测时，第一个终端运行
 
 ```powershell
-py -3.12 h04_research/pullback_long/forward_paper.py v2
+.\.venv\Scripts\python.exe h04_research/pullback_long/forward_paper.py v2
 ```
 
-第二个终端运行
+第二个终端在同一项目目录运行
 
 ```powershell
-py -3.12 h04_research/pullback_long/forward_paper.py floor
+.\.venv\Scripts\python.exe h04_research/pullback_long/forward_paper.py floor
 ```
 
 预先选定一个未来的 UTC 整点，在前一小时的中段启动两个空账户。保存提交号、启动时间及初始余额，确认两版都已预热。若起点前已有模拟成交，该轮用于联调，正式观测另用空账户。每个完整行情批次会在各自的 `evidence/live_adapter_events.jsonl` 记录 `pullback_forward_hour`，包括决策小时、实际发布时间、就绪合约数和候选分数。重启时保留原数据库和风控状态。按日历小时核对两路日志，连同无候选小时、迟到、漏报、运行中断和单边成交一起留档。
