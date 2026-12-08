@@ -1,0 +1,16 @@
+{
+  "add_config_files": ["config.gui.json"],
+  "bot_name": "h04_pullback_long_paper",
+  "strategy": "H04PullbackLong",
+  "dry_run": true,
+  "dry_run_wallet": 3000,
+  "initial_state": "running",
+  "db_url": "sqlite:///trades-h04-pullback-long-paper.sqlite",
+  "force_entry_enable": false,
+  "api_server": {"enabled": false},
+  "telegram": {"enabled": false},
+  "research_output": "user_data/strategy_state/pullback_long/paper/evidence",
+  "priority_four_state_dir": "user_data/strategy_state/pullback_long/paper/priority",
+  "priority_four_bootstrap": "user_data/strategy_bootstrap/priority_four_v1/bootstrap",
+  "structural_release_sha256": "e1eca205f4ab6a578b5be52941209e5a6408fa4fbde49971a7a271b6468b3ea1"
+}

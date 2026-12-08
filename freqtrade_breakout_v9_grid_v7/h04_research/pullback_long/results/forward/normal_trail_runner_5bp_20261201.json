@@ -1,0 +1,218 @@
+{
+  "stage": "evaluation",
+  "pool": "four",
+  "policy": "v2",
+  "extra_bps": 5,
+  "full": {
+    "start": "2026-01-01 00:00:00+00:00",
+    "end_exclusive": "2026-12-01 00:00:00+00:00",
+    "initial_equity": 3000.0,
+    "end_equity": 3658.385889066925,
+    "return_pct": 21.946196302230824,
+    "trades": 56,
+    "wins": 28,
+    "win_rate_pct": 50.0,
+    "profit_factor": 2.0816079151871665,
+    "hourly_drawdown_pct": 8.992403648801462
+  },
+  "years": [
+    {
+      "start": "2026-01-01 00:00:00+00:00",
+      "end_exclusive": "2026-12-01 00:00:00+00:00",
+      "initial_equity": 3000.0,
+      "end_equity": 3658.385889066925,
+      "return_pct": 21.946196302230824,
+      "trades": 56,
+      "wins": 28,
+      "win_rate_pct": 50.0,
+      "profit_factor": 2.0816079151871665,
+      "hourly_drawdown_pct": 8.992403648801462
+    }
+  ],
+  "halves": [
+    {
+      "start": "2026-01-01 00:00:00+00:00",
+      "end_exclusive": "2026-07-01 00:00:00+00:00",
+      "initial_equity": 3000.0,
+      "end_equity": 3566.525817196305,
+      "return_pct": 18.8841939065435,
+      "trades": 35,
+      "wins": 19,
+      "win_rate_pct": 54.285714285714285,
+      "profit_factor": 3.233439183272204,
+      "hourly_drawdown_pct": 7.3854970754852145
+    },
+    {
+      "start": "2026-07-01 00:00:00+00:00",
+      "end_exclusive": "2026-12-01 00:00:00+00:00",
+      "initial_equity": 3566.525817196305,
+      "end_equity": 3658.385889066925,
+      "return_pct": 2.575617746203007,
+      "trades": 21,
+      "wins": 9,
+      "win_rate_pct": 42.857142857142854,
+      "profit_factor": 1.2587213705538172,
+      "hourly_drawdown_pct": 8.992403648801462
+    }
+  ],
+  "months": [
+    {
+      "start": "2026-01-01 00:00:00+00:00",
+      "end_exclusive": "2026-02-01 00:00:00+00:00",
+      "initial_equity": 3000.0,
+      "end_equity": 3002.4378736138415,
+      "return_pct": 0.08126245379471708,
+      "trades": 1,
+      "wins": 1,
+      "win_rate_pct": 100.0,
+      "profit_factor": null,
+      "hourly_drawdown_pct": 0.29018848255518703
+    },
+    {
+      "start": "2026-02-01 00:00:00+00:00",
+      "end_exclusive": "2026-03-01 00:00:00+00:00",
+      "initial_equity": 3002.4378736138415,
+      "end_equity": 3007.662623067226,
+      "return_pct": 0.17401690470604247,
+      "trades": 2,
+      "wins": 1,
+      "win_rate_pct": 50.0,
+      "profit_factor": 3.163223140915034,
+      "hourly_drawdown_pct": 0.7133709566574775
+    },
+    {
+      "start": "2026-03-01 00:00:00+00:00",
+      "end_exclusive": "2026-04-01 00:00:00+00:00",
+      "initial_equity": 3007.662623067226,
+      "end_equity": 3292.8621114814564,
+      "return_pct": 9.482429519418067,
+      "trades": 8,
+      "wins": 3,
+      "win_rate_pct": 37.5,
+      "profit_factor": 5.69389553256745,
+      "hourly_drawdown_pct": 3.8856231053563506
+    },
+    {
+      "start": "2026-04-01 00:00:00+00:00",
+      "end_exclusive": "2026-05-01 00:00:00+00:00",
+      "initial_equity": 3292.8621114814564,
+      "end_equity": 3205.5681677762527,
+      "return_pct": -2.6510051362560794,
+      "trades": 7,
+      "wins": 2,
+      "win_rate_pct": 28.57142857142857,
+      "profit_factor": 0.06746849083587077,
+      "hourly_drawdown_pct": 3.8125266636646615
+    },
+    {
+      "start": "2026-05-01 00:00:00+00:00",
+      "end_exclusive": "2026-06-01 00:00:00+00:00",
+      "initial_equity": 3205.5681677762527,
+      "end_equity": 3598.9936647179757,
+      "return_pct": 12.273190783980347,
+      "trades": 12,
+      "wins": 8,
+      "win_rate_pct": 66.66666666666666,
+      "profit_factor": 10.465650422039115,
+      "hourly_drawdown_pct": 5.072660939724161
+    },
+    {
+      "start": "2026-06-01 00:00:00+00:00",
+      "end_exclusive": "2026-07-01 00:00:00+00:00",
+      "initial_equity": 3598.9936647179757,
+      "end_equity": 3566.525817196305,
+      "return_pct": -0.9021368345257907,
+      "trades": 5,
+      "wins": 4,
+      "win_rate_pct": 80.0,
+      "profit_factor": 0.41296498835295226,
+      "hourly_drawdown_pct": 1.672123312197804
+    },
+    {
+      "start": "2026-07-01 00:00:00+00:00",
+      "end_exclusive": "2026-08-01 00:00:00+00:00",
+      "initial_equity": 3566.525817196305,
+      "end_equity": 3567.167677421113,
+      "return_pct": 0.017996791771790477,
+      "trades": 4,
+      "wins": 2,
+      "win_rate_pct": 50.0,
+      "profit_factor": 1.0320585734079473,
+      "hourly_drawdown_pct": 0.9660133528814008
+    },
+    {
+      "start": "2026-08-01 00:00:00+00:00",
+      "end_exclusive": "2026-09-01 00:00:00+00:00",
+      "initial_equity": 3567.167677421113,
+      "end_equity": 3571.67896281628,
+      "return_pct": 0.12646687240753796,
+      "trades": 2,
+      "wins": 1,
+      "win_rate_pct": 50.0,
+      "profit_factor": 1.212022936877549,
+      "hourly_drawdown_pct": 4.466454265922215
+    },
+    {
+      "start": "2026-09-01 00:00:00+00:00",
+      "end_exclusive": "2026-10-01 00:00:00+00:00",
+      "initial_equity": 3571.67896281628,
+      "end_equity": 3787.527641492731,
+      "return_pct": 6.043339306908302,
+      "trades": 10,
+      "wins": 5,
+      "win_rate_pct": 50.0,
+      "profit_factor": 2.2225702139338224,
+      "hourly_drawdown_pct": 5.7798173243304385
+    },
+    {
+      "start": "2026-10-01 00:00:00+00:00",
+      "end_exclusive": "2026-11-01 00:00:00+00:00",
+      "initial_equity": 3787.527641492731,
+      "end_equity": 3658.385889066925,
+      "return_pct": -3.409658348391864,
+      "trades": 5,
+      "wins": 1,
+      "win_rate_pct": 20.0,
+      "profit_factor": 0.05874750469589065,
+      "hourly_drawdown_pct": 4.835793074604766
+    },
+    {
+      "start": "2026-11-01 00:00:00+00:00",
+      "end_exclusive": "2026-12-01 00:00:00+00:00",
+      "initial_equity": 3658.385889066925,
+      "end_equity": 3658.385889066925,
+      "return_pct": 0.0,
+      "trades": 0,
+      "wins": 0,
+      "win_rate_pct": null,
+      "profit_factor": null,
+      "hourly_drawdown_pct": 0.0
+    }
+  ],
+  "capacity": {
+    "minutes": 112,
+    "above10": 0,
+    "above100": 0,
+    "zero_volume": 0,
+    "highest_nonzero_pct": 4.680224978582336,
+    "affected_trades": 0,
+    "affected_trade_net_usdt": 0.0
+  },
+  "engine": {
+    "replay_refinement.py": "f95a9809416b992c0ea2daee88f4324fbfb1050eb385af8b0c0ed84cad52a4f2",
+    "LongOnly.py": "c1fba1382c5e93c4e3394b1442d351ebd9208cd6444e20d5f435ac93b04fa14e",
+    "RefinedLong.py": "f77c6d440e11b6a1d8fae8d4459ca1662f4aba9383317cc5243b7ec7a24a7f15",
+    "pullback_policy.py": "25157de22c115efeeffed74240d143274ca2043db99556732c4777f83430840d",
+    "pullback_refinement.py": "458226e93de0946b36bbb848cd2116c00a5c47e68dc431184aa1df3665b9bf6a",
+    "nominee.json": "1a296d658ffab8a9d157fa4389cfdd6a9fe66c77cad986ef678ad0f5348f4af0"
+  },
+  "trades_sha256": "962d7ebd1a1258bedfbb31135f2c5260c0eb60bfb7d161895a23eb6ce675a3d8",
+  "directory": "research/h04_deep/pullback_long/runs/normal_trail_runner_5bp_20261201__req7uco",
+  "reconciliation": 5.000087233142381e-09,
+  "extra_events": {
+    "thin_entry_attempts": 3,
+    "unfilled_entries_expired": 3,
+    "deferred_exit_orders": 1
+  },
+  "max_delay": 1
+}

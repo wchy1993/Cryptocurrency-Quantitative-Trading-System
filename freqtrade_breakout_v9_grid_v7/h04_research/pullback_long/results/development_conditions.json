@@ -1,0 +1,194 @@
+[
+  {
+    "condition": "not_extended",
+    "year": 2024,
+    "passes": false,
+    "trades": 12,
+    "wins": 5,
+    "net_r": 3.9235481523861635
+  },
+  {
+    "condition": "not_extended",
+    "year": 2024,
+    "passes": true,
+    "trades": 82,
+    "wins": 33,
+    "net_r": 4.044236101688869
+  },
+  {
+    "condition": "not_extended",
+    "year": 2025,
+    "passes": false,
+    "trades": 8,
+    "wins": 7,
+    "net_r": 3.1505598977012665
+  },
+  {
+    "condition": "not_extended",
+    "year": 2025,
+    "passes": true,
+    "trades": 42,
+    "wins": 16,
+    "net_r": 2.668592534904877
+  },
+  {
+    "condition": "mature_uptrend",
+    "year": 2024,
+    "passes": false,
+    "trades": 5,
+    "wins": 3,
+    "net_r": 0.7777238906364685
+  },
+  {
+    "condition": "mature_uptrend",
+    "year": 2024,
+    "passes": true,
+    "trades": 89,
+    "wins": 35,
+    "net_r": 7.190060363438564
+  },
+  {
+    "condition": "mature_uptrend",
+    "year": 2025,
+    "passes": false,
+    "trades": 7,
+    "wins": 4,
+    "net_r": 0.09140132117936768
+  },
+  {
+    "condition": "mature_uptrend",
+    "year": 2025,
+    "passes": true,
+    "trades": 43,
+    "wins": 19,
+    "net_r": 5.727751111426776
+  },
+  {
+    "condition": "participation",
+    "year": 2024,
+    "passes": false,
+    "trades": 21,
+    "wins": 9,
+    "net_r": 3.610716907597638
+  },
+  {
+    "condition": "participation",
+    "year": 2024,
+    "passes": true,
+    "trades": 73,
+    "wins": 29,
+    "net_r": 4.357067346477393
+  },
+  {
+    "condition": "participation",
+    "year": 2025,
+    "passes": false,
+    "trades": 6,
+    "wins": 5,
+    "net_r": 2.5305677170157206
+  },
+  {
+    "condition": "participation",
+    "year": 2025,
+    "passes": true,
+    "trades": 44,
+    "wins": 18,
+    "net_r": 3.2885847155904226
+  },
+  {
+    "condition": "absorbed",
+    "year": 2024,
+    "passes": false,
+    "trades": 2,
+    "wins": 0,
+    "net_r": -0.28789090602975775
+  },
+  {
+    "condition": "absorbed",
+    "year": 2024,
+    "passes": true,
+    "trades": 92,
+    "wins": 38,
+    "net_r": 8.25567516010479
+  },
+  {
+    "condition": "absorbed",
+    "year": 2025,
+    "passes": false,
+    "trades": 1,
+    "wins": 1,
+    "net_r": 0.06167167402146683
+  },
+  {
+    "condition": "absorbed",
+    "year": 2025,
+    "passes": true,
+    "trades": 49,
+    "wins": 22,
+    "net_r": 5.757480758584676
+  },
+  {
+    "condition": "orderly_retest",
+    "year": 2024,
+    "passes": false,
+    "trades": 24,
+    "wins": 11,
+    "net_r": 4.501334638475676
+  },
+  {
+    "condition": "orderly_retest",
+    "year": 2024,
+    "passes": true,
+    "trades": 70,
+    "wins": 27,
+    "net_r": 3.466449615599357
+  },
+  {
+    "condition": "orderly_retest",
+    "year": 2025,
+    "passes": false,
+    "trades": 11,
+    "wins": 8,
+    "net_r": 2.271528850762907
+  },
+  {
+    "condition": "orderly_retest",
+    "year": 2025,
+    "passes": true,
+    "trades": 39,
+    "wins": 15,
+    "net_r": 3.5476235818432365
+  },
+  {
+    "condition": "relative_calm",
+    "year": 2024,
+    "passes": false,
+    "trades": 31,
+    "wins": 11,
+    "net_r": 3.3450506023067943
+  },
+  {
+    "condition": "relative_calm",
+    "year": 2024,
+    "passes": true,
+    "trades": 63,
+    "wins": 27,
+    "net_r": 4.622733651768237
+  },
+  {
+    "condition": "relative_calm",
+    "year": 2025,
+    "passes": false,
+    "trades": 11,
+    "wins": 5,
+    "net_r": 2.2179066390476034
+  },
+  {
+    "condition": "relative_calm",
+    "year": 2025,
+    "passes": true,
+    "trades": 39,
+    "wins": 18,
+    "net_r": 3.6012457935585394
+  }
+]

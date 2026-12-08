@@ -1,0 +1,51 @@
+{
+  "dry_run": true,
+  "actual_exchange_orders": 0,
+  "rule": "normal_trail_runner",
+  "samples": [
+    {
+      "timestamp": "2025-07-03 10:00:00+00:00",
+      "archived_batch_complete": true,
+      "pairs": 50,
+      "ranked_signals": 1,
+      "reference_trade": "1000BONK/USDT:USDT",
+      "confirmed": true,
+      "runtime_seconds": 4.422
+    },
+    {
+      "timestamp": "2025-09-18 00:00:00+00:00",
+      "archived_batch_complete": true,
+      "pairs": 50,
+      "ranked_signals": 1,
+      "reference_trade": "HYPE/USDT:USDT",
+      "confirmed": true,
+      "runtime_seconds": 4.844
+    },
+    {
+      "timestamp": "2026-05-14 19:00:00+00:00",
+      "archived_batch_complete": true,
+      "pairs": 50,
+      "ranked_signals": 1,
+      "reference_trade": "LINK/USDT:USDT",
+      "confirmed": true,
+      "runtime_seconds": 5.5
+    },
+    {
+      "timestamp": "2026-10-21 17:00:00+00:00",
+      "archived_batch_complete": true,
+      "pairs": 50,
+      "ranked_signals": 1,
+      "reference_trade": "BTC/USDT:USDT",
+      "confirmed": true,
+      "runtime_seconds": 5.593
+    }
+  ],
+  "confirmed_shadow_orders": 4,
+  "isolated_sqlite": true,
+  "stale_inputs_blocked": true,
+  "stop_survives_reload": true,
+  "forming_minute_ignored": true,
+  "restart_restored_entry_plans": 4,
+  "wrong_rule_blocked": true,
+  "stop_refresh_seconds": 30
+}
