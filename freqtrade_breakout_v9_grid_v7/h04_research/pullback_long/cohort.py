@@ -7,6 +7,7 @@ import pandas as pd
 
 from replay_long import HERE, PROJECT, RESULTS, WORK, SharedCapacity, digest, native, read_json, sleeve
 from locations import EARLY, FRESH, REFERENCE
+from pullback_refinement import REFINEMENTS
 
 
 def run(rule, cohort):
@@ -25,13 +26,15 @@ def run(rule, cohort):
     if rule != 'original' and cohort == 'outside':
         lock = read_json(HERE/'nominee.json')
         assert lock['rule'] == rule and all(digest(PROJECT/k)==v for k,v in lock['model_sha256'].items())
-    cfg.update(strategy='CohortLong', strategy_path=str(HERE), pullback_rule=rule,
+    cfg.update(strategy='RefinedCohort' if rule in REFINEMENTS else 'CohortLong', strategy_path=str(HERE), pullback_rule=rule,
                datadir=str(mapped/'data'), h04_minute_cache=str(mapped/'minutes'))
     cfg['exchange']['pair_whitelist'] = pairs
     a,b = pd.to_datetime([start,end],utc=True)
     key = RESULTS/f'{rule}_{cohort}_5bp.json'
     deps = [HERE/'cohort.py', HERE/'CohortLong.py', HERE/'OptimizedLong.py', HERE/'LongOnly.py',
             PROJECT/'user_data/strategies/pullback_policy.py']
+    if rule in REFINEMENTS:
+        deps.extend([HERE/'RefinedCohort.py',PROJECT/'user_data/strategies/pullback_refinement.py'])
     sig = {f.name:digest(f) for f in deps}
     sig.update(cohort=cohort, rule=rule, dates=[start,end], pairs=pairs)
     # Use the full exchange specs for the pinned original contracts, or the

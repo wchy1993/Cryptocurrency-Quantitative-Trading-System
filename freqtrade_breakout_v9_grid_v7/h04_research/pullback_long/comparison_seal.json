@@ -1,0 +1,25 @@
+{
+  "rules": [
+    "original",
+    "normal_trail",
+    "normal_trail_runner"
+  ],
+  "core_changes_since_first_nomination": 0,
+  "selection": "The primary nominee improved the full window but lost the strict and 2026 restart comparisons. Compare just its already-developed normal-tier floor without the strong-trend extension. The 35-month series is now a retrospective comparison. Do not tune the 0.75R rule. No additional parameter or rule may be selected from the new checks.",
+  "independent": [
+    "All 40 contracts from a separate archive; none overlap the original 50 or the prior 39. 2024-01-01 to 2026-07-31. BTC context only.",
+    "The 27 original contracts with an earlier archive, 2020-12-01 to 2021-11-30."
+  ],
+  "decision": "A live replacement would need reliable net-return and win-rate improvement in realistic wallet comparisons. Prefer the incumbent if the strict all-50 and reset accounts fail to support the gain or independent markets show inconsistent transfer. A more profitable 35-month result alone does not qualify.",
+  "model_sha256": {
+    "h04_research/pullback_long/RefinedLong.py": "f77c6d440e11b6a1d8fae8d4459ca1662f4aba9383317cc5243b7ec7a24a7f15",
+    "h04_research/pullback_long/LongOnly.py": "c1fba1382c5e93c4e3394b1442d351ebd9208cd6444e20d5f435ac93b04fa14e",
+    "h04_research/pullback_long/replay_refinement.py": "f95a9809416b992c0ea2daee88f4324fbfb1050eb385af8b0c0ed84cad52a4f2",
+    "user_data/strategies/pullback_policy.py": "25157de22c115efeeffed74240d143274ca2043db99556732c4777f83430840d",
+    "user_data/strategies/pullback_refinement.py": "458226e93de0946b36bbb848cd2116c00a5c47e68dc431184aa1df3665b9bf6a",
+    "h04_research/pullback_long/CohortLong.py": "2a65c6131bd8692ba9e94f61df43ae735fdae3088b46f24f3af0fb2570cbe372",
+    "h04_research/pullback_long/RefinedCohort.py": "ef855dc35f03399fc9c7b8f13a3d0ddd25c2e305660840115f016e11280d6ab8",
+    "h04_research/pullback_long/SynchronizedLong.py": "0637b046f25c101b80f4fcfc2a3fddf8f1e29f302b1342f0a2994ade2eccbf3b",
+    "h04_research/pullback_long/comparison_wallet.py": "f7b225824fa9b72caab4243fb368e6557e4d8fd8b78a47a3c6b041cb4600bc2d"
+  }
+}

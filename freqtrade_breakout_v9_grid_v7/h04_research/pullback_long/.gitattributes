@@ -1,0 +1,6 @@
+# Native receipt and selection hashes are over the original file bytes.
+nominee.json -text
+comparison_seal.json -text
+results/**/*.json -text
+results/*.json -text
+results/ledgers/*.parquet binary
