@@ -90,6 +90,9 @@ def publish():
         for role,model in [('control','original'),('candidate',nominee)]:
             report.append(wallet_row(CASES[case]+' · '+LABELS[model],r[role]['full']))
     a,b=(data['full'][role]['full'] for role in ('control','candidate'))
+    if 'published' in data:
+        cap=[data['published'][role]['capacity'] for role in ('control','candidate')]
+        report += ['',f"沿用发布回测的无成交量上限设置，原版有 {cap[0]['above100']} 个币种成交分钟、候选有 {cap[1]['above100']} 个币种成交分钟的模拟订单量超过该币整分钟市场总量。峰值分别为该分钟成交量的 {cap[0]['highest_nonzero_pct']/100:.1f} 倍和 {cap[1]['highest_nonzero_pct']/100:.1f} 倍。实盘判断使用上表有 5% 参与上限的口径。"]
     att=read_json(RESULTS/'comparison/exit_attribution_full.json')
     tr=att['transitions']
     old_c,new_c=(att['net_concentration'][role] for role in ('control','candidate'))
@@ -143,7 +146,7 @@ def publish():
         '- 六币 234 项形态前缀及 96 小时实盘输入窗口核对通过，另有 16 个破位退出和 5 个浮盈保护时序用例。上游冻结特征的五处截断复算记录在原研究目录。成交深度、全池实时数据就绪延迟和真实订单回报仍需前瞻模拟验证。 [截断记录](../ranking/results/prefix.json) · [新增审计](results/input_checks.json) · [交易所历史资金费接口](https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/Get-Funding-Rate-History)','',
         '[筛选锁定记录](selection.json) · [原版逐笔](results/trades_original_full.csv) · [候选逐笔](results/trades_'+nominee+'_full.csv) · [日终权益](results/daily_equity_full.csv) · [逐月与资金费审计](results/comparison/full.json) · [300 份历史文件与分钟缓存复核](results/market_data_checks.json) · [结构判断](../../user_data/strategies/h04_breakout_structure.py) · [浮盈保护](../../user_data/strategies/h04_accepted_floor.py)','',
         '## 前瞻模拟','',
-        '原版和浮盈保护版各用一个 3,000 USDT 模拟账户，各自拥有交易库和风控状态。沿用发布的 50 币同步、H04 单槽限制、盘口报价和单边 0.08% 手续费。历史主基线另收了固定 5 个基点冲击成本；模拟成交和真实撮合仍有差异。两版共享原入场实现，候选覆盖结构延续多单的保护回调。 [模拟入口](paper_accounts.py) · [两版策略](paper/H04BreakoutPaper.py)','',
+        '原版和浮盈保护版各用一个 3,000 USDT 模拟账户，各自拥有交易库和风控状态。沿用发布的 50 币同步、H04 单槽限制、盘口报价和单边 0.08% 手续费。历史主基线另计 5 个基点固定冲击成本。模拟成交和真实撮合仍有差异。两版共享原入场实现，候选覆盖结构延续多单的保护回调。 [模拟入口](paper_accounts.py) · [两版策略](paper/H04BreakoutPaper.py)','',
         '在项目目录执行 `py -3.12 h04_research/breakout_structure/paper_accounts.py check` 核对两个临时账户。需要开始前瞻模拟时，可在两个终端分别执行同一命令，将 `check` 换为 `control` 和 `candidate`。另有 `snapshot` 可读取交易所当前公开行情，逐币比较同一收盘小时的入场结果，并禁止提交订单。','',
         '## 复现','','本次回放使用 Python 3.12.10、Freqtrade 2026.6 和 pandas 3.0.5。在包含已核验的 `research/h04_deep` 历史归档的项目目录运行下列命令。','', '```powershell',
         'py -3.12 h04_research/breakout_structure/verify_market.py',
@@ -154,13 +157,16 @@ def publish():
         'py -3.12 h04_research/breakout_structure/assess_breakout.py compare '+' '.join(data),
         'py -3.12 h04_research/breakout_structure/market_moves.py full reset',
         'py -3.12 h04_research/breakout_structure/exit_attribution.py',
+        'py -3.12 h04_research/breakout_structure/validate_cases.py',
         'py -3.12 h04_research/breakout_structure/publish.py','```','']
     public_check = RESULTS/'public_snapshot.json'
     if public_check.is_file():
         snapshot = read_json(public_check)
         a,b = snapshot['roles']
-        line = (f"公开行情核对使用 UTC {a['decision_hour_utc']} 的同一收盘小时。两个模拟账户分别完成 {a['pairs']} 和 {b['pairs']} 个合约的计算，"
-                f"两版入场列表相同，共 {len(a['signals'])} 个信号。该次检查订单数为 {snapshot['orders']}。 [公开行情记录](results/public_snapshot.json)")
+        within = all(r['inside_entry_window'] for r in snapshot['roles'])
+        timing = '观察发生在开仓时限内。' if within else '观察发生在 30 秒开仓时限之后，实时报单时延和成交质量仍待前瞻观察。'
+        line = (f"公开行情核对使用 UTC {a['decision_hour_utc']} 的同一决策小时。两个模拟账户各完成 {a['pairs']} 个合约的计算，"
+                f"逐币特征摘要和入场列表一致，共 {len(a['signals'])} 个信号。该次检查订单数为 {snapshot['orders']}。"+timing+" [公开行情记录](results/public_snapshot.json)")
         pos = report.index('## 复现')
         report[pos:pos] = [line,'']
     (HERE/'README.md').write_text('\n'.join(report),encoding='utf-8')

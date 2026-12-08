@@ -1,0 +1,24 @@
+{
+  "roles": [
+    {
+      "role": "control",
+      "decision_hour_utc": "2026-12-08T17:00:00+00:00",
+      "observed_utc": "2026-12-08T17:38:13.088061+00:00",
+      "pairs": 50,
+      "signals": [],
+      "feature_digest": "b10841be75e0fed4c0e48209de0a6207bdd1ed03e1d25e5276e7137c2a6b0147",
+      "inside_entry_window": false
+    },
+    {
+      "role": "candidate",
+      "decision_hour_utc": "2026-12-08T17:00:00+00:00",
+      "observed_utc": "2026-12-08T17:39:06.165636+00:00",
+      "pairs": 50,
+      "signals": [],
+      "feature_digest": "b10841be75e0fed4c0e48209de0a6207bdd1ed03e1d25e5276e7137c2a6b0147",
+      "inside_entry_window": false
+    }
+  ],
+  "orders": 0,
+  "calculation_workers_per_observation": 2
+}

@@ -1,0 +1,105 @@
+{
+  "cases": 20,
+  "wallets": {
+    "original_dev": {
+      "trades": 266,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -2.80524545814842e-08
+    },
+    "probe_dev": {
+      "trades": 266,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -1.2244709068909287e-07
+    },
+    "retest_dev": {
+      "trades": 267,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": 3.1312083592638373e-08
+    },
+    "failure_dev": {
+      "trades": 296,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -1.4661054592579603e-09
+    },
+    "probe_failure_dev": {
+      "trades": 296,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -3.865716280415654e-08
+    },
+    "retest_failure_dev": {
+      "trades": 299,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -1.8480932340025902e-08
+    },
+    "expansion_dev": {
+      "trades": 434,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -3.783316060435027e-08
+    },
+    "accepted_floor_dev": {
+      "trades": 276,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": 8.549250196665525e-09
+    },
+    "original_full": {
+      "trades": 367,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -7.4214767664670944e-09
+    },
+    "accepted_floor_full": {
+      "trades": 378,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -1.877197064459324e-09
+    },
+    "original_reset": {
+      "trades": 126,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": 3.7325662560760975e-09
+    },
+    "accepted_floor_reset": {
+      "trades": 126,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": 6.293703336268663e-09
+    },
+    "original_cost10": {
+      "trades": 371,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": 5.943002179265022e-08
+    },
+    "accepted_floor_cost10": {
+      "trades": 388,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": 3.719469532370567e-08
+    },
+    "original_published": {
+      "trades": 463,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -6.752088665962219e-09
+    },
+    "accepted_floor_published": {
+      "trades": 497,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": 5.98374754190445e-08
+    },
+    "original_top30": {
+      "trades": 345,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -3.48118192050606e-08
+    },
+    "accepted_floor_top30": {
+      "trades": 359,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": 1.278385752812028e-08
+    },
+    "original_strict": {
+      "trades": 201,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -1.0113581083714962e-09
+    },
+    "accepted_floor_strict": {
+      "trades": 204,
+      "overlapping_positive_duration_positions": 0,
+      "final_cash_difference_usdt": -1.3907992979511619e-08
+    }
+  }
+}

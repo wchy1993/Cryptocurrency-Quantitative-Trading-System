@@ -1,0 +1,33 @@
+{
+  "profile": "accepted_floor",
+  "case": "reset",
+  "catalogue": {
+    "eligible_episode_starts": 11898
+  },
+  "summary": {
+    "both": {
+      "events": 5880,
+      "control": 46,
+      "candidate": 49,
+      "shared": 44,
+      "added": 5,
+      "missed": 2
+    },
+    "long": {
+      "events": 2814,
+      "control": 30,
+      "candidate": 33,
+      "shared": 28,
+      "added": 5,
+      "missed": 2
+    },
+    "short": {
+      "events": 3066,
+      "control": 16,
+      "candidate": 16,
+      "shared": 16,
+      "added": 0,
+      "missed": 0
+    }
+  }
+}

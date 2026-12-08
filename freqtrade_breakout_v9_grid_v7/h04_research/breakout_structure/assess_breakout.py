@@ -209,9 +209,13 @@ def paired_blocks(baseline, candidate):
     def limits(x):
         x = x[np.isfinite(x)]
         return [float(n) for n in np.quantile(x, [.025, .5, .975])]
+    with np.errstate(invalid='ignore'):
+        win, pf = wb-wa, pb-pa
+    growth = 100*np.expm1(12*(gb-ga))
     return dict(months=n, block_months=block, repetitions=reps, seed=20240101, percentiles=[2.5,50,97.5],
-                win_rate_delta_pp=limits(wb-wa), profit_factor_delta=limits(pb-pa),
-                annualized_relative_growth_pct=limits(100*np.expm1(12*(gb-ga))))
+                win_rate_delta_pp=limits(win), profit_factor_delta=limits(pf),
+                annualized_relative_growth_pct=limits(growth),
+                finite_repetitions={k:int(np.isfinite(v).sum()) for k,v in [('win_rate',win),('profit_factor',pf),('growth',growth)]})
 
 
 def market_regimes(wallet):

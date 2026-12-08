@@ -1,0 +1,30 @@
+{
+  "same_hour_matches": 118,
+  "transitions": {
+    "both_win": 55,
+    "earlier_exit": 8,
+    "same_exit": 109,
+    "neither_win": 61,
+    "gained_win": 2,
+    "earlier_exit_gained_win": 2
+  },
+  "original_only": 8,
+  "candidate_only": 8,
+  "unmatched_original_wins": 1,
+  "unmatched_candidate_wins": 3,
+  "all_wins_delta": 4,
+  "net_concentration": {
+    "control": {
+      "top_pair": "XLM/USDT:USDT",
+      "top_net_usdt": 9218.29084714,
+      "share_of_wallet_net_pct": 38.154860843813935,
+      "other_recorded_fills_pf": 2.598901290678359
+    },
+    "candidate": {
+      "top_pair": "XLM/USDT:USDT",
+      "top_net_usdt": 10374.05279457,
+      "share_of_wallet_net_pct": 38.812064530275705,
+      "other_recorded_fills_pf": 2.823305160576776
+    }
+  }
+}
