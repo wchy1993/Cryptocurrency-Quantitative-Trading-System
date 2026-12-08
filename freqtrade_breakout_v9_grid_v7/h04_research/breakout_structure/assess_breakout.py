@@ -7,7 +7,7 @@ import math
 import numpy as np
 import pandas as pd
 
-from funded import HERE, PROJECT, RESULTS, digest, native, read_json, save_json
+from funded import HERE, PROJECT, RESULTS, STORE, digest, native, read_json, save_json
 from minute_risk import fixings
 from extended import PROFILES, hashes_for
 from portfolio_minute import minute_equity
@@ -80,6 +80,21 @@ class Wallet:
         grid = pd.date_range(self.start, self.end, freq=freq).union([self.start, self.end]).sort_values()
         return [self.interval(a, b) for a, b in zip(grid[:-1], grid[1:])]
 
+    def fills(self):
+        count = outside = 0
+        for trade in self.book.itertuples():
+            times, bars = minute_tape().arrays(trade.pair)
+            for order in trade.orders:
+                stamp = order['order_filled_timestamp'] // 1000
+                i = times.searchsorted(stamp)
+                if i == len(times) or times[i] != stamp:
+                    raise ValueError(f'No minute bar for fill at {stamp} on {trade.pair}')
+                high, low = bars[i, 1:3]
+                price = order['safe_price']
+                outside += int(price < low*(1-1e-8) or price > high*(1+1e-8))
+                count += 1
+        return dict(actual_fills=count, outside_minute_high_low=outside)
+
     def audit(self):
         full = self.interval(self.start, self.end)
         pnl = self.book.profit_abs
@@ -89,7 +104,7 @@ class Wallet:
                     signed_funding_usdt=float(self.book.funding_fees.sum()),
                     largest_single_trade_funding_timing_difference_usdt=self.boundary,
                     capacity=self.receipt['capacity'], reconciliation=self.receipt['reconciliation'],
-                    max_delay=self.receipt['max_delay'])
+                    fill_check=self.fills(), max_delay=self.receipt['max_delay'])
 
 
 def matched_trades(baseline, candidate):
@@ -199,12 +214,28 @@ def paired_blocks(baseline, candidate):
                 annualized_relative_growth_pct=limits(100*np.expm1(12*(gb-ga))))
 
 
+def market_regimes(wallet):
+    frame = pd.read_feather(STORE/'features/BTC_USDT_USDT.feather',columns=['date','eff24']).set_index('date')
+    clocks = wallet.book.open_date.dt.floor('h') - pd.Timedelta(hours=1)
+    er = frame.eff24.reindex(pd.DatetimeIndex(clocks)).to_numpy()
+    labels = np.select([~np.isfinite(er),er >= .35,er <= -.35], ['missing','up','down'], default='range')
+    output = {}
+    for label, book in wallet.book.groupby(labels):
+        pnl = book.profit_abs
+        plus, minus = float(pnl[pnl>0].sum()), float(-pnl[pnl<0].sum())
+        output[label] = dict(trades=len(pnl),wins=int(pnl.gt(0).sum()),win_rate_pct=100*float(pnl.gt(0).mean()),
+                             profit_factor=ratio(plus,minus),net_usdt=plus-minus,
+                             median_net_on_first_notional_pct=100*float(book.normalized_pnl.median()))
+    return output
+
+
 def deliver(cases):
     lock = read_json(HERE/'selection.json')
     for case in cases:
         control, candidate = (Wallet(name, case) for name in ('original', lock['profile']))
         data = dict(control=control.audit(), candidate=candidate.audit(), capture=capture(control, candidate),
-                    paired_month_blocks=paired_blocks(control, candidate))
+                    paired_month_blocks=paired_blocks(control, candidate),
+                    btc_24h_signed_er_regimes=dict(control=market_regimes(control),candidate=market_regimes(candidate)))
         save_json(RESULTS/'comparison'/f'{case}.json', data)
         if case not in ('full', 'reset'):
             continue

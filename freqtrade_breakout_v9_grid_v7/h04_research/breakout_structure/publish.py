@@ -103,9 +103,19 @@ def publish():
         v=y['audit']['full']; opportunity=y.get('opportunity',{})
         report.append(f"| {LABELS[k]} | {v['return_pct']:+,.2f}% | {v['win_rate_pct']:.2f}% | {v['profit_factor']:.3f} | {v['minute_dd_pct']:.2f}% | {v['trades']} | "+(f"{opportunity['top_matched']}/{opportunity['top']}" if opportunity else '参照')+' | '+('参照' if k=='original' else '满足' if y['eligible'] else '未同时满足')+' |')
     ci = reset['paired_month_blocks']
+    regime_section = ['','### 入场时的市场环境','',
+        '以进场前最后一根已收盘 BTC 小时线的 24 小时有向效率系数分组。达到 +0.35 为上行，低于或等于 −0.35 为下行，其余为震荡。此分类仅用于检查策略在不同环境中的结果。','',
+        '| 35 个月市场环境 | 原版笔数 | 候选笔数 | 原版胜率 | 候选胜率 | 原版 PF | 候选 PF |',
+        '|---|---:|---:|---:|---:|---:|---:|']
+    regimes = data['full']['btc_24h_signed_er_regimes']
+    for key,label in [('up','上行'),('range','震荡'),('down','下行')]:
+        a,b = (regimes[s].get(key,{}) for s in ('control','candidate'))
+        regime_section.append(f"| {label} | {a.get('trades',0)} | {b.get('trades',0)} | {number(a.get('win_rate_pct'))}% | {number(b.get('win_rate_pct'))}% | {number(a.get('profit_factor'),'.3f')} | {number(b.get('profit_factor'),'.3f')} |")
+    report += regime_section
     report += ['','开发门槛要求累计净收益、胜率、PF 同升，分钟回撤不增加，交易笔数至少保留 85%，头部机会至少保留 80%。如全数未达标，排名第一仅供诊断。','',
         f"2026 年独立账户以连续 3 个月为块成对抽取 6,000 次。候选减原版的胜率差 95% 区间为 {ci['win_rate_delta_pp'][0]:+.2f} 至 {ci['win_rate_delta_pp'][2]:+.2f} 个百分点，PF 差为 {ci['profit_factor_delta'][0]:+.2f} 至 {ci['profit_factor_delta'][2]:+.2f}。仅有 11 个月且相邻月份相关，历史开发也曾使用过这段市场。这里无法证明未来优势。",'',
         '## 执行边界与复核材料','',
+        f"- 主基线逐笔重建了原版 {data['full']['control']['fill_check']['actual_fills']} 次和候选 {data['full']['candidate']['fill_check']['actual_fills']} 次真实历史 K 线上的模拟成交。超出对应分钟高低区间的笔数分别为 {data['full']['control']['fill_check']['outside_minute_high_low']} 和 {data['full']['candidate']['fill_check']['outside_minute_high_low']}。容量限制下最长退出等待分别为 {data['full']['control']['max_delay']} 和 {data['full']['candidate']['max_delay']} 分钟。",
         '- 基线单边 8 个基点手续费，加 5 个基点模拟滑点，两边均收取。压力回放提高至 10 个基点滑点。成本以成交金额扣除，盘口排队、不同币种瞬时价差和市价冲击仍有差异。',
         '- 下单根据已完成的分钟成交量约束额度。实际撮合对同币同一分钟全部订单共用 5% 成交量上限。超量入场可以落空，超量出场延期，可成交时使用届时价格。发布费率场景另列，原历史撮合未启用这个成交量上限。',
         '- 小时和 15 分钟形态在收盘后可用。资金费按历史记录及相应标记价计入，归档中有 1、4、8 小时等间隔。OI 未作为输入。分钟净值按真实成交重建并逐笔对账。交易履历中的资金费以引擎的实际归属时点结算，现金流与分钟边界差值保留在审计里。',
