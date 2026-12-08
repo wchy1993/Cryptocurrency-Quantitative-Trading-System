@@ -1,6 +1,4 @@
 """Verify the archived raw files and every row of the minute tape used by the matcher."""
-from pathlib import Path
-
 import numpy as np
 import pandas as pd
 import pyarrow as pa

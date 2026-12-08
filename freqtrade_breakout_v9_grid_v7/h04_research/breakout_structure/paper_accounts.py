@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import secrets
@@ -89,6 +90,7 @@ def check(work):
             assert bot.__class__.__name__==NAMES[role] and bot.comparison_mode=='cs08_solo_parity'
             assert final['dry_run'] is True and final['dry_run_wallet']==3000 and len(final['exchange']['pair_whitelist'])==50
             assert not final['api_server']['enabled'] and not final['force_entry_enable'] and bot.order_types['stoploss_on_exchange']
+            assert final['fee']==.0008 and final['trading_mode']=='futures' and final['margin_mode']=='isolated'
             lock_path=Path(final['structural_state_dir'])/'runtime.lock'
             probe=subprocess.run([sys.executable,str(Path(__file__).resolve()),'_lock',str(lock_path)])
             if probe.returncode!=19:
@@ -98,7 +100,12 @@ def check(work):
     finally:
         for bot in opened:
             bot._cs08._lock.close()
-    print('OK: two native paper strategies, 3000 USDT each, 50 contracts, one H04 sleeve and exclusive state.')
+    reopened=StrategyResolver.load_strategy(final)
+    try:
+        assert reopened._cs08.journal['identity']['db_url']==final['db_url'] and not reopened._cs08.journal['orders']
+    finally:
+        reopened._cs08._lock.close()
+    print('OK: two native paper strategies, 3000 USDT each, 50 contracts, one H04 sleeve, exclusive state and restart.')
 
 
 def public_hour(role, work):
@@ -127,15 +134,25 @@ def public_hour(role, work):
             if len(pairs)!=50 or strategy._cs08._ready_hour!=stamp:
                 raise RuntimeError(f'Current UTC hour did not become ready on all 50 contracts for {role}')
             candidates = []
+            evidence = []
             for pair in sorted(pairs):
                 candles,_ = bot.dataprovider.get_analyzed_dataframe(pair,strategy.timeframe)
                 row = candles.iloc[-1]
                 if int(row.date.timestamp())+3600!=stamp:
                     raise RuntimeError(f'Stale published frame for {pair}')
+                _, signals = strategy._cs08._frames[pair]
+                last = signals.iloc[-1]
+                if int(last.date.timestamp())+3600!=stamp:
+                    raise RuntimeError(f'Stale structural frame for {pair}')
+                values=[float(last[field]) for field in ('close','atr','eff12','close_position','family','entry_score','entry_stop_distance')]
+                evidence.append([pair,*[round(v,10) if math.isfinite(v) else None for v in values]])
                 if row.enter_long==1 or row.enter_short==1:
+                    if not str(row.enter_tag).startswith('bo_'):
+                        raise ValueError('A different sleeve entered the H04 paper signal list')
                     candidates.append(dict(pair=pair,tag=str(row.enter_tag),side='short' if row.enter_short==1 else 'long'))
             result = dict(role=role,decision_hour_utc=datetime.fromtimestamp(stamp,timezone.utc).isoformat(),
                           observed_utc=now.isoformat(),pairs=len(pairs),signals=candidates,
+                          feature_digest=hashlib.sha256(json.dumps(evidence,separators=(',',':')).encode()).hexdigest(),
                           inside_entry_window=now.timestamp()-stamp<=30)
         finally:
             bot.cleanup()
@@ -146,7 +163,7 @@ def public_hour(role, work):
 def snapshot(work):
     results = [public_hour(role,work) for role in NAMES]
     a,b = results
-    if a['decision_hour_utc']!=b['decision_hour_utc'] or a['signals']!=b['signals']:
+    if a['decision_hour_utc']!=b['decision_hour_utc'] or a['signals']!=b['signals'] or a['feature_digest']!=b['feature_digest']:
         raise ValueError('Snapshots need the same completed hour and the same H04 entry decisions')
     output = dict(roles=results,orders=0,calculation_workers_per_observation=2)
     destination=PROJECT/'research/h04_deep/breakout_structure/public_snapshot.json'

@@ -3,6 +3,8 @@
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
+from matplotlib.ticker import NullFormatter
 import pandas as pd
 
 from funded import HERE, RESULTS, read_json
@@ -36,18 +38,30 @@ def wallet_row(label, b):
 def curve(nominee):
     frame = pd.read_csv(RESULTS/'daily_equity_full.csv',parse_dates=['utc']).set_index('utc')
     fresh = pd.read_csv(RESULTS/'daily_equity_reset.csv',parse_dates=['utc']).set_index('utc')
+    available={f.name for f in font_manager.fontManager.ttflist}
+    font=next((f for f in ('Microsoft YaHei','Noto Sans CJK SC','SimHei') if f in available),None)
+    if font:
+        plt.rcParams.update({'font.family':font,'axes.unicode_minus':False})
+    titles = ['2024 年 1 月至 2026 年 11 月连续复利','2026 年 1 月起独立重置为 3,000 USDT'] if font else ['January 2024 to November 2026','Fresh 3,000 USDT account in January 2026']
+    names = ('原版 H04',LABELS[nominee]) if font else ('Original H04',nominee.replace('_',' '))
     fig,axes = plt.subplots(2,1,figsize=(10,6.8),constrained_layout=True,gridspec_kw={'height_ratios':[1.4,1.]})
-    for ax,df,title in zip(axes,[frame,fresh],['January 2024 to November 2026','Fresh 3,000 USDT account in January 2026']):
-        for profile,name,color in [('original','Original H04','#475569'),(nominee,nominee.replace('_',' '),'#087e82')]:
+    for ax,df,title in zip(axes,[frame,fresh],titles):
+        for profile,name,color in [('original',names[0],'#475569'),(nominee,names[1],'#087e82')]:
             ax.plot(df.index,df[profile],label=name,color=color,linewidth=1.65)
         ax.set_title(title,loc='left',fontsize=12)
         ax.set_yscale('log')
+        bottom,top = ax.get_ylim()
+        ax.set_yticks([v for v in (3000,5000,10000,20000,30000,50000,100000,200000) if bottom<=v<=top])
         ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda x, _: f'{x:,.0f}'))
+        ax.yaxis.set_minor_formatter(NullFormatter())
+        ax.set_xlim(df.index[0],df.index[-1])
         ax.grid(axis='y',which='both',alpha=.18)
-        ax.set_ylabel('USDT (log scale)')
+        ax.set_ylabel('权益 USDT（对数轴）' if font else 'USDT (log scale)')
         ax.spines[['right','top']].set_visible(False)
         ax.legend(loc='upper left',frameon=False)
     axes[0].axvline(pd.Timestamp('2026-01-01',tz='UTC'),color='#b45309',linestyle=':',lw=1)
+    axes[0].text(pd.Timestamp('2026-01-05',tz='UTC'),.98,'确认期开始' if font else 'Confirmation',fontsize=9,
+                 color='#92400e',va='top',transform=axes[0].get_xaxis_transform())
     fig.savefig(RESULTS/'equity.png',dpi=150)
     plt.close(fig)
 
@@ -66,15 +80,21 @@ def publish():
     passed = lock['eligible'] and all(primary[k] for k in ('full','reset','strict','top30','cost10'))
     reset = data['reset']
     report = ['# H04 突破策略独立账户对照','',
-        ('可进入冻结参数的独立模拟观察。' if passed else '本轮证据不足以支持替换现行 H04。')+
+        ('候选满足全部预定比较条件，可进入冻结参数的独立模拟观察。' if passed else '建议实盘保留现行 H04，候选单独模拟观察。')+
         '开发期按预先登记的顺序选出「'+LABELS[nominee]+'」。'+MODELS[nominee],'',
-        '两版均从 3,000 USDT 起步。覆盖 UTC 2024-01-01 零点至 2026-11-30 结束，共 35 个月。原版保留传统脉冲和结构延续两个入口，同用一个 H04 仓位。组合里另外三个策略未参与本表复利。','',
+        '两版均从 3,000 USDT 起步。覆盖 UTC 2024-01-01 零点至 2026-11-30 结束，共 35 个月。传统脉冲和结构延续两个入口共用一个 H04 仓位，按 H04 独立账户计算复利。','',
         '## 同口径连续账户与独立重置','',
         '| 场景和策略 | 期末 USDT | 累计净收益率 | 净胜率 | PF | 分钟最大回撤 | 平仓 | 日夏普 | 卡玛 |',
         '|---|---:|---:|---:|---:|---:|---:|---:|---:|']
     for case,r in data.items():
         for role,model in [('control','original'),('candidate',nominee)]:
             report.append(wallet_row(CASES[case]+' · '+LABELS[model],r[role]['full']))
+    a,b=(data['full'][role]['full'] for role in ('control','candidate'))
+    att=read_json(RESULTS/'comparison/exit_attribution_full.json')
+    tr=att['transitions']
+    old_c,new_c=(att['net_concentration'][role] for role in ('control','candidate'))
+    report += ['',f"原版净盈利贡献最大的合约为 {old_c['top_pair']}，占全期净利润 {old_c['share_of_wallet_net_pct']:.1f}%。候选的 {new_c['top_pair']} 占 {new_c['share_of_wallet_net_pct']:.1f}%。仅从固定成交账本移除各自贡献最大的合约后，剩余交易 PF 分别为 {old_c['other_recorded_fills_pf']:.2f} 和 {new_c['other_recorded_fills_pf']:.2f}。该拆分没有重新分配空出的仓位或资金。"]
+    report += ['',f"完整账户中，原版盈利单合计 {a['gross_wins']:,.2f} U、亏损单合计 {a['gross_losses']:,.2f} U。候选分别为 {b['gross_wins']:,.2f} U 和 {b['gross_losses']:,.2f} U。两版同币、同向且同小时开仓的 {att['same_hour_matches']} 笔中，{tr.get('gained_win',0)} 笔由非盈利转为盈利，{tr.get('lost_win',0)} 笔由盈利转为非盈利。风险保护也会提前结束原本能走得更远的盈利单。 [同期开仓逐笔对照](results/comparison/matched_trades_full.csv)"]
     report += ['','累计收益含复利。PF 为每笔扣除成本、资金费后的盈利金额总和除以亏损金额总和的绝对值。回撤按分钟收盘盯市，日夏普使用 UTC 日收益、零无风险利率及 365 日年化。卡玛采用同一段年化复利除以分钟最大回撤。','',
         '![两次回放的日终权益](results/equity.png)','','## 分年度与确认期分段','',
         '| 区间和策略 | 期末 USDT | 区间净收益率 | 净胜率 | PF | 区间分钟回撤 | 平仓 | 日夏普 | 卡玛 |',
@@ -125,14 +145,24 @@ def publish():
         '## 前瞻模拟','',
         '原版和浮盈保护版各用一个 3,000 USDT 模拟账户，各自拥有交易库和风控状态。沿用发布的 50 币同步、H04 单槽限制、盘口报价和单边 0.08% 手续费。历史主基线另收了固定 5 个基点冲击成本；模拟成交和真实撮合仍有差异。两版共享原入场实现，候选覆盖结构延续多单的保护回调。 [模拟入口](paper_accounts.py) · [两版策略](paper/H04BreakoutPaper.py)','',
         '在项目目录执行 `py -3.12 h04_research/breakout_structure/paper_accounts.py check` 核对两个临时账户。需要开始前瞻模拟时，可在两个终端分别执行同一命令，将 `check` 换为 `control` 和 `candidate`。另有 `snapshot` 可读取交易所当前公开行情，逐币比较同一收盘小时的入场结果，并禁止提交订单。','',
-        '## 复现','','在包含冻结历史归档的项目目录运行下列命令。所有账户均为历史回放。','', '```powershell',
+        '## 复现','','本次回放使用 Python 3.12.10、Freqtrade 2026.6 和 pandas 3.0.5。在包含已核验的 `research/h04_deep` 历史归档的项目目录运行下列命令。','', '```powershell',
+        'py -3.12 h04_research/breakout_structure/verify_market.py',
         'py -3.12 h04_research/breakout_structure/verify_rules.py',
         'py -3.12 h04_research/breakout_structure/suite.py original/dev '+' '.join(k+'/dev' for k in lock['development'])+' --jobs 2',
         'py -3.12 h04_research/breakout_structure/assess_breakout.py select',
         'py -3.12 h04_research/breakout_structure/suite.py '+' '.join(v+'/'+k for k in data for v in ['original',nominee])+' --jobs 2',
         'py -3.12 h04_research/breakout_structure/assess_breakout.py compare '+' '.join(data),
         'py -3.12 h04_research/breakout_structure/market_moves.py full reset',
+        'py -3.12 h04_research/breakout_structure/exit_attribution.py',
         'py -3.12 h04_research/breakout_structure/publish.py','```','']
+    public_check = RESULTS/'public_snapshot.json'
+    if public_check.is_file():
+        snapshot = read_json(public_check)
+        a,b = snapshot['roles']
+        line = (f"公开行情核对使用 UTC {a['decision_hour_utc']} 的同一收盘小时。两个模拟账户分别完成 {a['pairs']} 和 {b['pairs']} 个合约的计算，"
+                f"两版入场列表相同，共 {len(a['signals'])} 个信号。该次检查订单数为 {snapshot['orders']}。 [公开行情记录](results/public_snapshot.json)")
+        pos = report.index('## 复现')
+        report[pos:pos] = [line,'']
     (HERE/'README.md').write_text('\n'.join(report),encoding='utf-8')
     print('Report:',HERE/'README.md','all robustness conditions:',passed)
 

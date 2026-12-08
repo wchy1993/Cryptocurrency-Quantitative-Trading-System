@@ -1,7 +1,6 @@
 """Diagnose post-breakout profit giveback on the original 2024-25 funded continuations."""
 import json
 
-import numpy as np
 import pandas as pd
 
 from assess_breakout import Wallet, minute_tape
