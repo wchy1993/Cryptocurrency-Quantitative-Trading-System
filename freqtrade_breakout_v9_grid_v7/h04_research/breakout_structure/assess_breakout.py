@@ -7,7 +7,7 @@ import math
 import numpy as np
 import pandas as pd
 
-from funded import HERE, PROJECT, RESULTS, RULES, digest, model_hashes, native, read_json, save_json
+from funded import HERE, PROJECT, RESULTS, digest, native, read_json, save_json
 from minute_risk import fixings
 from extended import PROFILES, hashes_for
 from portfolio_minute import minute_equity
