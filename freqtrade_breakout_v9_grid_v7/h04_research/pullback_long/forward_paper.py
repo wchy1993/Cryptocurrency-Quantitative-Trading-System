@@ -9,6 +9,7 @@ import secrets
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
+from filelock import FileLock
 from freqtrade.commands import Arguments
 from freqtrade.configuration import Configuration
 from freqtrade.configuration.config_validation import validate_config_consistency
@@ -115,12 +116,14 @@ def main():
     action = parser.parse_args().action
     os.chdir(PROJECT)
     paper_environment()
-    check_pair()
+    logs = Path('user_data/logs')
+    logs.mkdir(parents=True, exist_ok=True)
+    # Freqtrade creates its shared data directories during first-time config loading.
+    with FileLock(str(logs / 'pullback-forward-init.lock')):
+        check_pair()
     if action == 'snapshot':
         check_public_pair()
     elif action in CONFIGS:
-        logs = Path('user_data/logs')
-        logs.mkdir(parents=True, exist_ok=True)
         freqtrade_main(['trade', '-c', CONFIGS[action], '--logfile',
                         str(logs / f'pullback-forward-{action}.log')])
 
