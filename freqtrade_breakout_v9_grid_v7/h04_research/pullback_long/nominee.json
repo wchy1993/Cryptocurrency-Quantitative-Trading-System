@@ -1,0 +1,35 @@
+{
+  "rule": "normal_trail_runner",
+  "development_end_exclusive": "2026-01-01",
+  "selection": "20 native alternatives plus the original. Chosen for improved net return and win rate in both 2024 and 2025, near original turnover, original risk, and the same two rules tested separately. Earlier stressed sample 2021-12 to 2023-11 still lost money. No 2026 candidate or other-contract nominee run opened before selection.",
+  "development_sha256": {
+    "breakeven_5bp_20260101.json": "7b8499069dd80a36e98b826cc7a2a1768b53ec577273b548f5f3b26737576a1b",
+    "compression_5bp_20260101.json": "a45dfb7bcec818738a4bffed7dc22463c69a1910817e737f8c14d82e1385385d",
+    "demand_5bp_20260101.json": "ba589b99906b083e3190b9b800391188ff50f0546a46fe49432395372bf21109",
+    "giveback_5bp_20260101.json": "e7c49265ef6bd2c190d67a185ef70b319c6fc655d8f26a868c2ca0c41ef7721c",
+    "leaders_5bp_20260101.json": "116891b7e404a0cb732032dcad6d2fa8934edecd7b0bc4e0b3ada7be36365863",
+    "long_runner_5bp_20260101.json": "2ceca9c254fd9b30c42953ed9158ead9c5fb7254be1eb2216a722083881e1f82",
+    "normal_demand_5bp_20260101.json": "3e039accb36d3b235b5d97e90cafca1cdf7224835bcb0d36030b9b6044c1c9af",
+    "normal_leaders_5bp_20260101.json": "b47fcc1e7bbca40b4dcfe443f59e728419aedf4677ee6e9ec686163b1c3e3de0",
+    "normal_lock_5bp_20260101.json": "1a732b28b1f997cea341f2476a162c0f04b8b3b1323550179b823fa15d554607",
+    "normal_support_5bp_20260101.json": "17574560b32aaf16985e5ac5939593a4195483eccba407affc5f183829ceecce",
+    "normal_target_5bp_20260101.json": "15ca28bbb68cc3093660b705c016549ae7f3a76d4cfa4225097986cb1cd618d1",
+    "normal_trail_5bp_20260101.json": "7a7b139455de870cdcee0a32ae4d8a65b92b60d461cd6b4128d32da52e86e40c",
+    "normal_trail_runner_5bp_20260101.json": "0f7a2ed3ca3d57ebb2f182bb26a6295178485cab16930208636612535d963d92",
+    "original_5bp_20260101.json": "2fc72f4c11c72f13b803541d599a4e0e10d6e634e8ca4fc0e2b4710e27421f03",
+    "prior_retest_5bp_20260101.json": "596b3e694ec7d3bb0b8abd1d5553fd8048b9cdef61bb49e8ad341b972b34c7bc",
+    "prior_trail_runner_5bp_20260101.json": "714cdd8bf794e3797a54e8b1a0617a2de4b44710e73dd620353c39fc3004f04e",
+    "support_5bp_20260101.json": "bf3d28423177a56445e5ec45d6df10390e87a41134769824825dbf2a47eb8bff",
+    "support_trail_5bp_20260101.json": "b86abd191214277dad3a101b16acf3706c31e8cdac500beaab1c9667ddc85ff9",
+    "sweep_reclaim_5bp_20260101.json": "6122ed9f2c76c9a741dfda717d9e80d4d7804f753cd7e863f59025a80a6aabad",
+    "tiered_lock_5bp_20260101.json": "fd44b0c218c3e9993aefdae146b18e748faa0d7dff9e0d9198f404d60048a3ae",
+    "trend_dip_5bp_20260101.json": "582a67ad41165ea3c3629f53ac1c2bfdc1bf8c1e2d8f0896c90c8c634052daf2"
+  },
+  "model_sha256": {
+    "h04_research/pullback_long/RefinedLong.py": "f77c6d440e11b6a1d8fae8d4459ca1662f4aba9383317cc5243b7ec7a24a7f15",
+    "h04_research/pullback_long/LongOnly.py": "c1fba1382c5e93c4e3394b1442d351ebd9208cd6444e20d5f435ac93b04fa14e",
+    "h04_research/pullback_long/replay_refinement.py": "f95a9809416b992c0ea2daee88f4324fbfb1050eb385af8b0c0ed84cad52a4f2",
+    "user_data/strategies/pullback_policy.py": "25157de22c115efeeffed74240d143274ca2043db99556732c4777f83430840d",
+    "user_data/strategies/pullback_refinement.py": "458226e93de0946b36bbb848cd2116c00a5c47e68dc431184aa1df3665b9bf6a"
+  }
+}
