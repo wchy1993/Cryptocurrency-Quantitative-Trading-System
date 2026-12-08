@@ -149,8 +149,9 @@ def build_report(s):
     rows+=['','这些区间描述固定名单和本段行情内的不确定性，未校正多次研究及事后选池。新版本在另外 40 个合约上也录得负收益，提高交易胜率未能解决币池迁移后的亏损。','',
            '## 代码与复核','',
            '两种模拟入口都调用与研究账户相同的策略规则。默认模拟钱包、SQLite 文件和持久化风控目录分别隔离。用存档行情检查四个完整小时的 50 个合约，对比原生实时入口和完整历史公式的候选、排名、止损和仓位档位，另测过期数据、未收盘分钟、风控状态重启。测试不产生交易所真实订单。','',
-           '在项目根目录启动对应的独立模拟账户。','',
-           '```powershell','py -3.12 -m freqtrade trade -c config.pullback-floor.paper.json',
+           '原回踩 V2 与普通档保护版的实时对照使用独立的[前瞻模拟入口与验收方案](FORWARD.md)。以下命令用于单独启动历史研究中的两个候选。','',
+           '```powershell',"$env:FREQTRADE__API_SERVER__JWT_SECRET_KEY = [guid]::NewGuid().ToString('N')",
+           'py -3.12 -m freqtrade trade -c config.pullback-floor.paper.json',
            '# 强档延长版使用独立的模拟配置','py -3.12 -m freqtrade trade -c config.pullback-long.paper.json','```','',
            '研究复跑使用桌面工程现有的公开行情归档与上一轮的冻结币池。先运行 `prepare_inputs.py` 和 `synchronized_wallet.py prepare`。原版使用 `replay_long.py`，强档延长版使用 `replay_refinement.py`，附加样本及普通档保护版使用 `comparison_wallet.py`。运行 `report_data.py` 和 `publish_report.py` 可重新核对账本及生成本报告。','',
            '[逐笔成交及资金费](results/ledgers/individual_trades.csv) · [逐月收益](results/ledgers/monthly.csv) · [逐小时权益](results/ledgers/hourly_equity.parquet) · [各场景账本校验](results/three_rule_checks.json) · [预留期前冻结记录](nominee.json) · [第二次确认计划](comparison_seal.json) · [Freqtrade 成交假设](https://www.freqtrade.io/en/stable/backtesting/#assumptions-made-by-backtesting)','']

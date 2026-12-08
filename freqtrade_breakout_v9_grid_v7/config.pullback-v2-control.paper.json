@@ -1,0 +1,8 @@
+{
+  "add_config_files": ["config.pullback-long.paper.json"],
+  "bot_name": "h04_pullback_v2_control_paper",
+  "strategy": "H04PullbackV2Control",
+  "db_url": "sqlite:///trades-h04-pullback-v2-control-paper.sqlite",
+  "research_output": "user_data/strategy_state/pullback_v2_control/paper/evidence",
+  "priority_four_state_dir": "user_data/strategy_state/pullback_v2_control/paper/priority"
+}

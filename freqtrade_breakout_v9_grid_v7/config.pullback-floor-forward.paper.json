@@ -1,0 +1,8 @@
+{
+  "add_config_files": ["config.pullback-floor.paper.json"],
+  "bot_name": "h04_pullback_normal_floor_forward_paper",
+  "strategy": "H04PullbackNormalFloorForward",
+  "db_url": "sqlite:///trades-h04-pullback-normal-floor-forward-paper.sqlite",
+  "research_output": "user_data/strategy_state/pullback_floor_forward/paper/evidence",
+  "priority_four_state_dir": "user_data/strategy_state/pullback_floor_forward/paper/priority"
+}

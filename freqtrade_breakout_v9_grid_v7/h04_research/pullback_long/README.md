@@ -57,9 +57,10 @@
 
 两种模拟入口都调用与研究账户相同的策略规则。默认模拟钱包、SQLite 文件和持久化风控目录分别隔离。用存档行情检查四个完整小时的 50 个合约，对比原生实时入口和完整历史公式的候选、排名、止损和仓位档位，另测过期数据、未收盘分钟、风控状态重启。测试不产生交易所真实订单。
 
-在项目根目录启动对应的独立模拟账户。
+原回踩 V2 与普通档保护版的实时对照使用独立的[前瞻模拟入口与验收方案](FORWARD.md)。以下命令用于单独启动历史研究中的两个候选。
 
 ```powershell
+$env:FREQTRADE__API_SERVER__JWT_SECRET_KEY = [guid]::NewGuid().ToString('N')
 py -3.12 -m freqtrade trade -c config.pullback-floor.paper.json
 # 强档延长版使用独立的模拟配置
 py -3.12 -m freqtrade trade -c config.pullback-long.paper.json
